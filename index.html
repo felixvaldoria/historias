@@ -356,10 +356,16 @@ body.claro .panel .filaAjuste{border-bottom-color:#e5e5e8}
     <div style="height:10px"></div>
     <input type="text" id="pideDetalle" maxlength="160" placeholder="¿De qué trata? (opcional)" aria-label="De qué trata, opcional">
     <div style="height:14px"></div>
-    <button class="btnPrincipal" id="enviarPedido">Enviar mi pedido</button>
-    <p class="sub" style="margin-top:12px">Al enviar se abre WhatsApp o compartir para que nos llegue.
-      Tu pedido también queda guardado en este teléfono: cuando la historia entre al catálogo,
-      al abrir NovelaYa verás el aviso «Tu historia ya está».</p>
+    <button class="btnPrincipal" id="guardarPedido">Guardar mi pedido</button>
+    <div id="pedidoGuardado" role="status" style="display:none;margin-top:14px;background:#1e2b22;
+      border:1px solid #2f7d4f;color:#d9f5e3;border-radius:14px;padding:13px 15px;
+      font-size:14.5px;line-height:1.5"></div>
+    <p class="sub" style="margin-top:12px">Tu pedido queda guardado en este teléfono y,
+      cuando la historia entre al catálogo, al abrir NovelaYa verás el aviso
+      «Tu historia ya está». No hace falta compartir nada.</p>
+    <button class="btnPrincipal" id="compartirPedido" style="background:#232326">Compartir también (opcional)</button>
+    <p class="sub" style="margin-top:10px">Solo si quieres hacérnoslo llegar antes por
+      WhatsApp o compartir. Es opcional: tu pedido ya queda guardado sin esto.</p>
     <button class="btnPrincipal" id="btnNotificaciones" style="background:#232326">🔔 Avisarme en este teléfono (opcional)</button>
     <p class="sub" style="margin-top:10px">El aviso del navegador solo funciona si el teléfono lo permite;
       en iPhone puede no llegar con la página cerrada. El aviso dentro de NovelaYa siempre aparece al entrar.</p>
@@ -842,7 +848,7 @@ function irAlCatalogo(){
 }
 document.addEventListener('click',async e=>{
   if(e.target.closest('[data-fin-pedir]')){
-    sonidoUI('toque');pintarPedidos();$('#panelPide').classList.add('abierto');return;
+    sonidoUI('toque');abrirPide();return;
   }
   if(e.target.closest('[data-fin-cuadricula]')){
     sonidoUI('toque');abrirMenu();return;
@@ -1135,13 +1141,14 @@ $('#ajTema').addEventListener('change',e=>{ajustes.tema=e.target.value;guardarAj
 $('#ajIdioma').addEventListener('change',e=>{ajustes.idioma=e.target.value;guardarAjustes();});
 aplicarAjustes();
 
-/* Pide tu historia: sin servidor, el pedido se guarda en el teléfono y se
-   envía por WhatsApp/compartir cuando el usuario toca enviar */
+/* Pide tu historia: el pedido se guarda en la página (en este teléfono)
+   y se confirma ahí mismo. Compartir NO es el paso principal: solo una
+   opción secundaria y opcional para hacérnoslo llegar antes. */
 let pedidos=leer('ny_pedidos',[]);
 function pintarPedidos(){
   $('#misPedidos').innerHTML=pedidos.length
     ? pedidos.map(p=>'<button data-reenviar="'+esc(p.titulo)+'"><span>✉️ '+esc(p.titulo)
-      +'<br><small style="color:#999">'+new Date(p.fecha).toLocaleDateString()+' · toca para reenviar</small></span></button>').join('')
+      +'<br><small style="color:#999">'+new Date(p.fecha).toLocaleDateString()+' · guardado · toca solo si quieres compartirlo</small></span></button>').join('')
     : '<span class="vacia">Todavía no has pedido ninguna.</span>';
   document.querySelectorAll('[data-reenviar]').forEach(b=>b.addEventListener('click',()=>{
     const p=pedidos.find(x=>x.titulo===b.dataset.reenviar);if(p)enviarPedido(p);
@@ -1155,37 +1162,55 @@ async function enviarPedido(p){
   }
   window.open('https://wa.me/?text='+encodeURIComponent(texto),'_blank');
 }
-$('#btnPide').addEventListener('click',()=>{
-  cerrarMenu();
+function mostrarConfirmacionPedido(titulo,ya){
+  const caja=$('#pedidoGuardado');
+  caja.innerHTML='✓ <b>Pedido guardado:</b> «'+esc(titulo)+'»<br>'
+    +(ya?'Ya lo tenías pedido. ':'')+'Te avisamos cuando entre: al abrir NovelaYa '
+    +'verás «Tu historia ya está».';
+  caja.style.display='block';
+}
+function guardarPedido(titulo,detalle){
+  let p=pedidos.find(x=>normalizar(x.titulo)===normalizar(titulo));
+  const ya=!!p;
+  if(p){p.detalle=detalle||p.detalle;}
+  else{p={titulo,detalle:detalle||'',fecha:Date.now()};
+    pedidos=[p,...pedidos].slice(0,20);}
+  guardar('ny_pedidos',pedidos);
+  return {p,ya};
+}
+function abrirPide(){
+  $('#pedidoGuardado').style.display='none';
   pintarPedidos();$('#panelPide').classList.add('abierto');
-});
+}
+$('#btnPide').addEventListener('click',()=>{cerrarMenu();abrirPide();});
 /* Pedir la historia que se buscó y no apareció: título ya escrito,
-   pedido guardado en el teléfono y aviso al entrar al catálogo */
+   pedido guardado en la página y aviso al entrar al catálogo */
 function pedirHistoria(titulo){
   titulo=(titulo||'').trim();if(!titulo)return;
-  const ya=pedidos.some(p=>normalizar(p.titulo)===normalizar(titulo));
-  if(!ya){
-    pedidos=[{titulo,detalle:'',fecha:Date.now()},...pedidos].slice(0,20);
-    guardar('ny_pedidos',pedidos);
-  }
+  const {ya}=guardarPedido(titulo,'');
   cerrarMenu();pintarPedidos();
   $('#pideTitulo').value=titulo;
   $('#panelPide').classList.add('abierto');
-  toast(ya?'Ya la tenías pedida ✉️ Te avisamos cuando entre'
-          :'Pedido guardado ✉️ Te avisamos cuando entre');
+  mostrarConfirmacionPedido(titulo,ya);
+  toast('Pedido guardado, te avisamos cuando entre');
 }
 $('#cerrarPide').addEventListener('click',()=>$('#panelPide').classList.remove('abierto'));
 $('#panelPide').addEventListener('click',e=>{if(e.target.id==='panelPide')e.target.classList.remove('abierto');});
-$('#enviarPedido').addEventListener('click',()=>{
+/* Paso principal: guardar y confirmar en la página, sin abrir compartir */
+$('#guardarPedido').addEventListener('click',()=>{
   const titulo=$('#pideTitulo').value.trim();
   if(!titulo){toast('Escribe el título que buscas');$('#pideTitulo').focus();return;}
-  let p=pedidos.find(x=>normalizar(x.titulo)===normalizar(titulo));
-  if(p){p.detalle=$('#pideDetalle').value.trim()||p.detalle;}
-  else{p={titulo,detalle:$('#pideDetalle').value.trim(),fecha:Date.now()};
-    pedidos=[p,...pedidos].slice(0,20);}
-  guardar('ny_pedidos',pedidos);
-  $('#pideTitulo').value='';$('#pideDetalle').value='';pintarPedidos();
-  toast('Pedido guardado ✉️ Ahora envíalo');
+  const {ya}=guardarPedido(titulo,$('#pideDetalle').value.trim());
+  pintarPedidos();mostrarConfirmacionPedido(titulo,ya);
+  sonidoUI('guardar');
+  toast('Pedido guardado, te avisamos cuando entre');
+});
+/* Opción secundaria y opcional: compartir también, solo si el usuario quiere */
+$('#compartirPedido').addEventListener('click',()=>{
+  const titulo=$('#pideTitulo').value.trim()||(pedidos[0]&&pedidos[0].titulo)||'';
+  if(!titulo){toast('Escribe primero el título que buscas');$('#pideTitulo').focus();return;}
+  const {p,ya}=guardarPedido(titulo,$('#pideDetalle').value.trim());
+  pintarPedidos();mostrarConfirmacionPedido(titulo,ya);
   enviarPedido(p);
 });
 
