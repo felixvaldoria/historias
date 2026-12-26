@@ -48,7 +48,7 @@
     }
    ],
    "foco": 10.8,
-   "vistasYT": 135752,
+   "vistasYT": 135751,
    "duracionSeg": 4188
   },
   {
@@ -73,7 +73,7 @@
     }
    ],
    "foco": 37.9,
-   "vistasYT": 161099,
+   "vistasYT": 162578,
    "duracionSeg": 5428
   },
   {
@@ -98,7 +98,7 @@
     }
    ],
    "foco": 52.3,
-   "vistasYT": 27489,
+   "vistasYT": 27491,
    "duracionSeg": 8531
   },
   {
@@ -123,7 +123,7 @@
     }
    ],
    "foco": 50.1,
-   "vistasYT": 4396,
+   "vistasYT": 4403,
    "duracionSeg": 12035
   },
   {
@@ -148,7 +148,7 @@
     }
    ],
    "foco": 74.5,
-   "vistasYT": 2503,
+   "vistasYT": 2505,
    "duracionSeg": 915
   },
   {
@@ -173,7 +173,7 @@
     }
    ],
    "foco": 37.1,
-   "vistasYT": 207840,
+   "vistasYT": 208689,
    "duracionSeg": 3822
   },
   {
@@ -198,7 +198,7 @@
     }
    ],
    "foco": 47.6,
-   "vistasYT": 5861,
+   "vistasYT": 5898,
    "duracionSeg": 1000
   },
   {
@@ -223,7 +223,7 @@
     }
    ],
    "foco": 65.9,
-   "vistasYT": 1008525,
+   "vistasYT": 1009764,
    "duracionSeg": 2518
   },
   {
@@ -247,7 +247,9 @@
      "yt": "CpMEC-ue_30"
     }
    ],
-   "foco": 80.1
+   "foco": 80.1,
+   "vistasYT": 30442,
+   "duracionSeg": 1893
   },
   {
    "claves": "epoca duque institutriz maestra ninera sobrinos huerfanos mansion navidad burgos",
@@ -271,7 +273,7 @@
     }
    ],
    "foco": 54.4,
-   "vistasYT": 18886,
+   "vistasYT": 18890,
    "duracionSeg": 2300
   },
   {
@@ -296,7 +298,7 @@
     }
    ],
    "foco": 43.3,
-   "vistasYT": 84985,
+   "vistasYT": 85289,
    "duracionSeg": 2542
   },
   {
@@ -320,7 +322,7 @@
     }
    ],
    "foco": 24.0,
-   "vistasYT": 392723,
+   "vistasYT": 393133,
    "duracionSeg": 859
   },
   {
@@ -344,7 +346,7 @@
     }
    ],
    "foco": 50.0,
-   "vistasYT": 357844,
+   "vistasYT": 357846,
    "duracionSeg": 646
   },
   {
@@ -368,7 +370,7 @@
     }
    ],
    "foco": 59.0,
-   "vistasYT": 52584,
+   "vistasYT": 52645,
    "duracionSeg": 1102
   },
   {
@@ -392,7 +394,7 @@
     }
    ],
    "foco": 64.8,
-   "vistasYT": 893069,
+   "vistasYT": 893077,
    "duracionSeg": 1014
   },
   {
@@ -416,7 +418,7 @@
     }
    ],
    "foco": 49.7,
-   "vistasYT": 310177,
+   "vistasYT": 310239,
    "duracionSeg": 1954
   },
   {
@@ -464,7 +466,7 @@
     }
    ],
    "foco": 16.0,
-   "vistasYT": 260045,
+   "vistasYT": 260072,
    "duracionSeg": 908
   },
   {
@@ -488,7 +490,7 @@
     }
    ],
    "foco": 100,
-   "vistasYT": 133265,
+   "vistasYT": 133364,
    "duracionSeg": 3043
   },
   {
@@ -512,7 +514,7 @@
     }
    ],
    "foco": 37.1,
-   "vistasYT": 3486333,
+   "vistasYT": 3501190,
    "duracionSeg": 3795
   },
   {
@@ -536,7 +538,7 @@
     }
    ],
    "foco": 34.2,
-   "vistasYT": 1256586,
+   "vistasYT": 1256700,
    "duracionSeg": 1983
   },
   {
@@ -560,7 +562,7 @@
     }
    ],
    "foco": 28.8,
-   "vistasYT": 32887,
+   "vistasYT": 32890,
    "duracionSeg": 1977
   },
   {
@@ -584,7 +586,7 @@
     }
    ],
    "foco": 22.1,
-   "vistasYT": 13483,
+   "vistasYT": 13493,
    "duracionSeg": 908
   },
   {
@@ -609,7 +611,7 @@
     }
    ],
    "foco": 73.1,
-   "vistasYT": 1049061,
+   "vistasYT": 1049069,
    "duracionSeg": 1044
   },
   {
@@ -659,7 +661,7 @@
     }
    ],
    "foco": 18.6,
-   "vistasYT": 2379,
+   "vistasYT": 2380,
    "duracionSeg": 2882
   },
   {
@@ -734,7 +736,7 @@
     }
    ],
    "foco": 36.9,
-   "vistasYT": 4950,
+   "vistasYT": 4968,
    "duracionSeg": 1806
   },
   {
@@ -759,7 +761,7 @@
     }
    ],
    "foco": 17.8,
-   "vistasYT": 82470,
+   "vistasYT": 82471,
    "duracionSeg": 767
   },
   {
@@ -809,7 +811,7 @@
     }
    ],
    "foco": 21.9,
-   "vistasYT": 170439,
+   "vistasYT": 170443,
    "duracionSeg": 6747
   },
   {
@@ -884,7 +886,7 @@
     }
    ],
    "foco": 18.0,
-   "vistasYT": 13668,
+   "vistasYT": 13718,
    "duracionSeg": 1839
   },
   {
@@ -907,7 +909,7 @@
     }
    ],
    "foco": 16.5,
-   "vistasYT": 254633,
+   "vistasYT": 254629,
    "duracionSeg": 5487
   },
   {
@@ -930,7 +932,7 @@
     }
    ],
    "foco": 37.6,
-   "vistasYT": 30288,
+   "vistasYT": 30367,
    "duracionSeg": 5423
   },
   {
@@ -953,7 +955,7 @@
     }
    ],
    "foco": 25.7,
-   "vistasYT": 38438,
+   "vistasYT": 38548,
    "duracionSeg": 1214
   },
   {
@@ -976,7 +978,7 @@
     }
    ],
    "foco": 53.0,
-   "vistasYT": 93816,
+   "vistasYT": 94751,
    "duracionSeg": 1692
   },
   {
@@ -999,7 +1001,7 @@
     }
    ],
    "foco": 26.4,
-   "vistasYT": 21155,
+   "vistasYT": 21159,
    "duracionSeg": 4429
   },
   {
@@ -1022,7 +1024,7 @@
     }
    ],
    "foco": 49.4,
-   "vistasYT": 34029,
+   "vistasYT": 34037,
    "duracionSeg": 4892
   },
   {
@@ -1068,7 +1070,7 @@
     }
    ],
    "foco": 48.9,
-   "vistasYT": 291439,
+   "vistasYT": 292822,
    "duracionSeg": 4976
   },
   {
@@ -1091,7 +1093,7 @@
     }
    ],
    "foco": 47.3,
-   "vistasYT": 26093,
+   "vistasYT": 26966,
    "duracionSeg": 1406
   },
   {
@@ -1114,7 +1116,7 @@
     }
    ],
    "foco": 81.8,
-   "vistasYT": 885,
+   "vistasYT": 887,
    "duracionSeg": 1178
   },
   {
@@ -1137,7 +1139,7 @@
     }
    ],
    "foco": 11.7,
-   "vistasYT": 4274,
+   "vistasYT": 4272,
    "duracionSeg": 1385
   },
   {
@@ -1160,7 +1162,7 @@
     }
    ],
    "foco": 100,
-   "vistasYT": 19,
+   "vistasYT": 20,
    "duracionSeg": 501
   },
   {
@@ -1183,7 +1185,7 @@
     }
    ],
    "foco": 26.2,
-   "vistasYT": 15229,
+   "vistasYT": 15244,
    "duracionSeg": 3507
   },
   {
@@ -1229,7 +1231,7 @@
     }
    ],
    "foco": 79.6,
-   "vistasYT": 48925,
+   "vistasYT": 49430,
    "duracionSeg": 1501
   },
   {
@@ -1252,7 +1254,7 @@
     }
    ],
    "foco": 18.2,
-   "vistasYT": 7910,
+   "vistasYT": 8115,
    "duracionSeg": 4003
   },
   {
@@ -1275,7 +1277,7 @@
     }
    ],
    "foco": 35.0,
-   "vistasYT": 239399,
+   "vistasYT": 243012,
    "duracionSeg": 2680
   },
   {
@@ -1298,7 +1300,7 @@
     }
    ],
    "foco": 72.9,
-   "vistasYT": 38,
+   "vistasYT": 39,
    "duracionSeg": 822
   },
   {
@@ -1321,7 +1323,7 @@
     }
    ],
    "foco": 25.9,
-   "vistasYT": 372273,
+   "vistasYT": 372861,
    "duracionSeg": 2396
   },
   {
@@ -1343,7 +1345,7 @@
     }
    ],
    "foco": 100,
-   "vistasYT": 26366,
+   "vistasYT": 27052,
    "duracionSeg": 7899
   },
   {
@@ -1365,7 +1367,7 @@
     }
    ],
    "foco": 35.9,
-   "vistasYT": 90828,
+   "vistasYT": 90851,
    "duracionSeg": 721
   },
   {
@@ -1411,7 +1413,7 @@
     }
    ],
    "foco": 30.7,
-   "vistasYT": 13618,
+   "vistasYT": 13620,
    "duracionSeg": 4788
   },
   {
@@ -1434,7 +1436,7 @@
     }
    ],
    "foco": 67.0,
-   "vistasYT": 29081,
+   "vistasYT": 29462,
    "duracionSeg": 1198
   },
   {
@@ -1478,7 +1480,7 @@
     }
    ],
    "foco": 49.9,
-   "vistasYT": 66469,
+   "vistasYT": 66603,
    "duracionSeg": 500
   },
   {
@@ -1501,7 +1503,7 @@
     }
    ],
    "foco": 80.3,
-   "vistasYT": 17577,
+   "vistasYT": 17580,
    "duracionSeg": 550
   },
   {
@@ -1522,7 +1524,7 @@
     }
    ],
    "foco": 87.7,
-   "vistasYT": 130088,
+   "vistasYT": 130140,
    "duracionSeg": 1675
   },
   {
@@ -1544,7 +1546,7 @@
     }
    ],
    "foco": 80.3,
-   "vistasYT": 363006,
+   "vistasYT": 363623,
    "duracionSeg": 2742
   },
   {
@@ -1565,7 +1567,7 @@
     }
    ],
    "foco": 8.4,
-   "vistasYT": 6626,
+   "vistasYT": 7306,
    "duracionSeg": 1508
   },
   {
@@ -1586,7 +1588,7 @@
     }
    ],
    "foco": 74.4,
-   "vistasYT": 7417,
+   "vistasYT": 8100,
    "duracionSeg": 1645
   },
   {
@@ -1608,7 +1610,7 @@
     }
    ],
    "foco": 95.1,
-   "vistasYT": 47923,
+   "vistasYT": 47924,
    "duracionSeg": 9064
   },
   {
@@ -1630,7 +1632,7 @@
     }
    ],
    "foco": 18.5,
-   "vistasYT": 405224,
+   "vistasYT": 405247,
    "duracionSeg": 1963
   },
   {
@@ -1652,7 +1654,7 @@
     }
    ],
    "foco": 15.1,
-   "vistasYT": 45717,
+   "vistasYT": 46204,
    "duracionSeg": 6135
   },
   {
@@ -1696,7 +1698,7 @@
     }
    ],
    "foco": 78.4,
-   "vistasYT": 329367,
+   "vistasYT": 329378,
    "duracionSeg": 2738
   },
   {
@@ -1718,7 +1720,7 @@
     }
    ],
    "foco": 21.9,
-   "vistasYT": 49283,
+   "vistasYT": 49310,
    "duracionSeg": 5038
   },
   {
@@ -1741,7 +1743,7 @@
     }
    ],
    "foco": 18.8,
-   "vistasYT": 1828,
+   "vistasYT": 1829,
    "duracionSeg": 483
   },
   {
@@ -1764,7 +1766,7 @@
     }
    ],
    "foco": 79.5,
-   "vistasYT": 101895,
+   "vistasYT": 101916,
    "duracionSeg": 8612
   },
   {
@@ -1809,7 +1811,7 @@
     }
    ],
    "foco": 69.4,
-   "vistasYT": 13060,
+   "vistasYT": 13066,
    "duracionSeg": 888
   },
   {
@@ -1831,7 +1833,7 @@
     }
    ],
    "foco": 93.9,
-   "vistasYT": 13916,
+   "vistasYT": 13918,
    "duracionSeg": 1154
   },
   {
@@ -1853,7 +1855,7 @@
     }
    ],
    "foco": 87.5,
-   "vistasYT": 46204,
+   "vistasYT": 46208,
    "duracionSeg": 951
   },
   {
@@ -1876,7 +1878,7 @@
     }
    ],
    "foco": 21.8,
-   "vistasYT": 391339,
+   "vistasYT": 392284,
    "duracionSeg": 3404
   },
   {
@@ -1899,7 +1901,7 @@
     }
    ],
    "foco": 5.3,
-   "vistasYT": 513113,
+   "vistasYT": 514244,
    "duracionSeg": 6101
   },
   {
@@ -1944,7 +1946,7 @@
     }
    ],
    "foco": 78.8,
-   "vistasYT": 1958,
+   "vistasYT": 1993,
    "duracionSeg": 1390
   },
   {
@@ -1967,7 +1969,7 @@
     }
    ],
    "foco": 14.6,
-   "vistasYT": 39107,
+   "vistasYT": 39109,
    "duracionSeg": 1581
   },
   {
@@ -1990,7 +1992,7 @@
     }
    ],
    "foco": 32.7,
-   "vistasYT": 1908,
+   "vistasYT": 1913,
    "duracionSeg": 1158
   },
   {
@@ -2013,7 +2015,7 @@
     }
    ],
    "foco": 40.9,
-   "vistasYT": 72810,
+   "vistasYT": 72811,
    "duracionSeg": 2109
   },
   {
@@ -2035,7 +2037,7 @@
     }
    ],
    "foco": 15.8,
-   "vistasYT": 118336,
+   "vistasYT": 118345,
    "duracionSeg": 1407
   },
   {
@@ -2058,7 +2060,7 @@
     }
    ],
    "foco": 92.5,
-   "vistasYT": 19971,
+   "vistasYT": 20011,
    "duracionSeg": 951
   },
   {
@@ -2081,7 +2083,7 @@
     }
    ],
    "foco": 17.4,
-   "vistasYT": 91765,
+   "vistasYT": 91771,
    "duracionSeg": 5689
   },
   {
@@ -2104,7 +2106,7 @@
     }
    ],
    "foco": 77.4,
-   "vistasYT": 59746,
+   "vistasYT": 59916,
    "duracionSeg": 1012
   },
   {
@@ -2126,7 +2128,7 @@
     }
    ],
    "foco": 30.6,
-   "vistasYT": 5020,
+   "vistasYT": 5024,
    "duracionSeg": 1356
   },
   {
@@ -2149,7 +2151,7 @@
     }
    ],
    "foco": 22.8,
-   "vistasYT": 28024,
+   "vistasYT": 28361,
    "duracionSeg": 3851
   },
   {
@@ -2172,7 +2174,7 @@
     }
    ],
    "foco": 24.2,
-   "vistasYT": 18961,
+   "vistasYT": 19038,
    "duracionSeg": 1717
   },
   {
@@ -2195,7 +2197,7 @@
     }
    ],
    "foco": 19.7,
-   "vistasYT": 71570,
+   "vistasYT": 71661,
    "duracionSeg": 1899
   },
   {
@@ -2218,7 +2220,7 @@
     }
    ],
    "foco": 75.7,
-   "vistasYT": 1248,
+   "vistasYT": 1249,
    "duracionSeg": 630
   },
   {
@@ -2241,7 +2243,7 @@
     }
    ],
    "foco": 23.2,
-   "vistasYT": 84092,
+   "vistasYT": 84236,
    "duracionSeg": 1045
   },
   {
@@ -2287,7 +2289,7 @@
     }
    ],
    "foco": 47.6,
-   "vistasYT": 676056,
+   "vistasYT": 682117,
    "duracionSeg": 1118
   },
   {
@@ -2333,7 +2335,7 @@
     }
    ],
    "foco": 69.7,
-   "vistasYT": 104157,
+   "vistasYT": 104266,
    "duracionSeg": 3912
   },
   {
@@ -2356,7 +2358,7 @@
     }
    ],
    "foco": 22.0,
-   "vistasYT": 114388,
+   "vistasYT": 114983,
    "duracionSeg": 890
   },
   {
@@ -2402,7 +2404,7 @@
     }
    ],
    "foco": 80.8,
-   "vistasYT": 10731,
+   "vistasYT": 10749,
    "duracionSeg": 1758
   },
   {
@@ -2424,7 +2426,7 @@
     }
    ],
    "foco": 30.3,
-   "vistasYT": 151823,
+   "vistasYT": 151831,
    "duracionSeg": 723
   },
   {
@@ -2446,7 +2448,7 @@
     }
    ],
    "foco": 50.3,
-   "vistasYT": 1574037,
+   "vistasYT": 1574468,
    "duracionSeg": 2832
   },
   {
@@ -2490,7 +2492,7 @@
     }
    ],
    "foco": 29.8,
-   "vistasYT": 120321,
+   "vistasYT": 120640,
    "duracionSeg": 313
   },
   {
@@ -2512,7 +2514,7 @@
     }
    ],
    "foco": 21.7,
-   "vistasYT": 430969,
+   "vistasYT": 431013,
    "duracionSeg": 1611
   },
   {
@@ -2600,7 +2602,7 @@
     }
    ],
    "foco": 12.0,
-   "vistasYT": 626793,
+   "vistasYT": 626954,
    "duracionSeg": 1106
   },
   {
@@ -2622,7 +2624,7 @@
     }
    ],
    "foco": 66.8,
-   "vistasYT": 165992,
+   "vistasYT": 166082,
    "duracionSeg": 588
   },
   {
@@ -2666,7 +2668,7 @@
     }
    ],
    "foco": 30.0,
-   "vistasYT": 53721,
+   "vistasYT": 53726,
    "duracionSeg": 1607
   },
   {
@@ -2732,7 +2734,7 @@
     }
    ],
    "foco": 54.9,
-   "vistasYT": 18537,
+   "vistasYT": 18539,
    "duracionSeg": 4358
   },
   {
@@ -2754,7 +2756,7 @@
     }
    ],
    "foco": 30.3,
-   "vistasYT": 213202,
+   "vistasYT": 213677,
    "duracionSeg": 2315
   },
   {
@@ -2776,7 +2778,7 @@
     }
    ],
    "foco": 47.8,
-   "vistasYT": 193721,
+   "vistasYT": 194033,
    "duracionSeg": 1964
   },
   {
@@ -2820,7 +2822,7 @@
     }
    ],
    "foco": 56.3,
-   "vistasYT": 108908,
+   "vistasYT": 109129,
    "duracionSeg": 1724
   },
   {
@@ -2842,7 +2844,7 @@
     }
    ],
    "foco": 41.9,
-   "vistasYT": 15784,
+   "vistasYT": 15809,
    "duracionSeg": 1985
   },
   {
@@ -2864,7 +2866,7 @@
     }
    ],
    "foco": 39.7,
-   "vistasYT": 37463,
+   "vistasYT": 37578,
    "duracionSeg": 3812
   },
   {
@@ -2886,7 +2888,7 @@
     }
    ],
    "foco": 46.5,
-   "vistasYT": 13046,
+   "vistasYT": 13047,
    "duracionSeg": 827
   },
   {
@@ -2929,7 +2931,7 @@
     }
    ],
    "foco": 83.4,
-   "vistasYT": 165928,
+   "vistasYT": 166037,
    "duracionSeg": 1334
   },
   {
@@ -2951,7 +2953,7 @@
     }
    ],
    "foco": 76.0,
-   "vistasYT": 28087,
+   "vistasYT": 28090,
    "duracionSeg": 1612
   },
   {
@@ -2973,7 +2975,7 @@
     }
    ],
    "foco": 12.2,
-   "vistasYT": 1091700,
+   "vistasYT": 1096284,
    "duracionSeg": 5280
   },
   {
@@ -3010,7 +3012,7 @@
     }
    ],
    "foco": 81.6,
-   "vistasYT": 100842,
+   "vistasYT": 100868,
    "duracionSeg": 2228
   },
   {
@@ -3032,7 +3034,7 @@
     }
    ],
    "foco": 82.0,
-   "vistasYT": 65238,
+   "vistasYT": 65250,
    "duracionSeg": 1933
   },
   {
@@ -3153,7 +3155,7 @@
     }
    ],
    "foco": 39.6,
-   "vistasYT": 101450,
+   "vistasYT": 101451,
    "duracionSeg": 814
   },
   {
@@ -3176,7 +3178,7 @@
     }
    ],
    "foco": 61.9,
-   "vistasYT": 194156,
+   "vistasYT": 195727,
    "duracionSeg": 4292
   },
   {
@@ -3243,7 +3245,7 @@
    ],
    "titulo": "La promesa que nadie conocía",
    "foco": 21.2,
-   "vistasYT": 2510,
+   "vistasYT": 2532,
    "duracionSeg": 382
   },
   {
@@ -3265,7 +3267,7 @@
    ],
    "titulo": "La tía que la crió le robó todo… pero su padre dejó una carta secreta",
    "foco": 85.4,
-   "vistasYT": 141423,
+   "vistasYT": 141533,
    "duracionSeg": 4145
   },
   {
@@ -3286,7 +3288,7 @@
    ],
    "titulo": "Fingió perder la memoria y descubrió el oscuro secreto de su esposo",
    "foco": 12.5,
-   "vistasYT": 695696,
+   "vistasYT": 695912,
    "duracionSeg": 962
   },
   {
@@ -3307,7 +3309,7 @@
    ],
    "titulo": "«Diga que es mi esposo», rogó la viuda al forastero",
    "foco": 74.8,
-   "vistasYT": 61620,
+   "vistasYT": 61693,
    "duracionSeg": 665
   },
   {
@@ -3328,7 +3330,7 @@
    ],
    "titulo": "El duque eligió a la joven olvidada",
    "foco": 38.7,
-   "vistasYT": 20559,
+   "vistasYT": 20566,
    "duracionSeg": 2519
   },
   {
@@ -3349,7 +3351,7 @@
    ],
    "titulo": "Sus hijos ricos le cerraron la puerta en Navidad… sin saber que tenía una isla",
    "foco": 30.0,
-   "vistasYT": 841508,
+   "vistasYT": 853438,
    "duracionSeg": 3414
   },
   {
@@ -3370,7 +3372,7 @@
    ],
    "titulo": "Una huérfana llegó buscando a su padre y su madrastra la dejó afuera",
    "foco": 95.0,
-   "vistasYT": 1054,
+   "vistasYT": 1055,
    "duracionSeg": 1800
   },
   {
@@ -3391,7 +3393,7 @@
    ],
    "titulo": "La millonaria humilló a la obrera por un diamante… sin saber que era la verdadera heredera",
    "foco": 88.2,
-   "vistasYT": 48583,
+   "vistasYT": 48592,
    "duracionSeg": 1068
   },
   {
@@ -3412,7 +3414,7 @@
    ],
    "titulo": "Mi hermanastra se quedó con la mansión de papá. Yo, con su vieja caravana oxidada",
    "foco": 88.6,
-   "vistasYT": 237981,
+   "vistasYT": 237902,
    "duracionSeg": 921
   },
   {
@@ -3444,7 +3446,7 @@
    ],
    "titulo": "Le tiraron vino al conserje en la fiesta… era el dueño de la empresa",
    "foco": 11.4,
-   "vistasYT": 59422,
+   "vistasYT": 59427,
    "duracionSeg": 1998
   },
   {
@@ -3486,7 +3488,7 @@
    ],
    "titulo": "Obligada a casarse con un duque moribundo en Navidad",
    "foco": 26.8,
-   "vistasYT": 1151409,
+   "vistasYT": 1154914,
    "duracionSeg": 2533
   },
   {
@@ -3507,7 +3509,7 @@
    ],
    "titulo": "Encerró a sus 5 hijas 8 años de luto… hasta que hallaron la carta de su padre",
    "foco": 86.0,
-   "vistasYT": 29645,
+   "vistasYT": 29684,
    "duracionSeg": 2299
   },
   {
@@ -3529,7 +3531,7 @@
    ],
    "titulo": "Mi hijo voló en primera clase con su suegra. A mí me dejó en un hostal",
    "foco": 39.9,
-   "vistasYT": 22826,
+   "vistasYT": 22993,
    "duracionSeg": 8832
   },
   {
@@ -3550,7 +3552,7 @@
    ],
    "titulo": "Mi esposo quiso mandar a mi padre al garaje. Mi respuesta fue vender la casa",
    "foco": 15.1,
-   "vistasYT": 16595,
+   "vistasYT": 16950,
    "duracionSeg": 7594
   },
   {
@@ -3592,7 +3594,7 @@
    ],
    "titulo": "Mi esposo me trató como sirvienta. ¿Quién financiaba su empresa en secreto?",
    "foco": 33.0,
-   "vistasYT": 141340,
+   "vistasYT": 141483,
    "duracionSeg": 7350
   },
   {
@@ -3613,7 +3615,7 @@
    ],
    "titulo": "Pedí el divorcio antes de recibir mi herencia millonaria",
    "foco": 35.0,
-   "vistasYT": 26678,
+   "vistasYT": 27020,
    "duracionSeg": 7676
   },
   {
@@ -3640,7 +3642,7 @@
      "yt": "J4ldlr8rGNw"
     }
    ],
-   "vistasYT": 10847,
+   "vistasYT": 11016,
    "duracionSeg": 565
   },
   {
@@ -3667,7 +3669,7 @@
      "yt": "13Bsor2e8Cc"
     }
    ],
-   "vistasYT": 55001,
+   "vistasYT": 55000,
    "duracionSeg": 476
   },
   {
@@ -3721,7 +3723,7 @@
      "yt": "h6nWG3rYLxg"
     }
    ],
-   "vistasYT": 5564,
+   "vistasYT": 5565,
    "duracionSeg": 7201
   },
   {
@@ -3748,7 +3750,7 @@
      "yt": "XjLgKpbM5ZY"
     }
    ],
-   "vistasYT": 459709,
+   "vistasYT": 462226,
    "duracionSeg": 1596
   },
   {
@@ -3775,7 +3777,7 @@
      "yt": "abaUhtU5NTA"
     }
    ],
-   "vistasYT": 36045,
+   "vistasYT": 36124,
    "duracionSeg": 4982
   },
   {
@@ -3829,7 +3831,7 @@
      "yt": "MhdlQBD1auI"
     }
    ],
-   "vistasYT": 770687,
+   "vistasYT": 775774,
    "duracionSeg": 3428
   },
   {
@@ -3856,7 +3858,7 @@
      "yt": "MyxNZVsgA5Q"
     }
    ],
-   "vistasYT": 212086,
+   "vistasYT": 213458,
    "duracionSeg": 2690
   },
   {
@@ -3883,7 +3885,7 @@
      "yt": "GLw--7XiAAQ"
     }
    ],
-   "vistasYT": 52923,
+   "vistasYT": 55164,
    "duracionSeg": 1159
   },
   {
@@ -3910,7 +3912,7 @@
      "yt": "_caZkt_oenw"
     }
    ],
-   "vistasYT": 16770,
+   "vistasYT": 16777,
    "duracionSeg": 8514
   },
   {
@@ -3937,7 +3939,7 @@
      "yt": "fhTDth5KFx8"
     }
    ],
-   "vistasYT": 151277,
+   "vistasYT": 151519,
    "duracionSeg": 1916
   },
   {
@@ -3964,7 +3966,7 @@
      "yt": "xwSAOtR74BI"
     }
    ],
-   "vistasYT": 468,
+   "vistasYT": 470,
    "duracionSeg": 492
   },
   {
@@ -3991,7 +3993,7 @@
      "yt": "vf6RDdQQdBk"
     }
    ],
-   "vistasYT": 1576,
+   "vistasYT": 1595,
    "duracionSeg": 879
   },
   {
@@ -4045,7 +4047,7 @@
      "yt": "iCTdLwB4UJY"
     }
    ],
-   "vistasYT": 13227,
+   "vistasYT": 13229,
    "duracionSeg": 7636
   },
   {
@@ -4072,7 +4074,7 @@
      "yt": "y0i-J-Ahz9c"
     }
    ],
-   "vistasYT": 2,
+   "vistasYT": 3,
    "duracionSeg": 4407
   },
   {
@@ -4099,7 +4101,7 @@
      "yt": "fc9cVveOajM"
     }
    ],
-   "vistasYT": 1910952,
+   "vistasYT": 1916356,
    "duracionSeg": 5623
   },
   {
@@ -4153,7 +4155,7 @@
      "yt": "I1B10GNMDhw"
     }
    ],
-   "vistasYT": 280279,
+   "vistasYT": 282111,
    "duracionSeg": 8089
   },
   {
@@ -4180,7 +4182,7 @@
      "yt": "OuMqZhTqmIQ"
     }
    ],
-   "vistasYT": 367599,
+   "vistasYT": 369229,
    "duracionSeg": 2325
   },
   {
@@ -4207,7 +4209,7 @@
      "yt": "cuPJpRUMO2I"
     }
    ],
-   "vistasYT": 79520,
+   "vistasYT": 80111,
    "duracionSeg": 2233
   },
   {
@@ -4234,7 +4236,7 @@
      "yt": "eV7Cc_s-Zo4"
     }
    ],
-   "vistasYT": 12250,
+   "vistasYT": 12251,
    "duracionSeg": 775
   },
   {
@@ -4261,7 +4263,7 @@
      "yt": "emlomMVuaLo"
     }
    ],
-   "vistasYT": 45699,
+   "vistasYT": 46044,
    "duracionSeg": 1133
   },
   {
@@ -4288,7 +4290,7 @@
      "yt": "mafDVkVk-Yk"
     }
    ],
-   "vistasYT": 3522,
+   "vistasYT": 3796,
    "duracionSeg": 672
   },
   {
@@ -4315,7 +4317,7 @@
      "yt": "4L3_4ZtRJIw"
     }
    ],
-   "vistasYT": 341225,
+   "vistasYT": 341405,
    "duracionSeg": 1830
   },
   {
@@ -4342,7 +4344,7 @@
      "yt": "hsUxhFJIkxk"
     }
    ],
-   "vistasYT": 5316,
+   "vistasYT": 5320,
    "duracionSeg": 642
   },
   {
@@ -4396,7 +4398,7 @@
      "yt": "IBC8rLGEGy0"
     }
    ],
-   "vistasYT": 1535,
+   "vistasYT": 1542,
    "duracionSeg": 1677
   },
   {
@@ -4423,7 +4425,7 @@
      "yt": "ZnJchnAVSwc"
     }
    ],
-   "vistasYT": 22461,
+   "vistasYT": 22604,
    "duracionSeg": 1236
   },
   {
@@ -4450,7 +4452,7 @@
      "yt": "rXc-2_9zM20"
     }
    ],
-   "vistasYT": 12451,
+   "vistasYT": 12496,
    "duracionSeg": 1192
   },
   {
@@ -4502,7 +4504,7 @@
     }
    ],
    "foco": 25,
-   "vistasYT": 99864,
+   "vistasYT": 99874,
    "duracionSeg": 7279
   },
   {
@@ -4526,7 +4528,7 @@
     }
    ],
    "foco": 50,
-   "vistasYT": 204240,
+   "vistasYT": 204571,
    "duracionSeg": 7920
   },
   {
@@ -4574,7 +4576,7 @@
     }
    ],
    "foco": 25,
-   "vistasYT": 5333,
+   "vistasYT": 5339,
    "duracionSeg": 11809
   },
   {
@@ -4598,7 +4600,7 @@
     }
    ],
    "foco": 65,
-   "vistasYT": 21,
+   "vistasYT": 22,
    "duracionSeg": 862
   },
   {
@@ -4646,7 +4648,7 @@
     }
    ],
    "foco": 50,
-   "vistasYT": 67276,
+   "vistasYT": 67412,
    "duracionSeg": 4285
   },
   {
@@ -4694,7 +4696,7 @@
     }
    ],
    "foco": 40,
-   "vistasYT": 11930,
+   "vistasYT": 11934,
    "duracionSeg": 7691
   },
   {
@@ -4740,7 +4742,7 @@
     }
    ],
    "foco": 50,
-   "vistasYT": 855,
+   "vistasYT": 864,
    "duracionSeg": 374
   },
   {
@@ -4809,7 +4811,7 @@
     }
    ],
    "foco": 50,
-   "vistasYT": 1894,
+   "vistasYT": 1898,
    "duracionSeg": 655
   },
   {
@@ -4832,7 +4834,7 @@
     }
    ],
    "foco": 50,
-   "vistasYT": 156,
+   "vistasYT": 157,
    "duracionSeg": 846
   },
   {
@@ -4878,7 +4880,7 @@
     }
    ],
    "foco": 50,
-   "vistasYT": 663049,
+   "vistasYT": 664555,
    "duracionSeg": 6881
   },
   {
@@ -4901,7 +4903,7 @@
     }
    ],
    "foco": 50,
-   "vistasYT": 49447,
+   "vistasYT": 49452,
    "duracionSeg": 15659
   },
   {
@@ -4923,7 +4925,7 @@
     }
    ],
    "foco": 50,
-   "vistasYT": 26169,
+   "vistasYT": 26302,
    "duracionSeg": 16744
   },
   {
@@ -4969,7 +4971,7 @@
     }
    ],
    "foco": 50,
-   "vistasYT": 38330,
+   "vistasYT": 38347,
    "duracionSeg": 17031
   },
   {
@@ -4992,7 +4994,7 @@
     }
    ],
    "foco": 50,
-   "vistasYT": 139118,
+   "vistasYT": 139123,
    "duracionSeg": 17128
   },
   {
@@ -5014,7 +5016,7 @@
     }
    ],
    "foco": 50,
-   "vistasYT": 560439,
+   "vistasYT": 560536,
    "duracionSeg": 6479
   },
   {
@@ -5036,7 +5038,7 @@
     }
    ],
    "foco": 50,
-   "vistasYT": 73368,
+   "vistasYT": 73397,
    "duracionSeg": 59107
   },
   {
@@ -5059,7 +5061,7 @@
     }
    ],
    "foco": 50,
-   "vistasYT": 92556,
+   "vistasYT": 92573,
    "duracionSeg": 85960
   },
   {
@@ -5082,7 +5084,7 @@
     }
    ],
    "foco": 50,
-   "vistasYT": 69090,
+   "vistasYT": 69107,
    "duracionSeg": 43042
   },
   {
@@ -5105,7 +5107,7 @@
     }
    ],
    "foco": 50,
-   "vistasYT": 79516,
+   "vistasYT": 79524,
    "duracionSeg": 7979
   },
   {
@@ -5132,7 +5134,7 @@
      "yt": "b3aqCKKti-0"
     }
    ],
-   "vistasYT": 48534,
+   "vistasYT": 48993,
    "duracionSeg": 1079
   },
   {
@@ -5159,7 +5161,7 @@
      "yt": "8tS7FwdOuR8"
     }
    ],
-   "vistasYT": 285,
+   "vistasYT": 287,
    "duracionSeg": 486
   },
   {
@@ -5237,7 +5239,7 @@
      "yt": "BL4cNq0hQ4c"
     }
    ],
-   "vistasYT": 1466,
+   "vistasYT": 1479,
    "duracionSeg": 616
   },
   {
@@ -5263,7 +5265,7 @@
      "yt": "_MU-DgUTgFk"
     }
    ],
-   "vistasYT": 35984,
+   "vistasYT": 36137,
    "duracionSeg": 1374
   },
   {
@@ -5289,7 +5291,7 @@
      "yt": "VExu38X8Kwk"
     }
    ],
-   "vistasYT": 26287,
+   "vistasYT": 26290,
    "duracionSeg": 1675
   },
   {
@@ -5315,7 +5317,7 @@
      "yt": "ezuntS7fyZw"
     }
    ],
-   "vistasYT": 598394,
+   "vistasYT": 601218,
    "duracionSeg": 4269
   },
   {
@@ -5341,7 +5343,7 @@
      "yt": "UoDAW0t2pn8"
     }
    ],
-   "vistasYT": 37085,
+   "vistasYT": 38094,
    "duracionSeg": 5657
   },
   {
@@ -5360,7 +5362,6 @@
    "portada": "portadas-hd/ficcion-nerd-novia-robot-baile.jpg",
    "completa": true,
    "foco": 22,
-   "nueva": true,
    "partes": [
     {
      "n": "Historia completa",
@@ -5368,7 +5369,7 @@
      "yt": "ae-nSkg4KoI"
     }
    ],
-   "vistasYT": 372516,
+   "vistasYT": 372512,
    "duracionSeg": 3440
   },
   {
@@ -5387,7 +5388,6 @@
    "portada": "portadas-hd/ficcion-esposa-robot-cyber-bride.jpg",
    "completa": true,
    "foco": 50,
-   "nueva": true,
    "partes": [
     {
      "n": "Historia completa",
@@ -5395,7 +5395,7 @@
      "yt": "IzxXQY2jx2c"
     }
    ],
-   "vistasYT": 899587,
+   "vistasYT": 899638,
    "duracionSeg": 5441
   },
   {
@@ -5414,7 +5414,6 @@
    "portada": "portadas-hd/ficcion-android-cop-policia-futuro.jpg",
    "completa": true,
    "foco": 78,
-   "nueva": true,
    "partes": [
     {
      "n": "Historia completa",
@@ -5441,7 +5440,6 @@
    "portada": "portadas-hd/ficcion-guerra-androides-futuro.jpg",
    "completa": true,
    "foco": 50,
-   "nueva": true,
    "partes": [
     {
      "n": "Historia completa",
@@ -5449,7 +5447,7 @@
      "yt": "uz0AdgqvjZw"
     }
    ],
-   "vistasYT": 233880,
+   "vistasYT": 233884,
    "duracionSeg": 5355
   },
   {
@@ -5468,7 +5466,6 @@
    "portada": "portadas-hd/ficcion-robot-madre-ultima-humana.jpg",
    "completa": true,
    "foco": 50,
-   "nueva": true,
    "partes": [
     {
      "n": "Historia completa",
@@ -5476,7 +5473,7 @@
      "yt": "vmWPJTZIktA"
     }
    ],
-   "vistasYT": 147556,
+   "vistasYT": 147585,
    "duracionSeg": 6812
   },
   {
@@ -5495,7 +5492,6 @@
    "portada": "portadas-hd/ficcion-robots-guerra-monstruos.jpg",
    "completa": true,
    "foco": 50,
-   "nueva": true,
    "partes": [
     {
      "n": "Historia completa",
@@ -5503,7 +5499,7 @@
      "yt": "ZMId-MuX0No"
     }
    ],
-   "vistasYT": 1136931,
+   "vistasYT": 1137224,
    "duracionSeg": 7914
   },
   {
@@ -5522,7 +5518,6 @@
    "portada": "portadas-hd/ficcion-humano-vs-ia.jpg",
    "completa": true,
    "foco": 50,
-   "nueva": true,
    "partes": [
     {
      "n": "Historia completa",
@@ -5530,7 +5525,7 @@
      "yt": "bVxveZhYAQ4"
     }
    ],
-   "vistasYT": 124672,
+   "vistasYT": 124691,
    "duracionSeg": 5643
   },
   {
@@ -5549,7 +5544,6 @@
    "portada": "portadas-hd/ficcion-ciborg-humano-artificial.jpg",
    "completa": true,
    "foco": 50,
-   "nueva": true,
    "partes": [
     {
      "n": "Historia completa",
@@ -5557,7 +5551,7 @@
      "yt": "2T70OXQ4jOw"
     }
    ],
-   "vistasYT": 9508,
+   "vistasYT": 9509,
    "duracionSeg": 5258
   },
   {
@@ -5576,7 +5570,6 @@
    "portada": "portadas-hd/ficcion-androide-ascenso-maquinas.jpg",
    "completa": true,
    "foco": 35,
-   "nueva": true,
    "partes": [
     {
      "n": "Historia completa",
@@ -5584,8 +5577,259 @@
      "yt": "QlKteJdGSkE"
     }
    ],
-   "vistasYT": 6903,
+   "vistasYT": 6912,
    "duracionSeg": 5131
+  },
+  {
+   "id": "fantasia-hijo-invierno-dragon",
+   "yt": "SCB50Jz_xyo",
+   "foco": 30,
+   "titulo": "El hijo del invierno: dio a luz un bebé dragón y el pueblo quiso matarlo",
+   "resumen": "Maira da a luz en secreto a un bebé dragón de escamas blancas en una aldea atrapada por el hielo. Con ayuda de la partera lo esconde y lo protege de todo el pueblo que quiere verlo muerto. Película de fantasía completa en español latino.",
+   "tags": [
+    "fantasia",
+    "dragon",
+    "madre",
+    "pueblo",
+    "secreto",
+    "invierno"
+   ],
+   "claves": "fantasia dragon bebe madre pueblo nieve hielo secreto magia hijo invierno aldea",
+   "portada": "portadas-hd/fantasia-hijo-invierno-dragon.jpg",
+   "completa": true,
+   "nueva": true,
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "SCB50Jz_xyo"
+    }
+   ],
+   "vistasYT": 74438,
+   "duracionSeg": 1721
+  },
+  {
+   "id": "ficcion-naturaleza-rebela-humanidad",
+   "yt": "xt645Hhi8qg",
+   "foco": 50,
+   "titulo": "La naturaleza se rebeló contra la humanidad",
+   "resumen": "En un futuro cercano, científicos crean un agente para frenar la desertificación y salvar la Tierra, pero las plantas despiertan, mutan y se vuelven contra la humanidad. Ciencia ficción completa con doblaje en español.",
+   "tags": [
+    "ficcion",
+    "futuro",
+    "apocalipsis",
+    "naturaleza",
+    "supervivencia"
+   ],
+   "claves": "ficcion futuro apocalipsis naturaleza plantas rebelion tierra ciencia ficcion supervivencia mundo",
+   "portada": "portadas-hd/ficcion-naturaleza-rebela-humanidad.jpg",
+   "completa": true,
+   "nueva": true,
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "xt645Hhi8qg"
+    }
+   ],
+   "vistasYT": 19860,
+   "duracionSeg": 5351
+  },
+  {
+   "id": "suegra-quito-trapiche-viuda",
+   "yt": "6UzNtzwCqE0",
+   "foco": 35,
+   "titulo": "Su suegra le quitó el trapiche al enviudar, pero sus 3 hijas no se dejaron",
+   "resumen": "Al morir su esposo, la suegra y el cuñado echan a Herlinda de la casa y se quedan con el trapiche y la receta familiar. Con sus tres hijas levanta su propia marca desde un trapiche abandonado y defiende su trabajo ante el juez. Historia completa en español.",
+   "tags": [
+    "suegra",
+    "viuda",
+    "hijas",
+    "herencia",
+    "pueblo",
+    "justicia"
+   ],
+   "claves": "suegra viuda hijas trapiche herencia piloncillo pueblo familia justicia echaron casa",
+   "portada": "portadas-hd/suegra-quito-trapiche-viuda.jpg",
+   "completa": true,
+   "nueva": true,
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "6UzNtzwCqE0"
+    }
+   ],
+   "vistasYT": 1144,
+   "duracionSeg": 1859
+  },
+  {
+   "id": "madre-pidiendo-limosna-16-anos",
+   "yt": "xbwcngH-lZo",
+   "foco": 68,
+   "titulo": "Encontró a su madre pidiendo limosna: 16 años la creyó muerta por una trampa de su esposo",
+   "resumen": "Claudia reconoce la canción de cuna de su madre en una anciana que pide limosna en el atrio. Su esposo les mintió a las dos durante 16 años para quedarse con la fonda familiar. Novela completa en español.",
+   "tags": [
+    "madre",
+    "secreto",
+    "esposo",
+    "engano",
+    "justicia",
+    "familia"
+   ],
+   "claves": "madre limosna muerta esposo trampa secreto hija fonda herencia engano reencuentro",
+   "portada": "portadas-hd/madre-pidiendo-limosna-16-anos.jpg",
+   "completa": true,
+   "nueva": true,
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "xbwcngH-lZo"
+    }
+   ],
+   "vistasYT": 246548,
+   "duracionSeg": 3062
+  },
+  {
+   "id": "pueblo-esposa-vendiendo-platanos",
+   "yt": "7xCon2lKd-0",
+   "foco": 70,
+   "titulo": "Volvió al pueblo y vio a su esposa vendiendo plátanos con su hija",
+   "resumen": "Rafael regresa tras tres años convencido de que el dinero que mandaba alcanzaba, y encuentra a su esposa y su hija vendiendo plátanos para sobrevivir. Su hermano se quedaba con casi todo. Historia completa en español.",
+   "tags": [
+    "pueblo",
+    "regreso",
+    "esposa",
+    "hija",
+    "millonario",
+    "familia"
+   ],
+   "claves": "pueblo regreso millonario esposa hija platanos hermano robo dinero familia campo",
+   "portada": "portadas-hd/pueblo-esposa-vendiendo-platanos.jpg",
+   "completa": true,
+   "nueva": true,
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "7xCon2lKd-0"
+    }
+   ],
+   "vistasYT": 152454,
+   "duracionSeg": 1587
+  },
+  {
+   "id": "regreso-diez-anos-norte-pordiosero",
+   "yt": "okq_FHCQdN8",
+   "foco": 12,
+   "titulo": "Tras diez años en el norte, volvió disfrazado de pordiosero a probar a su esposa",
+   "resumen": "Joaquín trabajó diez años en Houston mandando dinero cada mes y regresa millonario, pero antes de decirlo llega a su casa disfrazado de pordiosero para saber si aún lo esperan con amor. Novela completa en español.",
+   "tags": [
+    "regreso",
+    "millonario",
+    "esposa",
+    "pueblo",
+    "mendigo",
+    "familia"
+   ],
+   "claves": "regreso norte millonario pordiosero mendigo esposa pueblo prueba houston familia",
+   "portada": "portadas-hd/regreso-diez-anos-norte-pordiosero.jpg",
+   "completa": true,
+   "nueva": true,
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "okq_FHCQdN8"
+    }
+   ],
+   "vistasYT": 31318,
+   "duracionSeg": 4040
+  },
+  {
+   "id": "venganza-limpiadora-duena-hotel",
+   "yt": "T1r42exkTS8",
+   "foco": 48,
+   "titulo": "La limpiadora es la dueña: heredó el hotel donde la humillaban",
+   "resumen": "Lucía limpia el lujoso Hotel Aurora y descubre que heredó el grupo dueño del hotel. Oculta su identidad para desenmascarar a quienes destruyeron a su familia. Novela completa en español, todos los capítulos en una sola historia.",
+   "tags": [
+    "venganza",
+    "heredera",
+    "hotel",
+    "secreto",
+    "jefa",
+    "amor"
+   ],
+   "claves": "venganza limpiadora duena hotel heredera herencia secreto identidad jefa humillacion",
+   "portada": "portadas-hd/venganza-limpiadora-duena-hotel.jpg",
+   "completa": true,
+   "nueva": true,
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "T1r42exkTS8"
+    }
+   ],
+   "vistasYT": 154,
+   "duracionSeg": 3589
+  },
+  {
+   "id": "jefa-cunada-olor-cemento",
+   "yt": "7XI_wv_PV3w",
+   "foco": 10,
+   "titulo": "Humilló a su cuñada porque olía a cemento, sin saber que era la presidenta",
+   "resumen": "En la fiesta del penthouse le vacían vino encima por sus botas embarradas y su olor a obra. Nadie sabía que Valeria era la presidenta del grupo dueño de todo. Historia completa en español.",
+   "tags": [
+    "jefa",
+    "humillacion",
+    "cunada",
+    "presidenta",
+    "familia",
+    "justicia"
+   ],
+   "claves": "jefa presidenta cunada cemento obra humillacion vino penthouse familia justicia",
+   "portada": "portadas-hd/jefa-cunada-olor-cemento.jpg",
+   "completa": true,
+   "nueva": true,
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "7XI_wv_PV3w"
+    }
+   ],
+   "vistasYT": 40884,
+   "duracionSeg": 1162
+  },
+  {
+   "id": "epoca-duque-fingio-ruina-apicultora",
+   "yt": "ODlpxJicLOM",
+   "foco": 30,
+   "titulo": "El duque fingió su ruina y solo la apicultora se quedó",
+   "resumen": "Inglaterra, 1867: el duque Julian finge haberlo perdido todo tras oír que su prometida solo quiere el título. Solo Clara, una apicultora endeudada, lo acoge sin preguntar quién es. Novela de época completa en español, con final feliz.",
+   "tags": [
+    "epoca",
+    "duque",
+    "amor",
+    "apicultora",
+    "secreto",
+    "pueblo"
+   ],
+   "claves": "epoca duque apicultora amor inglaterra 1867 ruina prometida pueblo abejas miel",
+   "portada": "portadas-hd/epoca-duque-fingio-ruina-apicultora.jpg",
+   "completa": true,
+   "nueva": true,
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "ODlpxJicLOM"
+    }
+   ],
+   "vistasYT": 1866,
+   "duracionSeg": 2173
   }
  ]
 }
