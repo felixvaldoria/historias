@@ -151,53 +151,90 @@ body.claro .barraInferior{background:rgba(246,246,248,.97);border-top-color:rgba
 .reel .video-fondo iframe{position:absolute;top:50%;left:50%;border:none;pointer-events:none;
   width:max(100vw,177.78dvh);height:max(100dvh,56.25vw);
   transform:translate(-50%,-50%)}
-/* Velo como el de Facebook: leve arriba para la cabecera y fuerte abajo,
-   donde van título y «Ver completa» (y tapa restos de letras de portada) */
+/* Variante B equilibrada escogida por Felix: la foto respira, velo leve
+   arriba para las pestañas y suave abajo, sin tapar la escena. */
 .reel .velo{position:absolute;inset:0;pointer-events:none;
-  background:linear-gradient(180deg,rgba(0,0,0,.38) 0%,rgba(0,0,0,0) 16%,
-    rgba(0,0,0,0) 42%,rgba(0,0,0,.58) 64%,rgba(0,0,0,.9) 82%,rgba(0,0,0,.96) 100%)}
-.reel .info{position:absolute;left:0;right:74px;bottom:0;
-  padding:12px 4px calc(24px + env(safe-area-inset-bottom)) 14px}
-.reel .insignia{display:block;font-size:12px;font-weight:700;color:#ffd7df;
+  background:linear-gradient(180deg,rgba(0,0,0,.34) 0%,rgba(0,0,0,0) 17%,
+    rgba(0,0,0,0) 48%,rgba(0,0,0,.34) 68%,rgba(0,0,0,.72) 87%,rgba(0,0,0,.88) 100%)}
+.reel .info{position:absolute;left:0;right:82px;bottom:0;z-index:4;
+  padding:12px 4px calc(34px + env(safe-area-inset-bottom)) 18px}
+/* Una sola etiqueta de tema, en pastilla translúcida como la maqueta B */
+.reel .etiqueta{display:inline-flex;align-items:center;border-radius:999px;
+  border:1px solid rgba(255,255,255,.30);
+  background:linear-gradient(145deg,rgba(255,255,255,.24),rgba(0,0,0,.30) 55%,rgba(255,255,255,.12));
+  backdrop-filter:blur(10px) saturate(150%);-webkit-backdrop-filter:blur(10px) saturate(150%);
+  box-shadow:inset 0 1px 1px rgba(255,255,255,.55),0 6px 18px rgba(0,0,0,.28);
+  padding:7px 15px;font-size:14.5px;font-weight:600;color:#fff;
+  text-shadow:0 1px 6px rgba(0,0,0,.7)}
+.reel .insignia{display:block;font-size:12.5px;font-weight:700;color:#ffd7df;
   margin-bottom:3px;text-shadow:0 1px 6px rgba(0,0,0,.8)}
-/* Título corto, una sola línea, como el pie del reel de Facebook */
-.reel h2{margin:0 0 5px;font-size:15.5px;font-weight:600;line-height:1.3;
-  text-shadow:0 1px 8px rgba(0,0,0,.75);
-  white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
-.reel h2.expandido{white-space:normal;overflow:visible}
-.ver-titulo{display:block;border:none;background:none;cursor:pointer;padding:2px 0 4px;
-  font-family:inherit;font-size:13px;font-weight:700;color:#ffd7df;
+/* Título grande en dos líneas, como la maqueta B; «ver más» lo despliega */
+.reel h2{margin:13px 0 2px;font-size:21px;font-weight:750;line-height:1.28;
+  text-shadow:0 1px 9px rgba(0,0,0,.78);
+  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.reel h2.expandido{display:block;-webkit-line-clamp:unset;overflow:visible}
+.ver-titulo{display:block;border:none;background:none;cursor:pointer;padding:3px 0 12px;
+  font-family:inherit;font-size:14.5px;font-weight:500;color:#fff;
   text-shadow:0 1px 8px rgba(0,0,0,.85)}
 .ver-titulo:active{transform:scale(.96)}
-/* Ver completa discreto: texto, sin pastilla gigante encima de la imagen */
-.ver-completa{display:inline-block;border:none;background:none;cursor:pointer;
-  padding:4px 0;font-size:15px;font-weight:700;color:#fff;font-family:inherit;
-  text-shadow:0 1px 8px rgba(0,0,0,.8)}
-.ver-completa:active{transform:scale(.96)}
+/* Detalle guardado tras «ver más»: motivo, estado y opciones secundarias
+   no cargan el reel, pero ninguna función se pierde */
+.detalle-reel{display:none;margin:0 0 12px}
+.detalle-reel.visible{display:block}
+.detalle-reel .opciones{display:flex;gap:8px;flex-wrap:wrap;margin-top:9px}
+.detalle-reel .opciones button{display:inline-flex;align-items:center;gap:6px;
+  border:none;cursor:pointer;border-radius:999px;padding:8px 13px;
+  background:rgba(0,0,0,.45);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);
+  color:#fff;font-family:inherit;font-size:13px;font-weight:650}
+.detalle-reel .opciones button:active{transform:scale(.96)}
+.detalle-reel .opciones button.marcado{color:#ff8fa5}
+.detalle-reel .opciones .ic{display:block;line-height:0}
+.detalle-reel .opciones svg{width:16px;height:16px;fill:#fff;stroke:#fff}
+/* Botón rosa grande «Ver completa», como la maqueta B */
+.ver-completa{display:inline-block;border:none;cursor:pointer;border-radius:999px;
+  background:#ff2e63;color:#fff;padding:15px 34px;font-size:17px;font-weight:800;
+  font-family:inherit;box-shadow:0 8px 24px rgba(255,46,99,.35),0 4px 16px rgba(0,0,0,.4)}
+.ver-completa:active{transform:scale(.97)}
 /* Enlace compartido: salida clara al catálogo completo, que nadie crea
    que NovelaYa es solo esa historia */
 .ver-mas{display:inline-block;margin-left:10px;border:none;cursor:pointer;
-  background:#ff4d6d;color:#fff;border-radius:999px;padding:8px 15px;
-  font-size:14.5px;font-weight:700;font-family:inherit;
+  background:rgba(255,255,255,.94);color:#111;border-radius:999px;padding:14px 19px;
+  font-size:15px;font-weight:800;font-family:inherit;
   box-shadow:0 4px 16px rgba(0,0,0,.45)}
 .ver-mas:active{transform:scale(.96)}
 .desliza-mas{display:block;margin-top:7px;font-size:12.5px;color:#ffd7df;
   text-shadow:0 1px 6px rgba(0,0,0,.8);animation:deslizaHint 1.6s ease-in-out infinite}
 @keyframes deslizaHint{0%,100%{transform:translateY(0);opacity:.85}50%{transform:translateY(4px);opacity:1}}
 .barra h1{cursor:pointer}
-/* Columna lateral como la de la captura: solo iconos blancos con sombra,
-   sin etiquetas ni círculos. Compartir, un poco más grande. */
-.lateral{position:absolute;right:10px;bottom:92px;display:flex;flex-direction:column;
-  gap:21px;align-items:center;z-index:5}
-.lateral button{width:44px;height:44px;padding:5px;border:none;background:none;color:#fff;
-  cursor:pointer;display:flex;align-items:center;justify-content:center;
-  filter:drop-shadow(0 2px 6px rgba(0,0,0,.8))}
+/* Columna lateral B: solo 3 iconos —corazón, guardar y compartir— en
+   círculos translúcidos, sin etiquetas, como la maqueta escogida */
+.lateral{position:absolute;right:12px;bottom:172px;display:flex;flex-direction:column;
+  gap:24px;align-items:center;z-index:5}
+/* Liquid glass como antes: cristal líquido translúcido, desenfoque con
+   saturación, borde luminoso, brillo especular arriba y sombra suave */
+.lateral button{position:relative;overflow:hidden;width:52px;height:52px;padding:0;
+  border:1px solid rgba(255,255,255,.38);border-radius:50%;
+  background:linear-gradient(145deg,rgba(255,255,255,.28),rgba(255,255,255,.08) 45%,rgba(255,255,255,.16));
+  backdrop-filter:blur(10px) saturate(160%);-webkit-backdrop-filter:blur(10px) saturate(160%);
+  box-shadow:inset 0 1px 1px rgba(255,255,255,.65),inset 0 -8px 14px rgba(255,255,255,.10),
+    inset 6px 0 12px rgba(255,255,255,.08),0 8px 22px rgba(0,0,0,.35);
+  color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center}
+.lateral button::before{content:"";position:absolute;left:7px;right:7px;top:4px;height:42%;
+  border-radius:999px;pointer-events:none;
+  background:linear-gradient(180deg,rgba(255,255,255,.55),rgba(255,255,255,0))}
 .lateral button:active{transform:scale(.9)}
-.lateral .ic{display:block;line-height:0}
-.lateral svg{width:32px;height:32px;fill:#fff;stroke:#fff}
+.lateral .ic{position:relative;z-index:1;display:block;line-height:0;
+  filter:drop-shadow(0 1px 4px rgba(0,0,0,.55))}
+.lateral svg{width:30px;height:30px;fill:#fff;stroke:#fff}
 .lateral button.marcado{color:#ff4d6d}
 .lateral button.marcado svg{fill:#ff4d6d;stroke:#ff4d6d}
-.lateral button[data-compartir] svg{width:37px;height:37px}
+.lateral button.marcado svg path{fill:#ff4d6d;stroke:#ff4d6d}
+/* Like = corazón: blanco en contorno, rojo relleno al tocarlo */
+.lateral button[data-gusta].marcado{border-color:rgba(255,120,150,.65);
+  background:linear-gradient(145deg,rgba(255,90,130,.38),rgba(255,23,68,.16) 50%,rgba(255,23,68,.28))}
+.lateral button[data-gusta].marcado svg,
+.lateral button[data-gusta].marcado svg path{fill:#ff1744;stroke:#ff1744}
+.lateral button[data-compartir] svg{width:32px;height:32px}
 /* Vida al tocar: salto corto del icono y corazón que sube al dar me gusta */
 @keyframes saltoIcono{0%{transform:scale(1)}35%{transform:scale(1.35) rotate(-6deg)}
   65%{transform:scale(.92)}100%{transform:scale(1)}}
@@ -206,7 +243,7 @@ body.claro .barraInferior{background:rgba(246,246,248,.97);border-top-color:rgba
   25%{opacity:1}100%{opacity:0;transform:translate(-50%,-130px) scale(1.25) rotate(8deg)}}
 .corazon-flota{position:absolute;right:26px;bottom:340px;z-index:6;pointer-events:none;
   animation:corazonSube .9s ease-out forwards;filter:drop-shadow(0 3px 8px rgba(0,0,0,.6))}
-.corazon-flota svg{width:44px;height:44px;fill:#ff4d6d}
+.corazon-flota svg{width:44px;height:44px;fill:#ff1744}
 .vacio{height:100dvh;display:flex;align-items:center;justify-content:center;text-align:center;color:#ccc;padding:30px;font-size:16px;line-height:1.6}
 /* Tarjeta final del feed: comunicado de historias nuevas todos los días */
 .fin-feed{display:flex;align-items:center;justify-content:center;
@@ -244,10 +281,13 @@ body.claro .barraInferior{background:rgba(246,246,248,.97);border-top-color:rgba
 .capitulos button.vista-parte{color:#888}
 .aviso{color:#999;font-size:12px;text-align:center;padding:8px 16px 0;margin:0}
 /* Cuenta local y ajustes */
-#btnCuenta{flex:0 0 auto;width:34px;height:34px;border-radius:50%;
-  border:2px solid rgba(255,255,255,.9);background:rgba(0,0,0,.25);color:#fff;
-  font-size:15px;cursor:pointer;padding:0;display:flex;align-items:center;justify-content:center;
-  filter:drop-shadow(0 1px 5px rgba(0,0,0,.8))}
+#btnCuenta{flex:0 0 auto;width:36px;height:36px;border-radius:50%;
+  border:1px solid rgba(255,255,255,.45);
+  background:linear-gradient(145deg,rgba(255,255,255,.30),rgba(255,255,255,.08) 50%,rgba(255,255,255,.18));
+  backdrop-filter:blur(10px) saturate(160%);-webkit-backdrop-filter:blur(10px) saturate(160%);
+  box-shadow:inset 0 1px 1px rgba(255,255,255,.65),0 6px 18px rgba(0,0,0,.32);
+  color:#fff;font-size:15px;cursor:pointer;padding:0;display:flex;align-items:center;justify-content:center;
+  text-shadow:0 1px 4px rgba(0,0,0,.6)}
 #btnCuenta:active{transform:scale(.92)}
 .panel{position:fixed;inset:0;z-index:35;background:rgba(0,0,0,.55);display:none}
 .panel.abierto{display:block}
@@ -324,13 +364,9 @@ body.claro .panel .filaAjuste{border-bottom-color:#e5e5e8}
 .destacada .dPlay{margin-left:auto;flex:0 0 auto;width:42px;height:42px;border-radius:50%;
   background:#ff4d6d;color:#fff;display:flex;align-items:center;justify-content:center;font-size:16px}
 body.claro .destacada{background:#f0f0f2;color:#111}
-/* Motivo personal en el reel: una línea pequeña, solo cuando hay motivo */
-.reel .razon{display:block;font-size:12px;color:#ffd7df;margin-bottom:2px;
+/* Motivo personal: vive tras «ver más», no carga la foto */
+.reel .razon{display:block;font-size:12.5px;color:#ffd7df;margin-bottom:2px;
   text-shadow:0 1px 6px rgba(0,0,0,.85);white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
-.no-interesa{display:inline-block;margin-left:12px;border:none;background:none;cursor:pointer;
-  padding:4px 0;font-size:13px;color:rgba(255,255,255,.75);font-family:inherit;
-  text-shadow:0 1px 8px rgba(0,0,0,.8)}
-.no-interesa:active{transform:scale(.96)}
 /* Ranking y duración en cuadritos */
 .cuadrito .puestoC{position:absolute;top:5px;left:5px;background:rgba(0,0,0,.72);color:#ffd98a;
   font-size:11px;font-weight:800;border-radius:999px;padding:2px 8px;z-index:2}
@@ -578,7 +614,10 @@ const COLECCIONES={
 const NOMBRES_TEMA={fantasia:'Fantasía',ficcion:'Ficción',amor:'Amor',venganza:'Venganza',
   millonario:'Millonario',secreto:'Secreto',epoca:'Época',herencia:'Herencia',
   familia:'Familia',mendigo:'Mendigo',humillacion:'Humillación y justicia',
-  anime:'Anime',donghua:'Donghua',munequitos:'Muñequitos'};
+  anime:'Anime',donghua:'Donghua',munequitos:'Muñequitos',jefa:'Jefa',regreso:'Regreso',
+  esposo:'Esposo',pueblo:'Pueblo',madre:'Madre',justicia:'Justicia',suegra:'Suegra',
+  'matrimonio-contrato':'Matrimonio por contrato',divorcio:'Divorcio',gemelas:'Gemelas',
+  traicion:'Traición',heredera:'Heredera',jefe:'Jefe'};
 function razonPara(h){
   const gustada=historias.find(x=>x.id!==h.id&&gustos[x.id]===1
     &&x.tags.some(t=>h.tags.includes(t)));
@@ -648,7 +687,9 @@ const ICONOS={
   guardar:svgI('<path d="M6.5 3h11v18l-5.5-4.2L6.5 21z" fill="rgba(255,255,255,.22)"/>'),
   sonidoSi:svgI('<path d="M3.5 9.5v5h3.7L12.5 19V5L7.2 9.5z" stroke="none"/><path d="M15.5 9a4.4 4.4 0 0 1 0 6M18.2 6.6a8 8 0 0 1 0 10.8" fill="none"/>'),
   sonidoNo:svgI('<path d="M3.5 9.5v5h3.7L12.5 19V5L7.2 9.5z" stroke="none"/><path d="m16 9.5 5 5m0-5-5 5" fill="none"/>'),
-  corazon:svgI('<path d="M12 20.7S3.8 15.6 2.6 10.9C1.7 7.4 4 4.5 7.2 4.5c1.9 0 3.7 1 4.8 2.7 1.1-1.7 2.9-2.7 4.8-2.7 3.2 0 5.5 2.9 4.6 6.4C20.2 15.6 12 20.7 12 20.7z" stroke="none"/>',true)
+  corazon:svgI('<path d="M12 20.7S3.8 15.6 2.6 10.9C1.7 7.4 4 4.5 7.2 4.5c1.9 0 3.7 1 4.8 2.7 1.1-1.7 2.9-2.7 4.8-2.7 3.2 0 5.5 2.9 4.6 6.4C20.2 15.6 12 20.7 12 20.7z" stroke="none"/>',true),
+  /* Like en corazón de contorno; al tocarlo, CSS lo rellena de rojo */
+  corazonLinea:svgI('<path d="M12 20.7S3.8 15.6 2.6 10.9C1.7 7.4 4 4.5 7.2 4.5c1.9 0 3.7 1 4.8 2.7 1.1-1.7 2.9-2.7 4.8-2.7 3.2 0 5.5 2.9 4.6 6.4C20.2 15.6 12 20.7 12 20.7z" fill="rgba(255,255,255,.10)"/>')
 };
 const botonLateral=(attr,id,icono,etiqueta,marcado)=>
   '<button '+attr+'="'+id+'" class="'+(marcado?'marcado':'')+'" aria-label="'+etiqueta+'" title="'+etiqueta+'">'
@@ -709,23 +750,32 @@ function reel(h,idx,total){
     +'</div>'
     +'<div class="velo"></div>'
     +'<div class="info">'
+    /* B equilibrada: una etiqueta, título con «ver más» y botón rosa.
+       Motivo, estado, No me gusta, No me interesa y Sonido viven tras
+       «ver más» para no cargar la foto sin perder ninguna función. */
+    +'<span class="etiqueta">'+esc(NOMBRES_TEMA[h.tags[0]]
+      ||h.tags[0].replace(/-/g,' ').replace(/^./,c=>c.toUpperCase()))+'</span>'
+    +'<h2>'+esc(h.titulo)+'</h2>'
+    +(h.titulo.length>52?'<button class="ver-titulo" data-ver-titulo="1" '
+      +'aria-expanded="false">ver más</button>':'')
+    +'<div class="detalle-reel">'
     +(razonPara(h)?'<span class="razon">'+esc(razonPara(h))+'</span>':'')
     +insignia
-    +'<h2>'+esc(h.titulo)+'</h2>'
-    +(h.titulo.length>40?'<button class="ver-titulo" data-ver-titulo="1" '
-      +'aria-expanded="false">ver más</button>':'')
-    +'<button class="ver-completa" data-completa="'+h.id+'">▶ Ver completa</button>'
-    +'<button class="no-interesa" data-no-interesa="'+h.id+'">No me interesa</button>'
+    +'<div class="opciones">'
+    +'<button data-nogusta="'+h.id+'" class="'+(gustos[h.id]===-1?'marcado':'')+'">No me gusta</button>'
+    +'<button data-no-interesa="'+h.id+'">No me interesa</button>'
+    +'<button data-sonido="'+h.id+'"><span class="ic">'
+    +(sonido?ICONOS.sonidoSi:ICONOS.sonidoNo)+'</span>Sonido</button>'
+    +'</div></div>'
+    +'<button class="ver-completa" data-completa="'+h.id+'">Ver completa</button>'
     +(verDirecto&&h.id===verDirecto
       ? '<button class="ver-mas" data-ver-mas="1">Ver más historias ↓</button>'
         +'<span class="desliza-mas">Desliza hacia abajo: hay muchas más historias completas</span>'
       : '')
     +'</div>'
     +'<div class="lateral">'
-    +botonLateral('data-gusta',h.id,ICONOS.gusta,'Me gusta',gustos[h.id]===1)
-    +botonLateral('data-nogusta',h.id,ICONOS.nogusta,'No',gustos[h.id]===-1)
+    +botonLateral('data-gusta',h.id,ICONOS.corazonLinea,'Me gusta',gustos[h.id]===1)
     +botonLateral('data-guardar',h.id,ICONOS.guardar,'Guardar para después',miLista.includes(h.id))
-    +botonLateral('data-sonido',h.id,sonido?ICONOS.sonidoSi:ICONOS.sonidoNo,'Sonido',false)
     +botonLateral('data-compartir',h.id,ICONOS.compartir,'Compartir esta historia',false)
     +'</div>'
     +'</article>';
@@ -1110,6 +1160,8 @@ document.addEventListener('click',async e=>{
     sonidoUI('toque');
     const titulo=verTitulo.closest('.info').querySelector('h2');
     const abierto=titulo.classList.toggle('expandido');
+    const detalle=verTitulo.closest('.info').querySelector('.detalle-reel');
+    if(detalle)detalle.classList.toggle('visible',abierto);
     verTitulo.textContent=abierto?'ver menos':'ver más';
     verTitulo.setAttribute('aria-expanded',abierto?'true':'false');
     return;
