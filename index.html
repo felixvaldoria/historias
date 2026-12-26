@@ -41,6 +41,10 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Ar
 #btnPide{background:#ff4d6d;color:#fff}
 #btnPerfilMenu{background:#232326;color:#fff}
 body.claro #btnPerfilMenu{background:#eee;color:#111}
+#btnDespues,#btnSeguirMenu{background:#232326;color:#fff;font-size:13.5px;white-space:nowrap;padding:13px 6px}
+body.claro #btnDespues,body.claro #btnSeguirMenu{background:#eee;color:#111}
+.accionesMenu button.activoMenu,#btnDespues.activoMenu,#btnSeguirMenu.activoMenu{background:#fff;color:#000}
+.accionesMenu .conteoMenu{opacity:.65;font-weight:600}
 #toast{position:fixed;left:50%;bottom:96px;transform:translateX(-50%) translateY(16px);z-index:30;
   background:rgba(20,20,20,.92);color:#fff;border-radius:999px;padding:10px 18px;font-size:14px;
   opacity:0;pointer-events:none;transition:.3s;white-space:nowrap}
@@ -68,8 +72,15 @@ body.claro #btnPerfilMenu{background:#eee;color:#111}
 #cuadricula::-webkit-scrollbar{display:none}
 @media (min-width:640px){#cuadricula{grid-template-columns:repeat(6,1fr);
   grid-auto-rows:calc((min(100vw,900px) - 76px)/6*1.5)}}
+.cuadritoWrap{position:relative;width:100%;height:100%}
 .cuadrito{position:relative;width:100%;height:100%;border:none;padding:0;cursor:pointer;background:#232326;
-  border-radius:10px;overflow:hidden;font-family:inherit;text-align:left}
+  border-radius:10px;overflow:hidden;font-family:inherit;text-align:left;display:block}
+.quitarC{position:absolute;top:5px;right:5px;z-index:2;width:26px;height:26px;border:none;
+  border-radius:50%;background:rgba(0,0,0,.72);color:#fff;font-size:13px;cursor:pointer;
+  display:flex;align-items:center;justify-content:center;padding:0}
+.quitarC:active{transform:scale(.9)}
+.progresoC{position:absolute;left:0;right:0;bottom:0;height:4px;background:rgba(255,255,255,.25);z-index:2}
+.progresoC i{display:block;height:100%;background:#ff4d6d}
 .cuadrito:active{transform:scale(.96)}
 .cuadrito img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;
   object-position:center 32%;display:block}
@@ -84,6 +95,10 @@ body.claro #btnPerfilMenu{background:#eee;color:#111}
   font-size:9.5px;font-weight:700;border-radius:999px;padding:2px 7px}
 #cuadricula .sinResultados{grid-column:1/-1;color:#aaa;text-align:center;
   padding:34px 18px;font-size:14.5px;line-height:1.6}
+#cuadricula .sinResultados button{display:block;margin:16px auto 0;border:none;cursor:pointer;
+  background:#ff4d6d;color:#fff;border-radius:999px;padding:14px 22px;
+  font-size:15.5px;font-weight:700;font-family:inherit}
+#cuadricula .sinResultados button:active{transform:scale(.97)}
 /* Reel a pantalla completa */
 #feed{height:100dvh;overflow-y:auto;scroll-snap-type:y mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none}
 #feed::-webkit-scrollbar{display:none}
@@ -220,6 +235,9 @@ body.claro #btnPerfilMenu{background:#eee;color:#111}
 .listaPanel button{display:flex;align-items:center;gap:11px;text-align:left;border:none;cursor:pointer;
   background:#1e1e21;color:#fff;border-radius:13px;padding:9px 12px 9px 9px;font-size:14px;font-family:inherit}
 .listaPanel img{width:64px;height:40px;object-fit:cover;border-radius:8px;flex:0 0 auto}
+.listaPanel .filaPanel{display:flex;gap:8px;align-items:stretch}
+.listaPanel .filaPanel>button:first-child{flex:1;min-width:0}
+.listaPanel .quitarPanel{flex:0 0 auto;width:44px;justify-content:center;font-size:15px;color:#ff7a93}
 .listaPanel .vacia{color:#999;font-size:13.5px}
 .stats{display:flex;gap:10px;margin-top:14px}
 .stats div{flex:1;background:#1e1e21;border-radius:13px;padding:12px;text-align:center}
@@ -260,11 +278,13 @@ body.claro .panel .filaAjuste{border-bottom-color:#e5e5e8}
       <button id="btnPide">✉️ Pide tu historia</button>
       <button id="btnPerfilMenu">👤 Mi perfil</button>
     </div>
+    <div class="accionesMenu">
+      <button id="btnDespues">🔖 Guardar para después <span class="conteoMenu" id="conteoDespues"></span></button>
+      <button id="btnSeguirMenu">▶ Seguir viendo <span class="conteoMenu" id="conteoSeguir"></span></button>
+    </div>
     <div class="filtros" aria-label="Categorías y filtros">
       <button data-filtro="todas" class="activo">Para ti</button>
       <button data-filtro="nuevas">Nuevas</button>
-      <button data-filtro="lista">🔖 Mi lista</button>
-      <button data-filtro="seguir">▶ Seguir viendo</button>
       <button data-filtro="gustan">Me gustan ❤</button>
       <span class="sep"></span>
       <button data-tema="">🎲 De todo</button>
@@ -302,7 +322,7 @@ body.claro .panel .filaAjuste{border-bottom-color:#e5e5e8}
     <div id="visitasNovelaYa"><span class="vacia">Cargando visitas…</span></div>
     <h3>▶ Seguir viendo</h3>
     <div class="listaPanel" id="seguirLista"></div>
-    <h3>🔖 Mi lista</h3>
+    <h3>🔖 Guardar para después</h3>
     <div class="listaPanel" id="miLista"></div>
     <h3>⚙️ Ajustes</h3>
     <div class="filaAjuste"><span>Calidad de video</span>
@@ -503,7 +523,7 @@ function reel(h,idx,total){
     +'<div class="lateral">'
     +botonLateral('data-gusta',h.id,ICONOS.gusta,'Me gusta',gustos[h.id]===1)
     +botonLateral('data-nogusta',h.id,ICONOS.nogusta,'No',gustos[h.id]===-1)
-    +botonLateral('data-guardar',h.id,ICONOS.guardar,'Guardar',miLista.includes(h.id))
+    +botonLateral('data-guardar',h.id,ICONOS.guardar,'Guardar para después',miLista.includes(h.id))
     +botonLateral('data-sonido',h.id,sonido?ICONOS.sonidoSi:ICONOS.sonidoNo,'Sonido',false)
     +botonLateral('data-compartir',h.id,ICONOS.compartir,'Compartir esta historia',false)
     +'</div>'
@@ -602,13 +622,25 @@ $('#feed').addEventListener('scroll',()=>{
    sigue todo el catálogo, no una sola historia encerrada */
 let listaCuadricula=[],cuadritosMostrados=0;
 function cuadritoHTML(h){
-  return '<button class="cuadrito" data-cuadrito="'+h.id+'" aria-label="Ver '+esc(h.titulo)+'">'
+  const p=progreso[h.id];
+  const parte=p?Math.min(p.parte,h.partes.length-1):0;
+  const pct=p?Math.round((parte+1)/h.partes.length*100):0;
+  return '<div class="cuadritoWrap">'
+    +'<button class="cuadrito" data-cuadrito="'+h.id+'" aria-label="Ver '+esc(h.titulo)+'">'
     +'<img loading="lazy" decoding="async" src="portadas-mini/'+h.id+'.jpg"'
     +' onerror="if(!this.dataset.r){this.dataset.r=1;this.src=\'portadas-reel/'+h.id+'.jpg\'}'
     +'else{this.onerror=null;this.src=\'portadas/'+h.id+'.jpg\'}" alt="">'
     +(h.nueva?'<span class="nuevaC">Nueva</span>':'')
-    +(vistas[h.id]?'<span class="vistaC">✓ Vista</span>':'')
-    +'<span class="tituloC">'+esc(h.titulo)+'</span></button>';
+     +(p&&h.partes.length>1?'<span class="vistaC"'+(filtro==='seguir'?' style="right:36px"':'')+'>Cap. '+(parte+1)+' de '+h.partes.length+'</span>'
+      :(vistas[h.id]&&filtro!=='lista'?'<span class="vistaC">✓ Vista</span>':''))
+    +'<span class="tituloC">'+esc(h.titulo)+'</span>'
+    +(p?'<span class="progresoC"><i style="width:'+pct+'%"></i></span>':'')
+    +'</button>'
+    +(filtro==='lista'
+      ?'<button class="quitarC" data-quitar-lista="'+h.id+'" aria-label="Quitar de Guardar para después">✕</button>'
+      :filtro==='seguir'
+      ?'<button class="quitarC" data-quitar-seguir="'+h.id+'" aria-label="Quitar de Seguir viendo">✕</button>':'')
+    +'</div>';
 }
 function anadirCuadritos(){
   const caja=$('#cuadricula');if(!caja||cuadritosMostrados>=listaCuadricula.length)return;
@@ -619,13 +651,34 @@ function anadirCuadritos(){
 function pintarCuadricula(){
   const caja=$('#cuadricula');if(!caja)return;
   listaCuadricula=listaActual();cuadritosMostrados=0;
-  $('#conteoCuadricula').textContent=listaCuadricula.length
-    ? listaCuadricula.length+(listaCuadricula.length===1?' historia completa · toca para verla'
-      :' historias completas · toca una para verla'):'';
-  caja.innerHTML=listaCuadricula.length?''
-    : '<div class="sinResultados">No encontré esa historia.<br>'
-      +'Prueba con otra palabra: mendigo, dragón, venganza…<br>'
-      +'o pídela con «Pide tu historia».</div>';
+  /* Conteos y estado de «Guardar para después» / «Seguir viendo» en el menú */
+  $('#conteoDespues').textContent=miLista.length?'('+miLista.length+')':'';
+  const nSeguir=Object.keys(progreso).length;
+  $('#conteoSeguir').textContent=nSeguir?'('+nSeguir+')':'';
+  $('#btnDespues').classList.toggle('activoMenu',filtro==='lista');
+  $('#btnSeguirMenu').classList.toggle('activoMenu',filtro==='seguir');
+  $('#conteoCuadricula').textContent=!listaCuadricula.length?''
+    : filtro==='lista'?listaCuadricula.length+' guardada'+(listaCuadricula.length===1?'':'s')
+        +' para después · toca una para verla'
+    : filtro==='seguir'?listaCuadricula.length+' empezada'+(listaCuadricula.length===1?'':'s')
+        +' · sigue donde ibas'
+    : listaCuadricula.length+(listaCuadricula.length===1?' historia completa · toca para verla'
+      :' historias completas · toca una para verla');
+  if(listaCuadricula.length)caja.innerHTML='';
+  else if(busqueda.trim()){
+    /* Buscó y no apareció: ahí mismo puede pedirla, con el título ya
+       escrito. El pedido se guarda y se le avisa cuando entre. */
+    caja.innerHTML='<div class="sinResultados">No apareció «'+esc(busqueda.trim())+'» todavía.<br>'
+      +'La buscamos completa y te avisamos aquí cuando entre.'
+      +'<button data-pedir-buscada="1">✉️ Pedir esta historia</button></div>';
+  }
+  else if(filtro==='lista')caja.innerHTML='<div class="sinResultados">🔖 Aún no guardaste ninguna.<br>'
+    +'Toca el marcador en una historia y queda aquí para después.</div>';
+  else if(filtro==='seguir')caja.innerHTML='<div class="sinResultados">▶ Aún no empezaste ninguna.<br>'
+    +'Cuando veas una historia, aquí sigues donde ibas.</div>';
+  else if(filtro==='gustan')caja.innerHTML='<div class="sinResultados">❤ Aún no marcaste ninguna con Me gusta.</div>';
+  else caja.innerHTML='<div class="sinResultados">No encontré historias aquí.<br>'
+    +'Prueba con otra palabra: mendigo, dragón, venganza…</div>';
   caja.scrollTop=0;anadirCuadritos();
 }
 $('#cuadricula').addEventListener('scroll',e=>{
@@ -806,6 +859,23 @@ document.addEventListener('click',async e=>{
     catch(err){window.open('https://wa.me/?text='+encodeURIComponent(texto+' '+url),'_blank');}
     return;
   }
+  const quitarLista=e.target.closest('[data-quitar-lista]');
+  if(quitarLista){
+    sonidoUI('toque');
+    miLista=miLista.filter(x=>x!==quitarLista.dataset.quitarLista);
+    guardar('ny_lista',miLista);
+    document.querySelectorAll('[data-guardar="'+quitarLista.dataset.quitarLista+'"]')
+      .forEach(b=>b.classList.remove('marcado'));
+    toast('Quitada de Guardar para después');pintarCuadricula();return;
+  }
+  const quitarSeguir=e.target.closest('[data-quitar-seguir]');
+  if(quitarSeguir){
+    sonidoUI('toque');
+    delete progreso[quitarSeguir.dataset.quitarSeguir];
+    guardar('ny_progreso',progreso);
+    toast('Quitada de Seguir viendo');pintarCuadricula();return;
+  }
+  if(e.target.closest('[data-pedir-buscada]')){sonidoUI('toque');pedirHistoria(busqueda);return;}
   const cuadrito=e.target.closest('[data-cuadrito]');
   if(cuadrito){abrirDesdeCuadricula(cuadrito.dataset.cuadrito);return;}
   if(e.target.closest('[data-ver-mas]')){sonidoUI('toque');irAlCatalogo();return;}
@@ -828,7 +898,7 @@ document.addEventListener('click',async e=>{
     miLista=miLista.includes(id)?miLista.filter(x=>x!==id):[...miLista,id];
     guardar('ny_lista',miLista);
     document.querySelectorAll('[data-guardar="'+id+'"]').forEach(b=>b.classList.toggle('marcado',miLista.includes(id)));
-    toast(miLista.includes(id)?'Guardada en tu lista':'Quitada de tu lista');
+    toast(miLista.includes(id)?'Guardada para después 🔖':'Quitada de Guardar para después');
     return;
   }
   if(btnCompartir){animarIcono(btnCompartir);sonidoUI('compartir');compartir(btnCompartir.dataset.compartir);return;}
@@ -861,6 +931,15 @@ $('#cerrarBuscar').addEventListener('click',cerrarMenu);
 $('#btnPerfilMenu').addEventListener('click',()=>{
   sonidoUI('toque');cerrarMenu();pintarPanel();$('#panelCuenta').classList.add('abierto');
 });
+/* Guardar para después / Seguir viendo: cuadritos dentro del mismo menú */
+function irAFiltroMenu(f){
+  sonidoUI('toque');filtro=f;tema='';busqueda='';$('#buscador').value='';
+  document.querySelectorAll('[data-filtro]').forEach(x=>x.classList.remove('activo'));
+  document.querySelectorAll('[data-tema]').forEach(x=>x.classList.toggle('activo',x.dataset.tema===''));
+  pintarCuadricula();
+}
+$('#btnDespues').addEventListener('click',()=>irAFiltroMenu('lista'));
+$('#btnSeguirMenu').addEventListener('click',()=>irAFiltroMenu('seguir'));
 $('#verResultados').addEventListener('click',()=>{
   cerrarMenu();pintar();$('#feed').scrollTop=0;
 });
@@ -993,14 +1072,28 @@ function pintarPanel(){
       +'<div class="avatares">'+AVATARES.map(a=>'<button data-avatar="'+a+'" class="'
         +(a===avatarElegido?'elegido':'')+'" aria-label="Avatar '+a+'">'+a+'</button>').join('')+'</div>'
       +'<button class="btnPrincipal" id="crearPerfil">Crear mi cuenta</button>';
-  const item=(h,parte)=>'<button data-abrir-panel="'+h.id+':'+parte+'">'
+  const item=(h,parte,tipo)=>'<div class="filaPanel">'
+    +'<button data-abrir-panel="'+h.id+':'+parte+'">'
     +'<img loading="lazy" style="object-position:'+(h.foco!=null?h.foco:50)+'% 50%" src="portadas-mini/'+h.id+'.jpg" onerror="this.src=\'portadas-reel/'+h.id+'.jpg\'" alt="">'
-    +'<span>'+h.titulo+(h.partes.length>1?'<br><small style="color:#999">Capítulo '+(parte+1)+' de '+h.partes.length+'</small>':'')+'</span></button>';
+    +'<span>'+h.titulo+(h.partes.length>1?'<br><small style="color:#999">Capítulo '+(parte+1)+' de '+h.partes.length+'</small>':'')+'</span></button>'
+    +'<button class="quitarPanel" data-quitar-panel="'+tipo+':'+h.id+'" aria-label="Quitar">✕</button></div>';
   const seguir=Object.entries(progreso).sort((a,b)=>b[1].fecha-a[1].fecha)
-    .map(([id,p])=>{const h=historias.find(x=>x.id===id);return h?item(h,Math.min(p.parte,h.partes.length-1)):'';}).join('');
+    .map(([id,p])=>{const h=historias.find(x=>x.id===id);return h?item(h,Math.min(p.parte,h.partes.length-1),'seguir'):'';}).join('');
   $('#seguirLista').innerHTML=seguir||'<span class="vacia">Cuando veas una historia, aquí sigues donde ibas.</span>';
-  const lista=miLista.map(id=>historias.find(x=>x.id===id)).filter(Boolean).map(h=>item(h,0)).join('');
-  $('#miLista').innerHTML=lista||'<span class="vacia">Toca 🔖 en una historia para guardarla aquí.</span>';
+  const lista=miLista.map(id=>historias.find(x=>x.id===id)).filter(Boolean).map(h=>item(h,0,'lista')).join('');
+  $('#miLista').innerHTML=lista||'<span class="vacia">Toca 🔖 en una historia para guardarla para después.</span>';
+  document.querySelectorAll('[data-quitar-panel]').forEach(b=>b.addEventListener('click',()=>{
+    const[tipo,id]=b.dataset.quitarPanel.split(':');
+    if(tipo==='lista'){
+      miLista=miLista.filter(x=>x!==id);guardar('ny_lista',miLista);
+      document.querySelectorAll('[data-guardar="'+id+'"]').forEach(x=>x.classList.remove('marcado'));
+      toast('Quitada de Guardar para después');
+    }else{
+      delete progreso[id];guardar('ny_progreso',progreso);
+      toast('Quitada de Seguir viendo');
+    }
+    sonidoUI('toque');pintarPanel();
+  }));
   document.querySelectorAll('[data-avatar]').forEach(b=>b.addEventListener('click',()=>{
     avatarElegido=b.dataset.avatar;
     document.querySelectorAll('[data-avatar]').forEach(x=>x.classList.toggle('elegido',x===b));
@@ -1066,13 +1159,31 @@ $('#btnPide').addEventListener('click',()=>{
   cerrarMenu();
   pintarPedidos();$('#panelPide').classList.add('abierto');
 });
+/* Pedir la historia que se buscó y no apareció: título ya escrito,
+   pedido guardado en el teléfono y aviso al entrar al catálogo */
+function pedirHistoria(titulo){
+  titulo=(titulo||'').trim();if(!titulo)return;
+  const ya=pedidos.some(p=>normalizar(p.titulo)===normalizar(titulo));
+  if(!ya){
+    pedidos=[{titulo,detalle:'',fecha:Date.now()},...pedidos].slice(0,20);
+    guardar('ny_pedidos',pedidos);
+  }
+  cerrarMenu();pintarPedidos();
+  $('#pideTitulo').value=titulo;
+  $('#panelPide').classList.add('abierto');
+  toast(ya?'Ya la tenías pedida ✉️ Te avisamos cuando entre'
+          :'Pedido guardado ✉️ Te avisamos cuando entre');
+}
 $('#cerrarPide').addEventListener('click',()=>$('#panelPide').classList.remove('abierto'));
 $('#panelPide').addEventListener('click',e=>{if(e.target.id==='panelPide')e.target.classList.remove('abierto');});
 $('#enviarPedido').addEventListener('click',()=>{
   const titulo=$('#pideTitulo').value.trim();
   if(!titulo){toast('Escribe el título que buscas');$('#pideTitulo').focus();return;}
-  const p={titulo,detalle:$('#pideDetalle').value.trim(),fecha:Date.now()};
-  pedidos=[p,...pedidos].slice(0,20);guardar('ny_pedidos',pedidos);
+  let p=pedidos.find(x=>normalizar(x.titulo)===normalizar(titulo));
+  if(p){p.detalle=$('#pideDetalle').value.trim()||p.detalle;}
+  else{p={titulo,detalle:$('#pideDetalle').value.trim(),fecha:Date.now()};
+    pedidos=[p,...pedidos].slice(0,20);}
+  guardar('ny_pedidos',pedidos);
   $('#pideTitulo').value='';$('#pideDetalle').value='';pintarPedidos();
   toast('Pedido guardado ✉️ Ahora envíalo');
   enviarPedido(p);
