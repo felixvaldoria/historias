@@ -19,9 +19,9 @@
 *{box-sizing:border-box}
 html,body{margin:0;height:100%;overscroll-behavior:none}
 body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#000;color:#fff}
-/* Cabecera mínima como en la captura de Felix: solo nombre pequeño a la
-   izquierda y dos iconos a la derecha. Nada más encima de la imagen:
-   buscador, filtros y «Pide tu historia» viven en un panel aparte. */
+/* Cabecera mínima como en la captura de Felix: las tres rayitas ☰ en una
+   esquina y el nombre. Al tocar ☰ sale el menú con buscador, categorías,
+   cuadritos, «Pide tu historia» y perfil. Nada más encima de la imagen. */
 .barra{position:fixed;top:0;left:0;right:0;z-index:10;
   padding:calc(10px + env(safe-area-inset-top)) 14px 6px;
   background:linear-gradient(180deg,rgba(0,0,0,.45),rgba(0,0,0,0))}
@@ -30,9 +30,17 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Ar
   text-shadow:0 1px 8px rgba(0,0,0,.7)}
 .barra h1 .ya{color:#ff4d6d}
 .barra .iconosCabecera{margin-left:auto;display:flex;align-items:center;gap:6px}
-#btnBuscar{width:38px;height:38px;border:none;background:none;color:#fff;cursor:pointer;
-  padding:6px;filter:drop-shadow(0 1px 5px rgba(0,0,0,.8))}
-#btnBuscar svg{width:26px;height:26px;fill:none;stroke:#fff;stroke-width:2.2;stroke-linecap:round}
+#btnMenu{flex:0 0 auto;width:42px;height:42px;border:none;background:none;color:#fff;cursor:pointer;
+  padding:7px;margin-left:-7px;filter:drop-shadow(0 1px 5px rgba(0,0,0,.8))}
+#btnMenu:active{transform:scale(.92)}
+#btnMenu svg{width:28px;height:28px;fill:none;stroke:#fff;stroke-width:2.4;stroke-linecap:round}
+.accionesMenu{display:flex;gap:8px;margin-top:12px}
+.accionesMenu button{flex:1;border:none;cursor:pointer;border-radius:999px;
+  padding:13px 10px;font-size:14.5px;font-weight:700;font-family:inherit}
+.accionesMenu button:active{transform:scale(.97)}
+#btnPide{background:#ff4d6d;color:#fff}
+#btnPerfilMenu{background:#232326;color:#fff}
+body.claro #btnPerfilMenu{background:#eee;color:#111}
 #toast{position:fixed;left:50%;bottom:96px;transform:translateX(-50%) translateY(16px);z-index:30;
   background:rgba(20,20,20,.92);color:#fff;border-radius:999px;padding:10px 18px;font-size:14px;
   opacity:0;pointer-events:none;transition:.3s;white-space:nowrap}
@@ -231,23 +239,28 @@ body.claro .panel .filaAjuste{border-bottom-color:#e5e5e8}
 <body>
 <header class="barra">
   <div class="fila1">
+    <button id="btnMenu" aria-label="Menú: buscar, categorías, pedir historia y mi perfil"
+      aria-haspopup="dialog" aria-controls="panelBuscar" aria-expanded="false"
+      title="Buscar y categorías"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6.5h16M4 12h16M4 17.5h16"/></svg></button>
     <h1 id="btnInicio" role="button" tabindex="0" aria-label="NovelaYa, ver todas las historias" title="Ver todas las historias">Novela<span class="ya">Ya</span></h1>
     <div class="iconosCabecera">
-      <button id="btnBuscar" aria-label="Buscar y filtrar historias"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5.5 5.5"/></svg></button>
       <button id="btnCuenta" aria-label="Mi cuenta y ajustes">👤</button>
     </div>
   </div>
 </header>
 
-<div class="panel" id="panelBuscar" role="dialog" aria-label="Buscar y filtrar historias">
+<div class="panel" id="panelBuscar" role="dialog" aria-label="Menú: buscar, categorías y cuadritos">
   <div class="hoja">
-    <button class="cerrarP" id="cerrarBuscar" aria-label="Cerrar">✕</button>
-    <h2>Buscar tu historia</h2>
+    <button class="cerrarP" id="cerrarBuscar" aria-label="Cerrar menú">✕</button>
+    <h2>☰ Menú</h2>
     <p class="promesa">✓ 100% completas · gratis · sin monedas</p>
     <div style="height:12px"></div>
     <input id="buscador" type="search" placeholder="🔎 Busca tu historia… ej. mendigo millonario" aria-label="Buscar una historia">
-    <div class="filtros" aria-label="Filtrar historias">
-      <button id="btnPide" style="background:#ff4d6d;font-weight:700">✉️ Pide tu historia</button>
+    <div class="accionesMenu">
+      <button id="btnPide">✉️ Pide tu historia</button>
+      <button id="btnPerfilMenu">👤 Mi perfil</button>
+    </div>
+    <div class="filtros" aria-label="Categorías y filtros">
       <button data-filtro="todas" class="activo">Para ti</button>
       <button data-filtro="nuevas">Nuevas</button>
       <button data-filtro="lista">🔖 Mi lista</button>
@@ -628,7 +641,7 @@ function abrirDesdeCuadricula(id){
   verDirecto=id;filtro='todas';tema=separada?h.tags[0]:'';busqueda='';$('#buscador').value='';
   document.querySelectorAll('[data-filtro]').forEach(x=>x.classList.toggle('activo',x.dataset.filtro==='todas'));
   document.querySelectorAll('[data-tema]').forEach(x=>x.classList.toggle('activo',x.dataset.tema===tema));
-  $('#panelBuscar').classList.remove('abierto');
+  cerrarMenu();
   if(location.hash)history.replaceState(null,'',location.pathname+location.search);
   pintar();
   $('#feed').scrollTop=0;
@@ -746,7 +759,7 @@ function toast(msg){
 async function compartir(id){
   const h=historias.find(x=>x.id===id);if(!h)return;
   /* Compartir es solo compartir esta historia: ningún panel de buscar o
-     pedir se mezcla. Esos viven únicamente en la lupa de arriba. */
+     pedir se mezcla. Esos viven únicamente en el menú ☰ de la esquina. */
   document.querySelectorAll('.panel.abierto').forEach(p=>p.classList.remove('abierto'));
   if(location.hash)history.replaceState(null,'',location.pathname+location.search);
   const url=location.origin+location.pathname+'?ver='+encodeURIComponent(id);
@@ -779,7 +792,7 @@ document.addEventListener('click',async e=>{
     sonidoUI('toque');pintarPedidos();$('#panelPide').classList.add('abierto');return;
   }
   if(e.target.closest('[data-fin-cuadricula]')){
-    sonidoUI('toque');pintarCuadricula();$('#panelBuscar').classList.add('abierto');return;
+    sonidoUI('toque');abrirMenu();return;
   }
   if(e.target.closest('[data-fin-compartir]')){
     sonidoUI('compartir');
@@ -837,14 +850,21 @@ $('#buscador').addEventListener('input',e=>{busqueda=e.target.value;pintarCuadri
 $('#buscador').addEventListener('keydown',e=>{
   if(e.key==='Enter')e.target.blur();
 });
-$('#btnBuscar').addEventListener('click',()=>{
-  sonidoUI('toque');pintarCuadricula();$('#panelBuscar').classList.add('abierto');
+/* Las tres rayitas ☰ de la esquina abren el menú: buscador, categorías,
+   cuadritos, pedir historia y perfil, sin ensuciar el reel */
+function abrirMenu(){pintarCuadricula();$('#panelBuscar').classList.add('abierto');
+  $('#btnMenu').setAttribute('aria-expanded','true');}
+function cerrarMenu(){$('#panelBuscar').classList.remove('abierto');
+  $('#btnMenu').setAttribute('aria-expanded','false');}
+$('#btnMenu').addEventListener('click',()=>{sonidoUI('toque');abrirMenu();});
+$('#cerrarBuscar').addEventListener('click',cerrarMenu);
+$('#btnPerfilMenu').addEventListener('click',()=>{
+  sonidoUI('toque');cerrarMenu();pintarPanel();$('#panelCuenta').classList.add('abierto');
 });
-$('#cerrarBuscar').addEventListener('click',()=>$('#panelBuscar').classList.remove('abierto'));
 $('#verResultados').addEventListener('click',()=>{
-  $('#panelBuscar').classList.remove('abierto');pintar();$('#feed').scrollTop=0;
+  cerrarMenu();pintar();$('#feed').scrollTop=0;
 });
-$('#panelBuscar').addEventListener('click',e=>{if(e.target.id==='panelBuscar')e.target.classList.remove('abierto');});
+$('#panelBuscar').addEventListener('click',e=>{if(e.target.id==='panelBuscar')cerrarMenu();});
 document.querySelectorAll('[data-tema]').forEach(b=>b.addEventListener('click',()=>{
   sonidoUI('toque');
   document.querySelectorAll('[data-tema]').forEach(x=>x.classList.remove('activo'));
@@ -1043,7 +1063,7 @@ async function enviarPedido(p){
   window.open('https://wa.me/?text='+encodeURIComponent(texto),'_blank');
 }
 $('#btnPide').addEventListener('click',()=>{
-  $('#panelBuscar').classList.remove('abierto');
+  cerrarMenu();
   pintarPedidos();$('#panelPide').classList.add('abierto');
 });
 $('#cerrarPide').addEventListener('click',()=>$('#panelPide').classList.remove('abierto'));
@@ -1107,7 +1127,7 @@ fetch('historias.json?v=13',{cache:'no-cache'}).then(r=>r.json()).then(d=>{
   revisarPedidos();
   const v=new URLSearchParams(location.search).get('ver');
   /* Un enlace compartido cae directo en la historia, nunca en el buscador */
-  if(location.hash==='#buscar'&&!v){pintarCuadricula();$('#panelBuscar').classList.add('abierto');}
+  if(location.hash==='#buscar'&&!v){abrirMenu();}
   if(v&&location.hash)history.replaceState(null,'',location.pathname+location.search);
   /* La historia compartida ya quedó primera con todo el catálogo detrás:
      el feed arranca arriba, sin scrollIntoView que descuadre la página */
