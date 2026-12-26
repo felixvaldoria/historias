@@ -281,25 +281,122 @@ body.interfaz-oculta .lateral{opacity:0;visibility:hidden;pointer-events:none;
 .fin-tarjeta .fin-pedir{background:#ff4d6d;color:#fff}
 .fin-tarjeta .fin-compartir{background:#fff;color:#000}
 .fin-tarjeta .fin-cuadricula{background:rgba(255,255,255,.16);color:#fff}
-/* Reproductor mínimo */
-.reproductor{position:fixed;inset:0;background:#000;z-index:40;display:none;flex-direction:column}
+/* Reproductor «Ver completa»: por dentro tan bonito como por fuera.
+   Antes el selector de calidad, con su opción larga, estrangulaba el
+   título en una columna estrecha y el video era un negro vacío.
+   Ahora: video protagonista con la portada mientras carga, título
+   ancho bajo el video, calidad discreta en pastilla de cristal y
+   capítulos como filas limpias. Minimalista, liquid glass. */
+.reproductor{position:fixed;inset:0;z-index:40;display:none;flex-direction:column;
+  background:radial-gradient(120% 60% at 50% 0%,#3a1f28 0%,#141416 52%,#000 100%)}
 .reproductor.abierto{display:flex}
-.reproductor .cabecera{display:flex;align-items:center;gap:10px;padding:12px 14px}
-.reproductor .cabecera .titulo{flex:1;font-size:14.5px;font-weight:600;line-height:1.3}
-.reproductor select{background:#222;color:#fff;border:none;border-radius:999px;padding:7px 9px;font-size:13px}
-.reproductor .cerrar{background:rgba(255,255,255,.18);color:#fff;border:none;border-radius:50%;width:38px;height:38px;font-size:16px;cursor:pointer;flex:0 0 auto}
-.marco{display:flex;align-items:center;justify-content:center}
-.marco iframe,.marco>div{width:100%;max-width:960px;aspect-ratio:16/9;border:none;background:#000}
-.reproductor .pie{padding:12px 14px 4px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
-.reproductor .pie button{border-radius:999px;border:none;background:rgba(255,255,255,.16);color:#fff;padding:10px 16px;font-size:14px;cursor:pointer}
-.reproductor .pie .siguiente{background:#fff;color:#000;font-weight:700}
-.capitulos{flex:1;overflow-y:auto;padding:10px 14px 26px;-webkit-overflow-scrolling:touch}
-.capitulos h3{margin:6px 0 10px;font-size:15px;font-weight:700}
-.capitulos button{display:block;width:100%;text-align:left;margin:6px 0;padding:12px 14px;border-radius:10px;
-  border:none;background:#1c1c1e;color:#fff;font-size:14.5px;cursor:pointer;font-family:inherit}
-.capitulos button.actual{background:#fff;color:#000;font-weight:700}
-.capitulos button.vista-parte{color:#888}
-.aviso{color:#999;font-size:12px;text-align:center;padding:8px 16px 0;margin:0}
+.reproductor .repScroll{flex:1;min-height:0;overflow-y:auto;-webkit-overflow-scrolling:touch;
+  scrollbar-width:none;width:100%;max-width:860px;margin:0 auto;
+  padding:calc(10px + env(safe-area-inset-top)) 16px calc(26px + env(safe-area-inset-bottom))}
+.reproductor .repScroll::-webkit-scrollbar{display:none}
+.reproductor .cabecera{display:flex;align-items:center;gap:12px;padding:2px 0 14px}
+.reproductor .repMarca{flex:1;min-width:0}
+.reproductor .repMarca b{display:block;font-size:17px;font-weight:800;letter-spacing:.2px}
+.reproductor .repMarca b i{font-style:normal;color:#ff2e63}
+.reproductor .repMarca span{display:block;color:#cbb;font-size:12.5px;margin-top:1px}
+.reproductor .cerrar{flex:0 0 auto;width:42px;height:42px;border-radius:50%;cursor:pointer;
+  border:1px solid rgba(255,255,255,.38);color:#fff;font-size:16px;
+  background:linear-gradient(145deg,rgba(255,255,255,.28),rgba(255,255,255,.08) 45%,rgba(255,255,255,.16));
+  backdrop-filter:blur(10px) saturate(160%);-webkit-backdrop-filter:blur(10px) saturate(160%);
+  box-shadow:inset 0 1px 1px rgba(255,255,255,.65),0 8px 22px rgba(0,0,0,.35);
+  display:flex;align-items:center;justify-content:center}
+.reproductor .cerrar:active{transform:scale(.9)}
+/* Video protagonista: ancho completo, esquinas suaves y la portada
+   de la historia detrás mientras YouTube carga (nada de negro vacío) */
+.marco{position:relative;width:100%;aspect-ratio:16/9;border-radius:18px;overflow:hidden;
+  background:#111;box-shadow:0 18px 50px rgba(0,0,0,.55);
+  border:1px solid rgba(255,255,255,.14)}
+.marco img.repPortada{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;
+  object-position:center 32%;display:block;transition:opacity .5s ease}
+.marco.listo img.repPortada{opacity:0}
+.marco iframe,.marco>div#yt{position:absolute;inset:0;width:100%;height:100%;border:none;background:transparent}
+.marco .cargando{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);
+  display:flex;align-items:center;gap:8px;padding:8px 15px;border-radius:999px;
+  border:1px solid rgba(255,255,255,.32);color:#fff;font-size:13px;font-weight:650;
+  background:linear-gradient(145deg,rgba(255,255,255,.26),rgba(0,0,0,.38) 55%,rgba(255,255,255,.12));
+  backdrop-filter:blur(10px) saturate(150%);-webkit-backdrop-filter:blur(10px) saturate(150%);
+  box-shadow:inset 0 1px 1px rgba(255,255,255,.55),0 6px 18px rgba(0,0,0,.35);
+  transition:opacity .4s ease;pointer-events:none;white-space:nowrap}
+.marco.listo .cargando{opacity:0}
+.marco .cargando i{width:14px;height:14px;border-radius:50%;flex:0 0 auto;
+  border:2px solid rgba(255,255,255,.35);border-top-color:#ff2e63;
+  animation:repGira .8s linear infinite}
+@keyframes repGira{to{transform:rotate(360deg)}}
+/* Título ancho y legible bajo el video, nunca en columna estrecha */
+.reproductor .repInfo{padding:18px 2px 0}
+.reproductor .repEtiquetas{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.reproductor .repEtiquetas .etiqueta{display:inline-flex;align-items:center;border-radius:999px;
+  border:1px solid rgba(255,255,255,.30);padding:6px 13px;font-size:13px;font-weight:650;color:#fff;
+  background:linear-gradient(145deg,rgba(255,255,255,.24),rgba(0,0,0,.30) 55%,rgba(255,255,255,.12));
+  backdrop-filter:blur(10px) saturate(150%);-webkit-backdrop-filter:blur(10px) saturate(150%);
+  box-shadow:inset 0 1px 1px rgba(255,255,255,.55),0 6px 18px rgba(0,0,0,.28)}
+.reproductor .repCompleta{color:#ffd7df;font-size:13px;font-weight:750}
+.reproductor h2.repTitulo{margin:12px 0 0;font-size:22px;font-weight:800;line-height:1.3}
+.reproductor .repResumen{margin:9px 0 0;color:#c9c9cf;font-size:14.5px;line-height:1.55;
+  display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+/* Acciones en pastillas de cristal: compartir, guardar y calidad
+   discreta (ancho fijo y corto, jamás estrangula el título) */
+.reproductor .repAcciones{display:flex;gap:9px;flex-wrap:wrap;margin-top:16px}
+.reproductor .repAcciones button,.reproductor .repCalidad{
+  display:inline-flex;align-items:center;gap:7px;border-radius:999px;cursor:pointer;
+  border:1px solid rgba(255,255,255,.30);color:#fff;font-family:inherit;
+  font-size:14px;font-weight:700;padding:11px 17px;
+  background:linear-gradient(145deg,rgba(255,255,255,.24),rgba(255,255,255,.07) 45%,rgba(255,255,255,.14));
+  backdrop-filter:blur(10px) saturate(160%);-webkit-backdrop-filter:blur(10px) saturate(160%);
+  box-shadow:inset 0 1px 1px rgba(255,255,255,.55),0 6px 18px rgba(0,0,0,.30)}
+.reproductor .repAcciones button:active{transform:scale(.95)}
+.reproductor .repAcciones .ic{display:block;line-height:0}
+.reproductor .repAcciones svg{width:18px;height:18px;fill:#fff;stroke:#fff}
+.reproductor .repAcciones button.marcado{color:#ff8fa5;border-color:rgba(255,120,150,.6)}
+.reproductor .repAcciones button.marcado svg{fill:#ff4d6d;stroke:#ff4d6d}
+.reproductor .repCalidad{cursor:default;color:#ddd;font-weight:600}
+.reproductor .repCalidad select{width:86px;max-width:86px;border:none;background:none;
+  color:#fff;font-family:inherit;font-size:14px;font-weight:700;outline:none;
+  -webkit-appearance:none;appearance:none;cursor:pointer;padding-right:14px;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ffffff' stroke-width='2.4' stroke-linecap='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat:no-repeat;background-position:right center;background-size:13px}
+.reproductor .repCalidad select option{color:#111}
+/* Anterior / siguiente: siguiente rosa, como el botón de fuera */
+.reproductor .pie{display:flex;gap:10px;margin-top:14px}
+.reproductor .pie button{flex:1;border:none;cursor:pointer;border-radius:999px;
+  padding:14px 10px;font-size:15px;font-weight:750;font-family:inherit;
+  background:rgba(255,255,255,.14);color:#fff}
+.reproductor .pie button:active{transform:scale(.97)}
+.reproductor .pie .siguiente{background:#ff2e63;color:#fff;
+  box-shadow:0 8px 24px rgba(255,46,99,.32)}
+.reproductor .verMasRep{display:block;width:100%;margin-top:10px;border:none;cursor:pointer;
+  border-radius:999px;padding:13px;font-size:14.5px;font-weight:700;font-family:inherit;
+  background:rgba(255,255,255,.08);color:#ffd7df}
+.reproductor .verMasRep:active{transform:scale(.98)}
+/* Capítulos como filas limpias con su número en círculo de cristal */
+.capitulos{margin-top:24px}
+.capitulos h3{margin:0 2px 12px;font-size:16px;font-weight:800}
+.capitulos h3 span{color:#aaa;font-weight:600;font-size:13.5px}
+.capitulos button{display:flex;align-items:center;gap:13px;width:100%;text-align:left;
+  margin:0 0 9px;padding:13px 15px;border-radius:16px;cursor:pointer;font-family:inherit;
+  border:1px solid rgba(255,255,255,.10);background:rgba(255,255,255,.055);
+  color:#fff;font-size:15px;font-weight:600}
+.capitulos button:active{transform:scale(.985)}
+.capitulos .numCap{flex:0 0 auto;width:36px;height:36px;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:800;
+  border:1px solid rgba(255,255,255,.30);color:#fff;
+  background:linear-gradient(145deg,rgba(255,255,255,.24),rgba(255,255,255,.07) 45%,rgba(255,255,255,.14));
+  box-shadow:inset 0 1px 1px rgba(255,255,255,.5)}
+.capitulos .nomCap{flex:1;min-width:0;line-height:1.35}
+.capitulos .estadoCap{flex:0 0 auto;color:#aaa;font-size:12.5px;font-weight:700}
+.capitulos button.actual{border-color:rgba(255,90,130,.65);
+  background:linear-gradient(145deg,rgba(255,46,99,.26),rgba(255,46,99,.10))}
+.capitulos button.actual .numCap{background:#ff2e63;border-color:rgba(255,255,255,.5)}
+.capitulos button.actual .estadoCap{color:#ffd7df}
+.capitulos button.vista-parte{color:#b9b9c0}
+.capitulos button.vista-parte .estadoCap{color:#8f8f98}
+.aviso{color:#9a9aa2;font-size:12.5px;text-align:center;line-height:1.5;
+  padding:16px 18px 0;margin:0}
 /* Cuenta local y ajustes */
 #btnCuenta{flex:0 0 auto;width:36px;height:36px;border-radius:50%;
   border:1px solid rgba(255,255,255,.45);
@@ -541,27 +638,45 @@ body.claro .telegramNota{color:#666}
 </div>
 
 <div class="reproductor" id="reproductor" role="dialog" aria-label="Reproductor">
-  <div class="cabecera">
-    <div class="titulo" id="repTitulo"></div>
-    <label style="font-size:13px;color:#d9a7ba">Calidad
-      <select id="calidad" aria-label="Calidad del video">
-        <option value="tiny">Muy baja (mala conexión)</option>
-        <option value="small">Baja</option>
-        <option value="medium" selected>Media</option>
-        <option value="large">Alta</option>
-        <option value="hd720">Muy alta</option>
-      </select>
-    </label>
-    <button class="cerrar" id="cerrar" aria-label="Cerrar">✕</button>
+  <div class="repScroll">
+    <div class="cabecera">
+      <div class="repMarca"><b>Novela<i>Ya</i></b><span>Historia completa · gratis · sin monedas</span></div>
+      <button class="cerrar" id="cerrar" aria-label="Cerrar">✕</button>
+    </div>
+    <div class="marco" id="repMarco">
+      <img class="repPortada" id="repPortada" alt="">
+      <div id="yt"></div>
+      <div class="cargando"><i></i>Cargando la historia…</div>
+    </div>
+    <div class="repInfo">
+      <div class="repEtiquetas">
+        <span class="etiqueta" id="repEtiqueta"></span>
+        <span class="repCompleta" id="repCompleta">✓ Completa</span>
+      </div>
+      <h2 class="repTitulo" id="repTitulo"></h2>
+      <p class="repResumen" id="repResumen"></p>
+      <div class="repAcciones">
+        <button id="repCompartir" data-compartir="" aria-label="Compartir esta historia"><span class="ic" id="repIconoCompartir"></span>Compartir</button>
+        <button id="repGuardar" data-guardar="" aria-label="Guardar para después"><span class="ic" id="repIconoGuardar"></span><span id="repTextoGuardar">Guardar</span></button>
+        <label class="repCalidad">Calidad
+          <select id="calidad" aria-label="Calidad del video">
+            <option value="tiny">Muy baja</option>
+            <option value="small">Baja</option>
+            <option value="medium" selected>Media</option>
+            <option value="large">Alta</option>
+            <option value="hd720">Muy alta</option>
+          </select>
+        </label>
+      </div>
+      <div class="pie">
+        <button id="anterior">← Anterior</button>
+        <button id="siguiente" class="siguiente">Siguiente capítulo →</button>
+      </div>
+      <button id="verMasRep" class="verMasRep">Ver más historias ↓</button>
+    </div>
+    <div class="capitulos" id="capitulos"></div>
+    <p class="aviso">Si la conexión está mala, baja la calidad y sigue viendo sin que se pare.</p>
   </div>
-  <div class="marco"><div id="yt"></div></div>
-  <p class="aviso">Si la conexión está mala, baja la calidad arriba y sigue viendo sin que se pare.</p>
-  <div class="pie">
-    <button id="anterior">← Capítulo anterior</button>
-    <button id="siguiente" class="siguiente">Siguiente capítulo →</button>
-    <button id="verMasRep" style="background:#ff4d6d;font-weight:700">Ver más historias ↓</button>
-  </div>
-  <div class="capitulos" id="capitulos"></div>
   <div id="siguienteAuto" role="dialog" aria-label="Siguiente historia recomendada"></div>
 </div>
 
@@ -1495,10 +1610,36 @@ function mostrarSiguienteAuto(){
 }
 window.onYouTubeIframeAPIReady=()=>{apiLista=true;};
 function pintarCapitulos(){
-  $('#capitulos').innerHTML='<h3>Capítulos en orden · '+actual.titulo+'</h3>'
+  $('#capitulos').innerHTML='<h3>Capítulos <span>· en orden, completos</span></h3>'
     +actual.partes.map((p,i)=>'<button data-parte="'+actual.id+':'+i+'" class="'
       +(i===indice?'actual':(vistas[actual.id+':'+i]?'vista-parte':''))+'">'
-      +(i===indice?'▶ ':vistas[actual.id+':'+i]?'✓ ':'')+p.n+'</button>').join('');
+      +'<span class="numCap">'+(i+1)+'</span>'
+      +'<span class="nomCap">'+esc(p.n)+'</span>'
+      +'<span class="estadoCap">'+(i===indice?'▶ Viendo':vistas[actual.id+':'+i]?'✓ Vista':'')+'</span>'
+      +'</button>').join('');
+}
+function pintarReproductor(){
+  /* Título ancho bajo el video y datos claros, sin columna estrecha */
+  $('#repTitulo').textContent=actual.titulo;
+  $('#repEtiqueta').textContent=NOMBRES_TEMA[actual.tags[0]]
+    ||actual.tags[0].replace(/-/g,' ').replace(/^./,c=>c.toUpperCase());
+  $('#repCompleta').textContent='✓ Completa'
+    +(actual.partes.length>1?' · Capítulo '+(indice+1)+' de '+actual.partes.length:'');
+  const resumen=$('#repResumen');
+  resumen.textContent=actual.resumen||'';
+  resumen.style.display=actual.resumen?'':'none';
+  const portada=$('#repPortada');
+  portada.onerror=()=>{portada.onerror=null;portada.src='portadas-mini/'+actual.id+'.jpg';};
+  portada.src='portadas-reel/'+actual.id+'.jpg';
+  portada.alt='Portada de '+actual.titulo;
+  $('#repMarco').classList.remove('listo');
+  $('#repCompartir').dataset.compartir=actual.id;
+  const guardarBtn=$('#repGuardar');
+  guardarBtn.dataset.guardar=actual.id;
+  guardarBtn.classList.toggle('marcado',miLista.includes(actual.id));
+  $('#repTextoGuardar').textContent=miLista.includes(actual.id)?'Guardada':'Guardar';
+  $('#repIconoCompartir').innerHTML=ICONOS.compartir;
+  $('#repIconoGuardar').innerHTML=ICONOS.guardar;
 }
 function abrir(id,i){
   ocultarSiguienteAuto();
@@ -1507,23 +1648,29 @@ function abrir(id,i){
   vistas[id]=true;vistas[id+':'+i]=true;guardar('yf_vistas',vistas);
   progreso[id]={parte:i,fecha:Date.now()};guardar('ny_progreso',progreso);
   actual.tags.forEach(t=>pesos[t]=(pesos[t]||0)+1);guardar('yf_pesos',pesos);
-  $('#repTitulo').textContent=actual.titulo+' — '+p.n;
+  pintarReproductor();
   reproductorAbierto=true;
   if(reelActivo)pausarFeed(reelActivo);
   $('#reproductor').classList.add('abierto');
-  $('#anterior').style.visibility=i>0?'visible':'hidden';
-  $('#siguiente').style.visibility=i<actual.partes.length-1?'visible':'hidden';
+  $('#anterior').style.display=i>0?'':'none';
+  $('#siguiente').style.display=i<actual.partes.length-1?'':'none';
+  document.querySelector('.reproductor .pie').style.display=
+    actual.partes.length>1?'':'none';
   pintarCapitulos();
   const calidad=$('#calidad').value;
   const crear=()=>{
-    if(jugador&&jugador.loadVideoById){jugador.loadVideoById({videoId:p.yt,startSeconds:p.t,suggestedQuality:calidad});}
+    if(jugador&&jugador.loadVideoById){jugador.loadVideoById({videoId:p.yt,startSeconds:p.t,suggestedQuality:calidad});setTimeout(()=>$('#repMarco').classList.add('listo'),900);}
     else{jugador=new YT.Player('yt',{videoId:p.yt,playerVars:{autoplay:1,start:p.t,rel:0,playsinline:1},
-      events:{onReady:e=>{e.target.setPlaybackQuality(calidad);e.target.playVideo();},
-        onStateChange:e=>{if(e.data===YT.PlayerState.ENDED)mostrarSiguienteAuto();}}});}
+      events:{onReady:e=>{e.target.setPlaybackQuality(calidad);e.target.playVideo();$('#repMarco').classList.add('listo');},
+        onStateChange:e=>{if(e.data===YT.PlayerState.PLAYING)$('#repMarco').classList.add('listo');if(e.data===YT.PlayerState.ENDED)mostrarSiguienteAuto();}}});}
   };
   if(apiLista&&window.YT&&YT.Player)crear();
   else{const t=setInterval(()=>{if(window.YT&&YT.Player){clearInterval(t);crear();}},200);}
 }
+$('#repGuardar').addEventListener('click',()=>{
+  setTimeout(()=>{if(actual)$('#repTextoGuardar').textContent=
+    miLista.includes(actual.id)?'Guardada':'Guardar';},0);
+});
 $('#calidad').addEventListener('change',e=>{
   if(jugador&&jugador.setPlaybackQuality)jugador.setPlaybackQuality(e.target.value);
 });
