@@ -1,14 +1,14 @@
 {
- "total": 51,
+ "total": 58,
  "byDay": [
   {
    "day": "2026-12-26-hidden",
-   "value": 51
+   "value": 58
   }
  ],
  "byBrowser": {
   "Aloha Browser": 3,
-  "Chrome": 6,
+  "Chrome": 7,
   "Chrome Mobile": 12,
   "Chrome Mobile iOS": 1,
   "Facebook": 8,
@@ -16,16 +16,16 @@
   "Firefox": 1,
   "Firefox Mobile": 2,
   "Microsoft Edge": 2,
-  "Mobile Safari": 15
+  "Mobile Safari": 21
  },
  "byCountry": {
   "CA": 1,
   "CR": 3,
-  "CU": 9,
+  "CU": 15,
   "DE": 2,
   "GB": 1,
   "MX": 7,
-  "NL": 2,
+  "NL": 3,
   "UA": 1,
   "US": 21,
   "VE": 4
@@ -33,19 +33,19 @@
  "byOs": {
   "Android": 21,
   "GNU/Linux": 1,
-  "Windows": 8,
-  "iOS": 21
+  "Windows": 9,
+  "iOS": 27
  },
  "byPage": {
-  "/": 14,
-  "/historias/": 37
+  "/": 20,
+  "/historias/": 38
  },
  "byPlatform": {
-  "x64": 9
+  "x64": 10
  },
  "byType": {
-  "desktop": 9,
-  "smartphone": 42
+  "desktop": 10,
+  "smartphone": 48
  },
- "actualizado": "2026-12-26 21:41"
+ "actualizado": "2026-12-26 19:30"
 }
