@@ -17,8 +17,8 @@
 
    Si un día hay que vaciar las fotos guardadas (p. ej. portadas
    regeneradas con el mismo nombre), sube el número de versión. */
-const CACHE_FOTOS = 'novelaya-fotos-v1';
-const CACHE_PAGINA = 'novelaya-pagina-v1';
+const CACHE_FOTOS = 'novelaya-fotos-v2';
+const CACHE_PAGINA = 'novelaya-pagina-v2';
 const MAX_FOTOS = 700; // mini + reel de todo el catálogo caben de sobra
 
 self.addEventListener('install', () => {
@@ -35,7 +35,7 @@ self.addEventListener('activate', (e) => {
   })());
 });
 
-const ES_FOTO = /\/(portadas-mini|portadas-reel|portadas-hd|portadas)\/[^/]+\.(jpe?g|png|webp)$/i;
+const ES_FOTO = /\/(portadas-mini|portadas-reel)\/[^/]+\.(jpe?g|png|webp)$/i;
 
 async function recortarFotos(cache) {
   const claves = await cache.keys();

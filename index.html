@@ -10,7 +10,7 @@
 <meta property="og:title" content="NovelaYa — Historias completas, gratis">
 <meta property="og:description" content="Aquí las historias están completas, con todos sus capítulos y sin pagar monedas. Desliza, busca la tuya y mírala completa.">
 <meta property="og:url" content="https://felixvaldoria.github.io/historias/">
-<meta property="og:image" content="https://felixvaldoria.github.io/historias/portadas-hd/fantasia-estrella-navidad.jpg">
+<meta property="og:image" content="https://felixvaldoria.github.io/historias/compartir.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://www.youtube.com">
 <link rel="preconnect" href="https://i.ytimg.com">
@@ -758,12 +758,10 @@ function reel(h,idx,total){
     +(filtro==='ranking'&&h.vistasYT?'🏆 👁 '+fmtVistas(h.vistasYT)+' en YouTube · ':'')
     +(h.nueva?'Nueva · ':'')+(vistas[h.id]?'Ya la viste · ':'')+'✓ Completa'
     +(h.partes.length>1?' · ▶ Parte 1 de '+h.partes.length:'')+'</span>';
-  /* Portada nítida en alta resolución servida desde la propia página para que
-     no se difumine a pantalla completa; respaldo: YouTube y luego la local */
-  const portada='portadas-hd/'+h.id+'.jpg';
+  /* Portada reel 420x910 (misma calidad visible en el teléfono) y
+     respaldo en la miniatura: las copias HD ya no se publican. */
   const portadaReel='portadas-reel/'+h.id+'.jpg';
-  const respaldoReel='if(!this.dataset.r){this.dataset.r=1;this.src=\''+portada+'\'}'
-    +'else{this.onerror=null;this.src=\'portadas/'+h.id+'.jpg\'}';
+  const respaldoReel='this.onerror=null;this.src=\'portadas-mini/'+h.id+'.jpg\'';
   return '<article class="reel" data-reel="'+h.id+'" data-estado="portada">'
     +'<div class="escena">'
     +'<img class="portada" decoding="async" '+(idx===0?'fetchpriority="high" src="':'data-src="')+portadaReel+'" onerror="'+respaldoReel+'" alt="Portada de '+esc(h.titulo)+'">'
@@ -907,8 +905,7 @@ function cuadritoHTML(h,puesto){
   return '<div class="cuadritoWrap">'
     +'<button class="cuadrito" data-cuadrito="'+h.id+'" aria-label="Ver '+esc(h.titulo)+'">'
     +'<img loading="lazy" decoding="async" src="portadas-mini/'+h.id+'.jpg"'
-    +' onerror="if(!this.dataset.r){this.dataset.r=1;this.src=\'portadas-reel/'+h.id+'.jpg\'}'
-    +'else{this.onerror=null;this.src=\'portadas/'+h.id+'.jpg\'}" alt="">'
+    +' onerror="this.onerror=null;this.src=\'portadas-reel/'+h.id+'.jpg\'" alt="">'
     +(filtro==='ranking'&&puesto!=null
       ?'<span class="puestoC">'+(['🥇','🥈','🥉'][puesto]||'#'+(puesto+1))+'</span>'
       :h.nueva?'<span class="nuevaC">Nueva</span>':'')
@@ -1428,8 +1425,7 @@ function pintarTarjetasCat(){
     return '<button class="tarjetaCat" data-tarjeta="'+i+'" '
       +'aria-label="Ver categoría '+esc(c.nombre)+'">'
       +'<img loading="lazy" decoding="async" src="portadas-mini/'+h.id+'.jpg" '
-      +'onerror="if(!this.dataset.r){this.dataset.r=1;this.src=\'portadas-reel/'+h.id+'.jpg\'}'
-      +'else{this.onerror=null;this.src=\'portadas/'+h.id+'.jpg\'}" alt="">'
+      +'onerror="this.onerror=null;this.src=\'portadas-reel/'+h.id+'.jpg\'" alt="">'
       +'<span class="tcTexto"><span class="tcNombre">'+c.nombre+'</span>'
       +'<span class="tcSub">'+c.sub+'</span></span></button>';
   }).join('');
