@@ -5597,7 +5597,6 @@
    "claves": "fantasia dragon bebe madre pueblo nieve hielo secreto magia hijo invierno aldea",
    "portada": "portadas-hd/fantasia-hijo-invierno-dragon.jpg",
    "completa": true,
-   "nueva": true,
    "partes": [
     {
      "n": "Historia completa",
@@ -5624,7 +5623,6 @@
    "claves": "ficcion futuro apocalipsis naturaleza plantas rebelion tierra ciencia ficcion supervivencia mundo",
    "portada": "portadas-hd/ficcion-naturaleza-rebela-humanidad.jpg",
    "completa": true,
-   "nueva": true,
    "partes": [
     {
      "n": "Historia completa",
@@ -5652,7 +5650,6 @@
    "claves": "suegra viuda hijas trapiche herencia piloncillo pueblo familia justicia echaron casa",
    "portada": "portadas-hd/suegra-quito-trapiche-viuda.jpg",
    "completa": true,
-   "nueva": true,
    "partes": [
     {
      "n": "Historia completa",
@@ -5680,7 +5677,6 @@
    "claves": "madre limosna muerta esposo trampa secreto hija fonda herencia engano reencuentro",
    "portada": "portadas-hd/madre-pidiendo-limosna-16-anos.jpg",
    "completa": true,
-   "nueva": true,
    "partes": [
     {
      "n": "Historia completa",
@@ -5708,7 +5704,6 @@
    "claves": "pueblo regreso millonario esposa hija platanos hermano robo dinero familia campo",
    "portada": "portadas-hd/pueblo-esposa-vendiendo-platanos.jpg",
    "completa": true,
-   "nueva": true,
    "partes": [
     {
      "n": "Historia completa",
@@ -5736,7 +5731,6 @@
    "claves": "regreso norte millonario pordiosero mendigo esposa pueblo prueba houston familia",
    "portada": "portadas-hd/regreso-diez-anos-norte-pordiosero.jpg",
    "completa": true,
-   "nueva": true,
    "partes": [
     {
      "n": "Historia completa",
@@ -5764,7 +5758,6 @@
    "claves": "venganza limpiadora duena hotel heredera herencia secreto identidad jefa humillacion",
    "portada": "portadas-hd/venganza-limpiadora-duena-hotel.jpg",
    "completa": true,
-   "nueva": true,
    "partes": [
     {
      "n": "Historia completa",
@@ -5792,7 +5785,6 @@
    "claves": "jefa presidenta cunada cemento obra humillacion vino penthouse familia justicia",
    "portada": "portadas-hd/jefa-cunada-olor-cemento.jpg",
    "completa": true,
-   "nueva": true,
    "partes": [
     {
      "n": "Historia completa",
@@ -5820,7 +5812,6 @@
    "claves": "epoca duque apicultora amor inglaterra 1867 ruina prometida pueblo abejas miel",
    "portada": "portadas-hd/epoca-duque-fingio-ruina-apicultora.jpg",
    "completa": true,
-   "nueva": true,
    "partes": [
     {
      "n": "Historia completa",
@@ -5830,6 +5821,256 @@
    ],
    "vistasYT": 1866,
    "duracionSeg": 2173
+  },
+  {
+   "id": "terror-novia-muerta-casa",
+   "yt": "7VVgYd1GG0k",
+   "foco": 50,
+   "titulo": "La novia muerta: volvió a la casa donde creció y despertó la maldición",
+   "resumen": "Tras la muerte de su padre, Alyson regresa con su familia a la casa de su infancia. Una novia asesinada en el pasado desata una maldición y su bebé desaparece: tendrá que bajar al inframundo para liberarlos. Terror completo en español.",
+   "tags": [
+    "terror",
+    "casa-embrujada",
+    "maldicion",
+    "novia",
+    "fantasma",
+    "familia"
+   ],
+   "claves": "terror miedo suspenso casa embrujada novia muerta maldicion fantasma bebe inframundo familia",
+   "portada": "portadas-hd/terror-novia-muerta-casa.jpg",
+   "completa": true,
+   "nueva": true,
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "7VVgYd1GG0k"
+    }
+   ],
+   "vistasYT": 2537971,
+   "duracionSeg": 4979
+  },
+  {
+   "id": "terror-apartamento-1303",
+   "yt": "ZqBmKlZgC1c",
+   "foco": 50,
+   "titulo": "Apartamento 1303: el alquiler era demasiado barato",
+   "resumen": "Una joven se muda a un apartamento moderno sin saber que el 1303 esconde una historia de terror entre madre e hija. Lo barato sale caro cuando el fantasma empieza a aparecer. Terror completo en español.",
+   "tags": [
+    "terror",
+    "apartamento",
+    "fantasma",
+    "madre",
+    "hija",
+    "suspenso"
+   ],
+   "claves": "terror miedo suspenso apartamento 1303 alquiler barato fantasma madre hija casa embrujada",
+   "portada": "portadas-hd/terror-apartamento-1303.jpg",
+   "completa": true,
+   "nueva": true,
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "ZqBmKlZgC1c"
+    }
+   ],
+   "vistasYT": 968061,
+   "duracionSeg": 5116
+  },
+  {
+   "id": "terror-100-pies-encerrada",
+   "yt": "wKH--tNIIAE",
+   "foco": 50,
+   "titulo": "100 pies: encerrada en casa con el fantasma de su marido",
+   "resumen": "Marnie mató a su marido maltratador en defensa propia y quedó bajo arresto domiciliario. Pero la casa está poseída por el espíritu furioso de él, y no puede salir. Terror completo en español.",
+   "tags": [
+    "terror",
+    "fantasma",
+    "casa-embrujada",
+    "esposo",
+    "suspenso",
+    "encerrada"
+   ],
+   "claves": "terror miedo suspenso fantasma marido esposo muerto casa embrujada encerrada arresto domiciliario",
+   "portada": "portadas-hd/terror-100-pies-encerrada.jpg",
+   "completa": true,
+   "nueva": true,
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "wKH--tNIIAE"
+    }
+   ],
+   "vistasYT": 308999,
+   "duracionSeg": 5786
+  },
+  {
+   "id": "terror-casa-silenciosa",
+   "yt": "UL2iO01-IBg",
+   "foco": 50,
+   "titulo": "La casa silenciosa: oía ruidos dentro de las paredes",
+   "resumen": "Sarah vuelve con su padre y su tío a arreglar la casa familiar tras una ocupación. En la oscuridad empieza a oír ruidos que vienen de dentro de las paredes clausuradas. Terror completo en español.",
+   "tags": [
+    "terror",
+    "casa-embrujada",
+    "suspenso",
+    "misterio",
+    "familia"
+   ],
+   "claves": "terror miedo suspenso casa silenciosa ruidos paredes ocupada intrusos misterio familia",
+   "portada": "portadas-hd/terror-casa-silenciosa.jpg",
+   "completa": true,
+   "nueva": true,
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "UL2iO01-IBg"
+    }
+   ],
+   "vistasYT": 106781,
+   "duracionSeg": 5111
+  },
+  {
+   "id": "terror-seres-de-la-sombra",
+   "yt": "0iVkx-mEZj0",
+   "foco": 50,
+   "titulo": "Los seres de la sombra: la casa de sus sueños tenía figuras",
+   "resumen": "Una joven pareja se muda a la casa de sus sueños y Megan empieza a ver figuras sombrías cada vez más reales. La casa parece apoderarse de ella. Terror completo en español.",
+   "tags": [
+    "terror",
+    "sombras",
+    "casa-embrujada",
+    "fantasma",
+    "pareja",
+    "suspenso"
+   ],
+   "claves": "terror miedo suspenso seres sombra figuras casa embrujada fantasma pareja apariciones",
+   "portada": "portadas-hd/terror-seres-de-la-sombra.jpg",
+   "completa": true,
+   "nueva": true,
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "0iVkx-mEZj0"
+    }
+   ],
+   "vistasYT": 38025,
+   "duracionSeg": 4728
+  },
+  {
+   "id": "terror-noche-muertos-vivientes",
+   "yt": "nFLyUhvkS7A",
+   "foco": 25,
+   "titulo": "La noche de los muertos vivientes: los muertos rodearon la granja",
+   "resumen": "El clásico que inventó al zombi moderno: un grupo de desconocidos queda atrapado en una granja mientras los muertos salen de sus tumbas y rodean la casa. Completa y doblada al español.",
+   "tags": [
+    "terror",
+    "zombis",
+    "clasico",
+    "granja",
+    "supervivencia",
+    "suspenso"
+   ],
+   "claves": "terror miedo zombis muertos vivientes clasico granja supervivencia apocalipsis noche",
+   "portada": "portadas-hd/terror-noche-muertos-vivientes.jpg",
+   "completa": true,
+   "nueva": true,
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "nFLyUhvkS7A"
+    }
+   ],
+   "vistasYT": 17723,
+   "duracionSeg": 5748
+  },
+  {
+   "id": "terror-maldicion-del-totem",
+   "yt": "k1nr5HcOvCM",
+   "foco": 65,
+   "titulo": "La maldición del tótem: buscaba a su esposa en la selva",
+   "resumen": "El Dr. Sani entra en la selva tras su esposa desaparecida mientras investigaba un tótem sagrado. Alucinaciones y despertares extraños los arrastran a un destino oscuro. Terror completo doblado al español.",
+   "tags": [
+    "terror",
+    "maldicion",
+    "totem",
+    "selva",
+    "suspenso",
+    "ritual"
+   ],
+   "claves": "terror miedo suspenso maldicion totem selva ritual esposa desaparecida alucinaciones",
+   "portada": "portadas-hd/terror-maldicion-del-totem.jpg",
+   "completa": true,
+   "nueva": true,
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "k1nr5HcOvCM"
+    }
+   ],
+   "vistasYT": 65572,
+   "duracionSeg": 5397
+  },
+  {
+   "id": "terror-susurro-enfermera",
+   "yt": "r--cDEl_Vwg",
+   "foco": 50,
+   "titulo": "Susurro: la enfermera que cuidaba a un paciente en la nada",
+   "resumen": "Una joven enfermera cuida a un paciente en una casa remota de la campiña. Al caer la noche, una fuerza invisible empieza a aterrorizarla y está ligada a su paciente. Terror completo doblado al español.",
+   "tags": [
+    "terror",
+    "enfermera",
+    "suspenso",
+    "sobrenatural",
+    "casa-aislada"
+   ],
+   "claves": "terror miedo suspenso susurro enfermera paciente casa aislada fuerza invisible sobrenatural",
+   "portada": "portadas-hd/terror-susurro-enfermera.jpg",
+   "completa": true,
+   "nueva": true,
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "r--cDEl_Vwg"
+    }
+   ],
+   "vistasYT": 9408,
+   "duracionSeg": 4554
+  },
+  {
+   "id": "terror-genio-demonio",
+   "yt": "Lw0HR2G1bao",
+   "foco": 50,
+   "titulo": "Conjurando al genio: el amuleto liberó un demonio",
+   "resumen": "Una joven descubre un amuleto antiguo y libera sin querer a un genio demoníaco sediento de almas. La curiosidad se convierte en pesadilla. Terror completo doblado al español.",
+   "tags": [
+    "terror",
+    "genio",
+    "demonio",
+    "maldicion",
+    "amuleto",
+    "sobrenatural"
+   ],
+   "claves": "terror miedo suspenso genio demonio amuleto maldicion almas sobrenatural djinn",
+   "portada": "portadas-hd/terror-genio-demonio.jpg",
+   "completa": true,
+   "nueva": true,
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "Lw0HR2G1bao"
+    }
+   ],
+   "vistasYT": 5722,
+   "duracionSeg": 5481
   }
  ]
 }
