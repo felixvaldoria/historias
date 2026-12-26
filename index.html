@@ -272,6 +272,49 @@ body.claro .filtros button.activo{background:#111;color:#fff}
 body.claro .promesa{color:#666}
 body.claro .listaPanel button,body.claro .stats div{background:#f0f0f2;color:#111}
 body.claro .panel .filaAjuste{border-bottom-color:#e5e5e8}
+/* Destacada del día en el menú: una sola tarjeta, sin cargar el reel */
+.destacada{display:flex;align-items:center;gap:12px;width:100%;text-align:left;
+  border:none;cursor:pointer;background:#1e1e21;color:#fff;border-radius:16px;
+  padding:10px 14px 10px 10px;margin-top:12px;font-family:inherit}
+.destacada:active{transform:scale(.98)}
+.destacada img{width:52px;height:74px;object-fit:cover;border-radius:10px;flex:0 0 auto}
+.destacada .dEtiqueta{color:#ffd7df;font-size:11.5px;font-weight:800;letter-spacing:.4px}
+.destacada .dTitulo{font-size:14.5px;font-weight:700;line-height:1.3;margin:2px 0;
+  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.destacada .dMeta{color:#aaa;font-size:12px}
+.destacada .dPlay{margin-left:auto;flex:0 0 auto;width:42px;height:42px;border-radius:50%;
+  background:#ff4d6d;color:#fff;display:flex;align-items:center;justify-content:center;font-size:16px}
+body.claro .destacada{background:#f0f0f2;color:#111}
+/* Motivo personal en el reel: una línea pequeña, solo cuando hay motivo */
+.reel .razon{display:block;font-size:12px;color:#ffd7df;margin-bottom:2px;
+  text-shadow:0 1px 6px rgba(0,0,0,.85);white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
+.no-interesa{display:inline-block;margin-left:12px;border:none;background:none;cursor:pointer;
+  padding:4px 0;font-size:13px;color:rgba(255,255,255,.75);font-family:inherit;
+  text-shadow:0 1px 8px rgba(0,0,0,.8)}
+.no-interesa:active{transform:scale(.96)}
+/* Ranking y duración en cuadritos */
+.cuadrito .puestoC{position:absolute;top:5px;left:5px;background:rgba(0,0,0,.72);color:#ffd98a;
+  font-size:11px;font-weight:800;border-radius:999px;padding:2px 8px;z-index:2}
+.cuadrito .tituloC small{display:block;color:#ffd7df;font-size:9.5px;font-weight:700;margin-top:1px}
+/* Siguiente historia automática al terminar */
+#siguienteAuto{position:absolute;left:14px;right:14px;bottom:18px;z-index:5;display:none;
+  background:rgba(20,20,22,.96);border:1px solid rgba(255,255,255,.14);border-radius:20px;
+  padding:16px;box-shadow:0 18px 50px rgba(0,0,0,.6)}
+#siguienteAuto.visible{display:block}
+#siguienteAuto .saEtiqueta{color:#ffd7df;font-size:12px;font-weight:800}
+#siguienteAuto .saTitulo{font-size:16px;font-weight:700;line-height:1.35;margin:4px 0 2px}
+#siguienteAuto .saRazon{color:#aaa;font-size:12.5px}
+#siguienteAuto .saBarra{height:4px;background:rgba(255,255,255,.18);border-radius:99px;margin:12px 0;overflow:hidden}
+#siguienteAuto .saBarra i{display:block;height:100%;background:#ff4d6d;width:100%}
+#siguienteAuto .saBotones{display:flex;gap:9px}
+#siguienteAuto button{flex:1;border:none;cursor:pointer;border-radius:999px;padding:13px;
+  font-size:15px;font-weight:700;font-family:inherit}
+#siguienteAuto .saVer{background:#ff4d6d;color:#fff}
+#siguienteAuto .saCancelar{background:rgba(255,255,255,.16);color:#fff}
+/* Telegram: comunidad y bot, sin enlace inventado */
+#btnTelegram{background:#229ed9;color:#fff}
+.telegramNota{color:#aaa;font-size:12.5px;line-height:1.5;margin:8px 2px 0}
+body.claro .telegramNota{color:#666}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -293,11 +336,15 @@ body.claro .panel .filaAjuste{border-bottom-color:#e5e5e8}
     <button class="cerrarP" id="cerrarBuscar" aria-label="Cerrar menú">✕</button>
     <h2>☰ Menú</h2>
     <p class="promesa">✓ 100% completas · gratis · sin monedas</p>
+    <div id="destacadaDia"></div>
     <div style="height:12px"></div>
     <input id="buscador" type="search" placeholder="🔎 Busca tu historia… ej. mendigo millonario" aria-label="Buscar una historia">
     <div class="accionesMenu">
       <button id="btnPide">✉️ Pide tu historia</button>
       <button id="btnPerfilMenu">👤 Mi perfil</button>
+    </div>
+    <div class="accionesMenu">
+      <button id="btnTelegram">✈️ Comunidad en Telegram</button>
     </div>
     <div class="accionesMenu">
       <button id="btnDespues">🔖 Guardar para después <span class="conteoMenu" id="conteoDespues"></span></button>
@@ -306,6 +353,7 @@ body.claro .panel .filaAjuste{border-bottom-color:#e5e5e8}
     <div class="filtros" aria-label="Categorías y filtros">
       <button data-filtro="todas" class="activo">Para ti</button>
       <button data-filtro="nuevas">Nuevas</button>
+      <button data-filtro="ranking">🏆 Ranking</button>
       <button data-filtro="gustan">Me gustan ❤</button>
       <span class="sep"></span>
       <button data-tema="">🎲 De todo</button>
@@ -322,6 +370,10 @@ body.claro .panel .filaAjuste{border-bottom-color:#e5e5e8}
       <button data-tema="herencia">🏠 Herencia</button>
       <button data-tema="familia">👨‍👩‍👧 Familia</button>
       <button data-tema="mendigo">🥺 Mendigo</button>
+      <button data-coleccion="llorar">😢 Para llorar</button>
+      <button data-coleccion="final-feliz">💖 Final feliz</button>
+      <button data-coleccion="cortas">⏱ Cortas</button>
+      <button data-coleccion="pareja">👫 En pareja</button>
     </div>
     <p id="conteoCuadricula" role="status"></p>
     <div id="cuadricula" aria-label="Historias en cuadritos, toca una para verla"></div>
@@ -339,6 +391,8 @@ body.claro .panel .filaAjuste{border-bottom-color:#e5e5e8}
   <div class="hoja">
     <button class="cerrarP" id="cerrarPanel" aria-label="Cerrar">✕</button>
     <div id="cuentaContenido"></div>
+    <h3>✈️ Comunidad en Telegram</h3>
+    <div id="telegramPerfil"></div>
     <h3>📊 Visitas de NovelaYa</h3>
     <div id="visitasNovelaYa"><span class="vacia">Cargando visitas…</span></div>
     <h3>▶ Seguir viendo</h3>
@@ -421,12 +475,18 @@ body.claro .panel .filaAjuste{border-bottom-color:#e5e5e8}
     <button id="verMasRep" style="background:#ff4d6d;font-weight:700">Ver más historias ↓</button>
   </div>
   <div class="capitulos" id="capitulos"></div>
+  <div id="siguienteAuto" role="dialog" aria-label="Siguiente historia recomendada"></div>
 </div>
 
 <script async src="https://www.youtube.com/iframe_api"></script>
 <script>
 const $=s=>document.querySelector(s);
-let historias=[],filtro='todas',busqueda='',tema='';
+let historias=[],filtro='todas',busqueda='',tema='',coleccion='';
+/* Telegram: el bot @AldeaEnObrasBot ya existe (es de Felix).
+   La comunidad (canal/grupo) aún no existe: cuando Felix la cree,
+   pega su enlace en `comunidad` y el botón llevará directo ahí.
+   Nunca se inventa un enlace falso. */
+const TELEGRAM={bot:'https://t.me/AldeaEnObrasBot',comunidad:''};
 const leer=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))||d}catch(e){return d}};
 const guardar=(k,v)=>localStorage.setItem(k,JSON.stringify(v));
 let vistas=leer('yf_vistas',{}),gustos=leer('yf_gustos',{}),pesos=leer('yf_pesos',{});
@@ -434,6 +494,7 @@ let vistas=leer('yf_vistas',{}),gustos=leer('yf_gustos',{}),pesos=leer('yf_pesos
 let perfil=leer('ny_perfil',null);
 let ajustes=Object.assign({calidad:'small',autoplay:true,sonido:false,sonidosUI:true,tema:'oscuro',idioma:'es'},leer('ny_ajustes',{}));
 let miLista=leer('ny_lista',[]),progreso=leer('ny_progreso',{});
+let noInteresa=leer('ny_no_interesa',[]);
 
 /* Feed fresco en cada visita: semilla nueva al entrar, mezcla distinta,
    prioridad a nuevas y no vistas, y castigo a las primeras de la visita
@@ -470,6 +531,49 @@ function coincide(h,q){
     const opciones=sinonimos[t]||[t];
     return opciones.some(o=>texto.includes(o));
   });
+}
+const fmtVistas=n=>!n?'':n>=1e6?(n/1e6).toFixed(1).replace('.',',')+' M'
+  :n>=1e3?Math.round(n/1e3)+' mil':String(n);
+const COLECCIONES={
+  'llorar':{nombre:'😢 Para llorar',prueba:h=>
+    /llor|lagrima|abandon|huerfan|murio|muere|perdio a su/.test(normalizar(h.titulo+' '+h.resumen+' '+(h.claves||'')))
+    ||h.tags[0]==='madre'},
+  'final-feliz':{nombre:'💖 Final feliz',prueba:h=>
+    ['amor','matrimonio-contrato','esposo'].some(t=>h.tags.includes(t))
+    &&/feliz|amor|se cas|reconcilia|perdona/.test(normalizar(h.titulo+' '+h.resumen+' '+(h.claves||'')))},
+  'cortas':{nombre:'⏱ Cortas, 20 minutos o menos',prueba:h=>
+    h.duracionSeg>0&&h.duracionSeg<=20*60},
+  'pareja':{nombre:'👫 Para ver en pareja',prueba:h=>
+    ['amor','matrimonio-contrato','esposo'].some(t=>h.tags.includes(t))}
+};
+/* «Porque te gustó…» en lenguaje humano, solo con motivo real:
+   una historia que marcó Me gusta y comparte tema con esta */
+const NOMBRES_TEMA={fantasia:'Fantasía',ficcion:'Ficción',amor:'Amor',venganza:'Venganza',
+  millonario:'Millonario',secreto:'Secreto',epoca:'Época',herencia:'Herencia',
+  familia:'Familia',mendigo:'Mendigo',humillacion:'Humillación y justicia',
+  anime:'Anime',donghua:'Donghua',munequitos:'Muñequitos'};
+function razonPara(h){
+  const gustada=historias.find(x=>x.id!==h.id&&gustos[x.id]===1
+    &&x.tags.some(t=>h.tags.includes(t)));
+  if(gustada)return 'Porque te gustó «'+gustada.titulo+'»';
+  const temaFuerte=h.tags.find(t=>(pesos[t]||0)>=6);
+  if(temaFuerte&&NOMBRES_TEMA[temaFuerte])
+    return 'Porque te gusta: '+NOMBRES_TEMA[temaFuerte];
+  return '';
+}
+/* Siguiente recomendada: mismo gusto, sin ver, sin descartar,
+   y entre las más vistas de verdad en YouTube */
+function siguienteRecomendada(actualH){
+  const candidatas=historias.filter(h=>h.id!==actualH.id&&!vistas[h.id]
+    &&!noInteresa.includes(h.id)&&gustos[h.id]!==-1
+    &&!['munequitos','anime','donghua'].includes(h.tags[0]));
+  candidatas.sort((a,b)=>{
+    const puntos=h=>h.tags.reduce((s,t)=>s+(actualH.tags.includes(t)?10:0)
+      +Math.max(-4,Math.min(4,pesos[t]||0)),0)
+      +Math.log10((h.vistasYT||0)+10)*2+(h.nueva?3:0);
+    return puntos(b)-puntos(a);
+  });
+  return candidatas[0]||null;
 }
 const esc=s=>(s||'').replace(/"/g,'&quot;').replace(/</g,'&lt;');
 /* Parecido entre un pedido y el catálogo: sirve para saber si ya entró
@@ -562,6 +666,7 @@ function corazonFlota(reelEl){
 }
 function reel(h,idx,total){
   const insignia='<span class="insignia'+(vistas[h.id]&&!h.nueva?' vista':'')+'">'
+    +(filtro==='ranking'&&h.vistasYT?'🏆 👁 '+fmtVistas(h.vistasYT)+' en YouTube · ':'')
     +(h.nueva?'Nueva · ':'')+(vistas[h.id]?'Ya la viste · ':'')+'✓ Completa'
     +(h.partes.length>1?' · ▶ Parte 1 de '+h.partes.length:'')+'</span>';
   /* Portada nítida en alta resolución servida desde la propia página para que
@@ -576,9 +681,12 @@ function reel(h,idx,total){
     +'<div class="video-fondo" data-video="'+h.id+'"></div>'
     +'</div>'
     +'<div class="velo"></div>'
-    +'<div class="info">'+insignia
+    +'<div class="info">'
+    +(razonPara(h)?'<span class="razon">'+esc(razonPara(h))+'</span>':'')
+    +insignia
     +'<h2>'+h.titulo+'</h2>'
     +'<button class="ver-completa" data-completa="'+h.id+'">▶ Ver completa</button>'
+    +'<button class="no-interesa" data-no-interesa="'+h.id+'">No me interesa</button>'
     +(verDirecto&&h.id===verDirecto
       ? '<button class="ver-mas" data-ver-mas="1">Ver más historias ↓</button>'
         +'<span class="desliza-mas">Desliza hacia abajo: hay muchas más historias completas</span>'
@@ -601,8 +709,11 @@ function listaActual(){
        elegir su categoría, buscarlas, o en lista/seguir/me gustan */
     const separada=['munequitos','anime','donghua'].includes(h.tags[0]);
     if(separada&&tema!==h.tags[0]&&!q
-       &&filtro!=='lista'&&filtro!=='seguir'&&filtro!=='gustan'
+       &&filtro!=='lista'&&filtro!=='seguir'&&filtro!=='gustan'&&filtro!=='ranking'
        &&h.id!==verDirecto)return false;
+    if(noInteresa.includes(h.id)&&h.id!==verDirecto
+       &&filtro!=='lista'&&filtro!=='seguir')return false;
+    if(coleccion&&COLECCIONES[coleccion]&&!COLECCIONES[coleccion].prueba(h))return false;
     if(tema&&!h.tags.includes(tema))return false;
     if(filtro==='nuevas'&&!h.nueva)return false;
     if(filtro==='lista'&&!miLista.includes(h.id))return false;
@@ -610,7 +721,9 @@ function listaActual(){
     if(filtro==='gustan'&&gustos[h.id]!==1)return false;
     if(q&&!coincide(h,q))return false;
     return true;
-  }).sort((a,b)=>puntaje(b)-puntaje(a));
+  }).sort((a,b)=>filtro==='ranking'
+    ?(b.vistasYT||0)-(a.vistasYT||0):puntaje(b)-puntaje(a));
+  if(filtro==='ranking')return lista; /* ranking real: sin mezclar */
   const mezclada=[];const resto=[...lista];
   while(resto.length){
     let i=resto.findIndex(h=>!mezclada.length||h.tags[0]!==mezclada[mezclada.length-1].tags[0]);
@@ -685,7 +798,9 @@ $('#feed').addEventListener('scroll',()=>{
    como iconos del teléfono. Tocar una la abre en grande y deslizando
    sigue todo el catálogo, no una sola historia encerrada */
 let listaCuadricula=[],cuadritosMostrados=0;
-function cuadritoHTML(h){
+function cuadritoHTML(h,puesto){
+  const meta=filtro==='ranking'&&h.vistasYT?'👁 '+fmtVistas(h.vistasYT)+' vistas en YouTube'
+    :coleccion==='cortas'&&h.duracionSeg?'⏱ '+Math.max(1,Math.round(h.duracionSeg/60))+' min · completa':'';
   const p=progreso[h.id];
   const parte=p?Math.min(p.parte,h.partes.length-1):0;
   const pct=p?Math.round((parte+1)/h.partes.length*100):0;
@@ -694,10 +809,12 @@ function cuadritoHTML(h){
     +'<img loading="lazy" decoding="async" src="portadas-mini/'+h.id+'.jpg"'
     +' onerror="if(!this.dataset.r){this.dataset.r=1;this.src=\'portadas-reel/'+h.id+'.jpg\'}'
     +'else{this.onerror=null;this.src=\'portadas/'+h.id+'.jpg\'}" alt="">'
-    +(h.nueva?'<span class="nuevaC">Nueva</span>':'')
+    +(filtro==='ranking'&&puesto!=null
+      ?'<span class="puestoC">'+(['🥇','🥈','🥉'][puesto]||'#'+(puesto+1))+'</span>'
+      :h.nueva?'<span class="nuevaC">Nueva</span>':'')
      +(p&&h.partes.length>1?'<span class="vistaC"'+(filtro==='seguir'?' style="right:36px"':'')+'>Cap. '+(parte+1)+' de '+h.partes.length+'</span>'
       :(vistas[h.id]&&filtro!=='lista'?'<span class="vistaC">✓ Vista</span>':''))
-    +'<span class="tituloC">'+esc(h.titulo)+'</span>'
+    +'<span class="tituloC">'+esc(h.titulo)+(meta?'<small>'+meta+'</small>':'')+'</span>'
     +(p?'<span class="progresoC"><i style="width:'+pct+'%"></i></span>':'')
     +'</button>'
     +(filtro==='lista'
@@ -709,7 +826,7 @@ function cuadritoHTML(h){
 function anadirCuadritos(){
   const caja=$('#cuadricula');if(!caja||cuadritosMostrados>=listaCuadricula.length)return;
   const hasta=Math.min(cuadritosMostrados+48,listaCuadricula.length);
-  caja.insertAdjacentHTML('beforeend',listaCuadricula.slice(cuadritosMostrados,hasta).map(cuadritoHTML).join(''));
+  caja.insertAdjacentHTML('beforeend',listaCuadricula.slice(cuadritosMostrados,hasta).map((h,i)=>cuadritoHTML(h,cuadritosMostrados+i)).join(''));
   cuadritosMostrados=hasta;
 }
 function pintarCuadricula(){
@@ -724,6 +841,9 @@ function pintarCuadricula(){
   $('#conteoCuadricula').textContent=!listaCuadricula.length?''
     : filtro==='lista'?listaCuadricula.length+' guardada'+(listaCuadricula.length===1?'':'s')
         +' para después · toca una para verla'
+    : filtro==='ranking'?'🏆 Las más vistas en YouTube · números reales, sin inventar'
+    : coleccion&&COLECCIONES[coleccion]?COLECCIONES[coleccion].nombre+' · '
+        +listaCuadricula.length+' historias completas'
     : filtro==='seguir'?listaCuadricula.length+' empezada'+(listaCuadricula.length===1?'':'s')
         +' · sigue donde ibas'
     : listaCuadricula.length+(listaCuadricula.length===1?' historia completa · toca para verla'
@@ -757,7 +877,7 @@ function abrirDesdeCuadricula(id){
      muñequitos y anime siguen dentro de su categoría separada */
   const h=historias.find(x=>x.id===id);
   const separada=h&&(['munequitos','anime','donghua'].includes(h.tags[0]));
-  verDirecto=id;filtro='todas';tema=separada?h.tags[0]:'';busqueda='';$('#buscador').value='';
+  verDirecto=id;filtro='todas';coleccion='';tema=separada?h.tags[0]:'';busqueda='';$('#buscador').value='';
   document.querySelectorAll('[data-filtro]').forEach(x=>x.classList.toggle('activo',x.dataset.filtro==='todas'));
   document.querySelectorAll('[data-tema]').forEach(x=>x.classList.toggle('activo',x.dataset.tema===tema));
   cerrarMenu();
@@ -942,6 +1062,20 @@ document.addEventListener('click',async e=>{
     toast('Quitada de Seguir viendo');pintarCuadricula();return;
   }
   if(e.target.closest('[data-pedir-buscada]')){sonidoUI('toque');pedirHistoria(busqueda);return;}
+  const destacada=e.target.closest('[data-destacada]');
+  if(destacada){abrirDesdeCuadricula(destacada.dataset.destacada);return;}
+  const noInt=e.target.closest('[data-no-interesa]');
+  if(noInt){
+    const id=noInt.dataset.noInteresa,h=historias.find(x=>x.id===id);
+    if(!noInteresa.includes(id))noInteresa.push(id);
+    guardar('ny_no_interesa',noInteresa);
+    if(h)h.tags.forEach(t=>pesos[t]=(pesos[t]||0)-3),guardar('yf_pesos',pesos);
+    sonidoUI('nogusta');toast('Entendido, no te la mostramos más');
+    const reelEl=noInt.closest('.reel');
+    if(reelEl){destruirFeed(reelEl);reelEl.remove();}
+    listaRender=listaRender.filter(x=>x.id!==id);
+    return;
+  }
   const cuadrito=e.target.closest('[data-cuadrito]');
   if(cuadrito){abrirDesdeCuadricula(cuadrito.dataset.cuadrito);return;}
   if(e.target.closest('[data-ver-mas]')){sonidoUI('toque');irAlCatalogo();return;}
@@ -988,20 +1122,50 @@ $('#buscador').addEventListener('keydown',e=>{
 });
 /* Las tres rayitas ☰ de la esquina abren el menú: buscador, categorías,
    cuadritos, pedir historia y perfil, sin ensuciar el reel */
-function abrirMenu(){pintarCuadricula();$('#panelBuscar').classList.add('abierto');
+/* Destacada del día: rota cada mañana entre las más vistas de verdad,
+   para crear el hábito de volver. Solo en el menú, nunca sobre el reel. */
+function pintarDestacada(){
+  const caja=$('#destacadaDia');if(!caja||!historias.length)return;
+  const candidatas=historias
+    .filter(h=>!['munequitos','anime','donghua'].includes(h.tags[0])&&h.vistasYT)
+    .sort((a,b)=>b.vistasYT-a.vistasYT).slice(0,60);
+  if(!candidatas.length){caja.innerHTML='';return;}
+  const dia=Math.floor(Date.now()/86400000);
+  const h=candidatas[dia%candidatas.length];
+  caja.innerHTML='<button class="destacada" data-destacada="'+h.id+'" '
+    +'aria-label="Hoy en NovelaYa: '+esc(h.titulo)+'">'
+    +'<img loading="lazy" src="portadas-mini/'+h.id+'.jpg" '
+    +'onerror="this.src=\'portadas-reel/'+h.id+'.jpg\'" alt="">'
+    +'<span><span class="dEtiqueta">⭐ HOY EN NOVELAYA</span>'
+    +'<span class="dTitulo">'+esc(h.titulo)+'</span>'
+    +'<span class="dMeta">✓ Completa · gratis'
+    +(h.vistasYT?' · 👁 '+fmtVistas(h.vistasYT)+' en YouTube':'')+'</span></span>'
+    +'<span class="dPlay">▶</span></button>';
+}
+function abrirMenu(){pintarDestacada();pintarCuadricula();$('#panelBuscar').classList.add('abierto');
   $('#btnMenu').setAttribute('aria-expanded','true');}
 function cerrarMenu(){$('#panelBuscar').classList.remove('abierto');
   $('#btnMenu').setAttribute('aria-expanded','false');}
 $('#btnMenu').addEventListener('click',()=>{sonidoUI('toque');abrirMenu();});
 $('#cerrarBuscar').addEventListener('click',cerrarMenu);
+function abrirTelegram(){
+  sonidoUI('toque');
+  /* Si Felix ya pegó el enlace de la comunidad, va directo ahí;
+     si no, a nuestro bot real, sin inventar canal */
+  window.open(TELEGRAM.comunidad||TELEGRAM.bot,'_blank');
+  if(!TELEGRAM.comunidad)
+    toast('Nuestro bot en Telegram: @AldeaEnObrasBot · comunidad en camino');
+}
+$('#btnTelegram').addEventListener('click',abrirTelegram);
 $('#btnPerfilMenu').addEventListener('click',()=>{
   sonidoUI('toque');cerrarMenu();pintarPanel();$('#panelCuenta').classList.add('abierto');
 });
 /* Guardar para después / Seguir viendo: cuadritos dentro del mismo menú */
 function irAFiltroMenu(f){
-  sonidoUI('toque');filtro=f;tema='';busqueda='';$('#buscador').value='';
+  sonidoUI('toque');filtro=f;tema='';coleccion='';busqueda='';$('#buscador').value='';
   document.querySelectorAll('[data-filtro]').forEach(x=>x.classList.remove('activo'));
   document.querySelectorAll('[data-tema]').forEach(x=>x.classList.toggle('activo',x.dataset.tema===''));
+  document.querySelectorAll('[data-coleccion]').forEach(x=>x.classList.remove('activo'));
   pintarCuadricula();
 }
 $('#btnDespues').addEventListener('click',()=>irAFiltroMenu('lista'));
@@ -1013,15 +1177,57 @@ $('#panelBuscar').addEventListener('click',e=>{if(e.target.id==='panelBuscar')ce
 document.querySelectorAll('[data-tema]').forEach(b=>b.addEventListener('click',()=>{
   sonidoUI('toque');
   document.querySelectorAll('[data-tema]').forEach(x=>x.classList.remove('activo'));
-  b.classList.add('activo');tema=b.dataset.tema;pintarCuadricula();
+  document.querySelectorAll('[data-coleccion]').forEach(x=>x.classList.remove('activo'));
+  b.classList.add('activo');tema=b.dataset.tema;coleccion='';pintarCuadricula();
+}));
+document.querySelectorAll('[data-coleccion]').forEach(b=>b.addEventListener('click',()=>{
+  sonidoUI('toque');
+  document.querySelectorAll('[data-coleccion]').forEach(x=>x.classList.remove('activo'));
+  document.querySelectorAll('[data-tema]').forEach(x=>x.classList.remove('activo'));
+  document.querySelectorAll('[data-filtro]').forEach(x=>x.classList.toggle('activo',x.dataset.filtro==='todas'));
+  b.classList.add('activo');coleccion=b.dataset.coleccion;tema='';filtro='todas';
+  pintarCuadricula();
 }));
 document.querySelectorAll('[data-filtro]').forEach(b=>b.addEventListener('click',()=>{
   sonidoUI('toque');
   document.querySelectorAll('[data-filtro]').forEach(x=>x.classList.remove('activo'));
-  b.classList.add('activo');filtro=b.dataset.filtro;pintarCuadricula();
+  document.querySelectorAll('[data-coleccion]').forEach(x=>x.classList.remove('activo'));
+  b.classList.add('activo');filtro=b.dataset.filtro;coleccion='';pintarCuadricula();
 }));
 
 let jugador=null,actual=null,indice=0,apiLista=false;
+let temporizadorSiguiente=null;
+function ocultarSiguienteAuto(){
+  clearInterval(temporizadorSiguiente);
+  const c=$('#siguienteAuto');if(c){c.classList.remove('visible');c.innerHTML='';}
+}
+/* Al terminar una historia: «Siguiente para ti» con cuenta atrás corta
+   y botón cancelar, como el «un capítulo más» de las apps grandes */
+function mostrarSiguienteAuto(){
+  if(!actual||indice<actual.partes.length-1)return;
+  const sig=siguienteRecomendada(actual);if(!sig)return;
+  const caja=$('#siguienteAuto');
+  const razon=razonPara(sig)||(sig.nueva?'Nueva en NovelaYa':'Completa y gratis');
+  let quedan=8;
+  caja.innerHTML='<div class="saEtiqueta">▶ SIGUIENTE PARA TI · en <span id="saCuenta">8</span>s</div>'
+    +'<div class="saTitulo">'+esc(sig.titulo)+'</div>'
+    +'<div class="saRazon">'+esc(razon)+' · ✓ completa</div>'
+    +'<div class="saBarra"><i id="saBarraI"></i></div>'
+    +'<div class="saBotones"><button class="saVer" id="saVer">▶ Ver ahora</button>'
+    +'<button class="saCancelar" id="saCancelar">Cancelar</button></div>';
+  caja.classList.add('visible');
+  const barra=$('#saBarraI');
+  barra.style.transition='width 8s linear';
+  requestAnimationFrame(()=>{barra.style.width='0%';});
+  clearInterval(temporizadorSiguiente);
+  temporizadorSiguiente=setInterval(()=>{
+    quedan--;
+    const c=$('#saCuenta');if(c)c.textContent=Math.max(quedan,0);
+    if(quedan<=0){ocultarSiguienteAuto();abrir(sig.id,0);}
+  },1000);
+  $('#saVer').addEventListener('click',()=>{ocultarSiguienteAuto();abrir(sig.id,0);});
+  $('#saCancelar').addEventListener('click',()=>{sonidoUI('toque');ocultarSiguienteAuto();});
+}
 window.onYouTubeIframeAPIReady=()=>{apiLista=true;};
 function pintarCapitulos(){
   $('#capitulos').innerHTML='<h3>Capítulos en orden · '+actual.titulo+'</h3>'
@@ -1030,6 +1236,7 @@ function pintarCapitulos(){
       +(i===indice?'▶ ':vistas[actual.id+':'+i]?'✓ ':'')+p.n+'</button>').join('');
 }
 function abrir(id,i){
+  ocultarSiguienteAuto();
   actual=historias.find(h=>h.id===id);if(!actual)return;indice=i;
   const p=actual.partes[i];
   vistas[id]=true;vistas[id+':'+i]=true;guardar('yf_vistas',vistas);
@@ -1046,7 +1253,8 @@ function abrir(id,i){
   const crear=()=>{
     if(jugador&&jugador.loadVideoById){jugador.loadVideoById({videoId:p.yt,startSeconds:p.t,suggestedQuality:calidad});}
     else{jugador=new YT.Player('yt',{videoId:p.yt,playerVars:{autoplay:1,start:p.t,rel:0,playsinline:1},
-      events:{onReady:e=>{e.target.setPlaybackQuality(calidad);e.target.playVideo();}}});}
+      events:{onReady:e=>{e.target.setPlaybackQuality(calidad);e.target.playVideo();},
+        onStateChange:e=>{if(e.data===YT.PlayerState.ENDED)mostrarSiguienteAuto();}}});}
   };
   if(apiLista&&window.YT&&YT.Player)crear();
   else{const t=setInterval(()=>{if(window.YT&&YT.Player){clearInterval(t);crear();}},200);}
@@ -1055,6 +1263,7 @@ $('#calidad').addEventListener('change',e=>{
   if(jugador&&jugador.setPlaybackQuality)jugador.setPlaybackQuality(e.target.value);
 });
 $('#cerrar').addEventListener('click',()=>{
+  ocultarSiguienteAuto();
   $('#reproductor').classList.remove('abierto');
   if(jugador&&jugador.stopVideo)jugador.stopVideo();
   reproductorAbierto=false;
@@ -1065,7 +1274,7 @@ $('#verMasRep').addEventListener('click',()=>{sonidoUI('toque');irAlCatalogo();}
 $('#btnInicio').addEventListener('click',()=>{
   sonidoUI('toque');
   verDirecto=null;
-  filtro='todas';tema='';busqueda='';$('#buscador').value='';
+  filtro='todas';tema='';coleccion='';busqueda='';$('#buscador').value='';
   document.querySelectorAll('[data-filtro]').forEach(x=>x.classList.toggle('activo',x.dataset.filtro==='todas'));
   document.querySelectorAll('[data-tema]').forEach(x=>x.classList.toggle('activo',x.dataset.tema===''));
   if(location.search||location.hash)history.replaceState(null,'',location.pathname);
@@ -1123,6 +1332,17 @@ async function cargarVisitas(){
 }
 function pintarPanel(){
   cargarVisitas();
+  $('#telegramPerfil').innerHTML=
+    '<button class="btnPrincipal" id="btnTelegramPerfil" style="background:#229ed9">'
+    +'✈️ '+(TELEGRAM.comunidad?'Entrar a la comunidad':'Nuestro bot en Telegram')+'</button>'
+    +'<p class="telegramNota">'
+    +(TELEGRAM.comunidad
+      ?'Ahí avisamos de las historias nuevas y la gente pide las suyas.'
+      :'Estamos creando la comunidad de NovelaYa en Telegram. '
+       +'Nuestro bot ya existe, @AldeaEnObrasBot: pronto abrirá NovelaYa '
+       +'y ahí avisaremos de las historias nuevas.')
+    +'</p>';
+  $('#btnTelegramPerfil').addEventListener('click',abrirTelegram);
   const vistasN=Object.keys(vistas).filter(k=>!k.includes(':')).length;
   const gustanN=Object.values(gustos).filter(v=>v===1).length;
   $('#cuentaContenido').innerHTML=perfil
