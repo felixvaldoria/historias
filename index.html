@@ -1379,6 +1379,21 @@ fetch('historias.json?v=13',{cache:'no-cache'}).then(r=>r.json()).then(d=>{
   $('#feed').scrollTop=0;
 });
 </script>
+<script>
+/* Caché de fotos (service worker): las miniaturas y portadas ya vistas
+   quedan guardadas en el teléfono y al volver a entrar salen al instante,
+   sin bajarlas otra vez. El HTML y el catálogo se piden siempre frescos
+   (ver sw.js), así las historias nuevas aparecen igual. Se registra al
+   final y en tiempo libre para no frenar la primera carga. */
+if('serviceWorker' in navigator){
+  window.addEventListener('load',()=>{
+    const registrar=()=>navigator.serviceWorker.register('sw.js')
+      .then(r=>r.update()).catch(()=>{});
+    if('requestIdleCallback' in window)requestIdleCallback(registrar,{timeout:4000});
+    else setTimeout(registrar,1500);
+  });
+}
+</script>
 <!-- Contador de visitas LibreCounter: gratis, sin cuenta, sin cookies y
      sin guardar IP. Panel público de Felix:
      https://librecounter.org/felixvaldoria.github.io/show
