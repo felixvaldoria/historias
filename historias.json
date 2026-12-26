@@ -5839,7 +5839,6 @@
    "claves": "terror miedo suspenso casa embrujada novia muerta maldicion fantasma bebe inframundo familia",
    "portada": "portadas-hd/terror-novia-muerta-casa.jpg",
    "completa": true,
-   "nueva": true,
    "partes": [
     {
      "n": "Historia completa",
@@ -5867,7 +5866,6 @@
    "claves": "terror miedo suspenso apartamento 1303 alquiler barato fantasma madre hija casa embrujada",
    "portada": "portadas-hd/terror-apartamento-1303.jpg",
    "completa": true,
-   "nueva": true,
    "partes": [
     {
      "n": "Historia completa",
@@ -5895,7 +5893,6 @@
    "claves": "terror miedo suspenso fantasma marido esposo muerto casa embrujada encerrada arresto domiciliario",
    "portada": "portadas-hd/terror-100-pies-encerrada.jpg",
    "completa": true,
-   "nueva": true,
    "partes": [
     {
      "n": "Historia completa",
@@ -5922,7 +5919,6 @@
    "claves": "terror miedo suspenso casa silenciosa ruidos paredes ocupada intrusos misterio familia",
    "portada": "portadas-hd/terror-casa-silenciosa.jpg",
    "completa": true,
-   "nueva": true,
    "partes": [
     {
      "n": "Historia completa",
@@ -5950,7 +5946,6 @@
    "claves": "terror miedo suspenso seres sombra figuras casa embrujada fantasma pareja apariciones",
    "portada": "portadas-hd/terror-seres-de-la-sombra.jpg",
    "completa": true,
-   "nueva": true,
    "partes": [
     {
      "n": "Historia completa",
@@ -5978,7 +5973,6 @@
    "claves": "terror miedo zombis muertos vivientes clasico granja supervivencia apocalipsis noche",
    "portada": "portadas-hd/terror-noche-muertos-vivientes.jpg",
    "completa": true,
-   "nueva": true,
    "partes": [
     {
      "n": "Historia completa",
@@ -6006,7 +6000,6 @@
    "claves": "terror miedo suspenso maldicion totem selva ritual esposa desaparecida alucinaciones",
    "portada": "portadas-hd/terror-maldicion-del-totem.jpg",
    "completa": true,
-   "nueva": true,
    "partes": [
     {
      "n": "Historia completa",
@@ -6033,7 +6026,6 @@
    "claves": "terror miedo suspenso susurro enfermera paciente casa aislada fuerza invisible sobrenatural",
    "portada": "portadas-hd/terror-susurro-enfermera.jpg",
    "completa": true,
-   "nueva": true,
    "partes": [
     {
      "n": "Historia completa",
@@ -6061,7 +6053,6 @@
    "claves": "terror miedo suspenso genio demonio amuleto maldicion almas sobrenatural djinn",
    "portada": "portadas-hd/terror-genio-demonio.jpg",
    "completa": true,
-   "nueva": true,
    "partes": [
     {
      "n": "Historia completa",
@@ -6071,6 +6062,710 @@
    ],
    "vistasYT": 5722,
    "duracionSeg": 5481
+  },
+  {
+   "id": "fantasia-el-reino-cayo-pero-el-medallon",
+   "yt": "ex-3cC3dd5g",
+   "foco": 50,
+   "titulo": "El reino cayó, pero el medallón de su padre guardaba el secreto del dragón",
+   "resumen": "Cuando el reino de Arvandor cae ante fuerzas oscuras, Kael recibe de su padre un medallón con un secreto capaz de cambiar el destino de los reinos. Fantasía completa en español.",
+   "tags": [
+    "fantasia",
+    "dragon",
+    "reino",
+    "magia",
+    "traicion",
+    "princesa"
+   ],
+   "claves": "fantasia medieval dragon reino caido medallon profecia princesa magia traicion guerrero leyenda",
+   "portada": "portadas-hd/fantasia-el-reino-cayo-pero-el-medallon.jpg",
+   "completa": true,
+   "nueva": true,
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "ex-3cC3dd5g"
+    }
+   ],
+   "vistasYT": 12044,
+   "duracionSeg": 1957
+  },
+  {
+   "id": "fantasia-los-dragones-arrasaron-el-reino-y",
+   "yt": "BSmEbCYxhaE",
+   "foco": 50,
+   "titulo": "Los dragones arrasaron el reino y solo el joven Merlín podía detenerlos",
+   "resumen": "Un ejército de dragones arrasa el reino y un joven Merlín, aún aprendiz de mago, es la única esperanza para salvar a su pueblo. Película completa.",
+   "tags": [
+    "fantasia",
+    "dragon",
+    "magia",
+    "reino",
+    "guerra"
+   ],
+   "claves": "merlin mago hechicero dragones reino medieval batalla magia aprendiz leyenda",
+   "portada": "portadas-hd/fantasia-los-dragones-arrasaron-el-reino-y.jpg",
+   "completa": true,
+   "nueva": true,
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "BSmEbCYxhaE"
+    }
+   ],
+   "vistasYT": 290437,
+   "duracionSeg": 5514
+  },
+  {
+   "id": "ficcion-en-2033-una-bebida-controlaba-a",
+   "yt": "zM0BGeVyXLI",
+   "foco": 80,
+   "titulo": "En 2033 una bebida controlaba a todo México… y él se atrevió a cuestionarlo",
+   "resumen": "En 2033 un régimen autoritario domina a la población con una bebida adictiva. Un joven privilegiado empieza a cuestionar el sistema. Ciencia ficción completa en español.",
+   "tags": [
+    "ficcion",
+    "futuro",
+    "distopia",
+    "control",
+    "resistencia"
+   ],
+   "claves": "ciencia ficcion distopia futuro regimen dictadura mexico resistencia bebida control libertad",
+   "portada": "portadas-hd/ficcion-en-2033-una-bebida-controlaba-a.jpg",
+   "completa": true,
+   "nueva": true,
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "zM0BGeVyXLI"
+    }
+   ],
+   "vistasYT": 14448,
+   "duracionSeg": 5564
+  },
+  {
+   "id": "ficcion-sus-suenos-veian-el-futuro-hasta",
+   "yt": "MSNZZSZfgYA",
+   "foco": 84,
+   "titulo": "Sus sueños veían el futuro… hasta que vio un crimen que amenazaba a su familia",
+   "resumen": "Una adolescente descubre que sus sueños son premoniciones del futuro. Cuando una visión amenaza a su familia, corre contra reloj para desafiar el destino.",
+   "tags": [
+    "ficcion",
+    "futuro",
+    "suenos",
+    "premonicion",
+    "familia",
+    "crimen"
+   ],
+   "claves": "ciencia ficcion sueños premoniciones futuro vision crimen familia destino adolescente",
+   "portada": "portadas-hd/ficcion-sus-suenos-veian-el-futuro-hasta.jpg",
+   "completa": true,
+   "nueva": true,
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "MSNZZSZfgYA"
+    }
+   ],
+   "vistasYT": 42762,
+   "duracionSeg": 5521
+  },
+  {
+   "id": "terror-su-primer-turno-de-noche-fue",
+   "yt": "WDYLt9_U2vg",
+   "foco": 50,
+   "titulo": "Su primer turno de noche fue en un hospital vacío… y un secreto mortal la esperaba",
+   "resumen": "Londres, 1974: una enfermera cubre sola el turno de noche en un hospital casi vacío durante los apagones. Entre esas paredes se esconde un secreto mortal.",
+   "tags": [
+    "terror",
+    "hospital",
+    "noche",
+    "secreto",
+    "miedo"
+   ],
+   "claves": "terror hospital enfermera turno noche apagon oscuridad secreto londres miedo sobrenatural",
+   "portada": "portadas-hd/terror-su-primer-turno-de-noche-fue.jpg",
+   "completa": true,
+   "nueva": true,
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "WDYLt9_U2vg"
+    }
+   ],
+   "vistasYT": 416171,
+   "duracionSeg": 5556
+  },
+  {
+   "id": "terror-su-proyecto-paranormal-desperto-a-la",
+   "yt": "Swkv5yARr40",
+   "foco": 50,
+   "titulo": "Su proyecto paranormal despertó a la entidad de la casa Ouija",
+   "resumen": "Una estudiante que investiga fenómenos paranormales lleva a sus amigos a una casa con un oscuro pasado e invocan sin querer a una entidad maligna.",
+   "tags": [
+    "terror",
+    "ouija",
+    "casa-embrujada",
+    "entidad",
+    "paranormal"
+   ],
+   "claves": "terror ouija casa embrujada entidad maligna paranormal ocultismo invocacion estudiantes",
+   "portada": "portadas-hd/terror-su-proyecto-paranormal-desperto-a-la.jpg",
+   "completa": true,
+   "nueva": true,
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "Swkv5yARr40"
+    }
+   ],
+   "vistasYT": 83335,
+   "duracionSeg": 5709
+  },
+  {
+   "id": "epoca-la-obligaron-a-casarse-con-el",
+   "yt": "5oaqTS-UV2Q",
+   "foco": 33,
+   "titulo": "La obligaron a casarse con el duque «ciego»… pero él la vio todo el tiempo",
+   "resumen": "Su madrastra la empuja a casarse con el duque creyendo que es ciego y no verá su marca. Él en realidad finge y lo vio todo. Romance de época completo.",
+   "tags": [
+    "epoca",
+    "duque",
+    "matrimonio",
+    "madrastra",
+    "secreto",
+    "justicia",
+    "romance"
+   ],
+   "claves": "epoca duque ciego fingia matrimonio forzado madrastra hermana secreto romance historico justicia",
+   "portada": "portadas-hd/epoca-la-obligaron-a-casarse-con-el.jpg",
+   "completa": true,
+   "nueva": true,
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "5oaqTS-UV2Q"
+    }
+   ],
+   "vistasYT": 127860,
+   "duracionSeg": 2333
+  },
+  {
+   "id": "epoca-le-ordenaron-abandonar-al-duque-atrapado",
+   "yt": "Vp9LonWftS4",
+   "foco": 80,
+   "titulo": "Le ordenaron abandonar al duque atrapado en la nieve… y ella se quedó a salvarlo",
+   "resumen": "En una ventisca el coche del duque vuelca y todos lo abandonan menos ella, que lo libera y lo mantiene con vida. Al volver la acusan de robo. Época completa.",
+   "tags": [
+    "epoca",
+    "duque",
+    "nieve",
+    "acusacion",
+    "justicia",
+    "romance",
+    "navidad"
+   ],
+   "claves": "epoca duque ventisca nieve atrapado rescate acusacion falsa heredero romance historico justicia",
+   "portada": "portadas-hd/epoca-le-ordenaron-abandonar-al-duque-atrapado.jpg",
+   "completa": true,
+   "nueva": true,
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "Vp9LonWftS4"
+    }
+   ],
+   "vistasYT": 83275,
+   "duracionSeg": 2502
+  },
+  {
+   "id": "amor-separados-por-una-mentira-se-reencuentran",
+   "yt": "hJE3GRZRy3s",
+   "foco": 66,
+   "titulo": "Separados por una mentira, se reencuentran 20 años después",
+   "resumen": "Una mentira los separó y vuelven a encontrarse dos décadas después. Romance y drama completo en español.",
+   "tags": [
+    "amor",
+    "romance",
+    "reencuentro",
+    "mentira",
+    "drama"
+   ],
+   "claves": "amor romance reencuentro mentira separados veinte anos drama",
+   "portada": "portadas-hd/amor-separados-por-una-mentira-se-reencuentran.jpg",
+   "completa": true,
+   "nueva": true,
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "hJE3GRZRy3s"
+    }
+   ],
+   "vistasYT": 1047692,
+   "duracionSeg": 5592
+  },
+  {
+   "id": "amor-primer-amor-la-vida-te-regresa",
+   "yt": "hY0sLbdXdVg",
+   "foco": 20,
+   "titulo": "Primer amor: la vida te regresa a quien nunca debió irse",
+   "resumen": "Un primer amor regresa cuando parecía que nunca debió marcharse. Película romántica completa en español latino.",
+   "tags": [
+    "amor",
+    "primer-amor",
+    "romance",
+    "regreso",
+    "pelicula"
+   ],
+   "claves": "amor primer amor romance regreso vida pelicula espanol",
+   "portada": "portadas-hd/amor-primer-amor-la-vida-te-regresa.jpg",
+   "completa": true,
+   "nueva": true,
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "hY0sLbdXdVg"
+    }
+   ],
+   "vistasYT": 2052442,
+   "duracionSeg": 5161
+  },
+  {
+   "id": "venganza-la-dejo-por-otra-sin-saber",
+   "yt": "VZIrS-sfaxs",
+   "foco": 25,
+   "titulo": "La dejó por otra sin saber que ella pagaba su vida de lujo",
+   "resumen": "Él la dejó por otra sin saber quién pagaba su vida de lujo. La venganza de la CEO, historia completa.",
+   "tags": [
+    "venganza",
+    "ceo",
+    "traicion",
+    "lujo",
+    "ex"
+   ],
+   "claves": "venganza ceo traicion otra lujo ex pagaba",
+   "portada": "portadas-hd/venganza-la-dejo-por-otra-sin-saber.jpg",
+   "completa": true,
+   "nueva": true,
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "VZIrS-sfaxs"
+    }
+   ],
+   "vistasYT": 767768,
+   "duracionSeg": 2547
+  },
+  {
+   "id": "venganza-de-ama-de-casa-a-reina",
+   "yt": "C50bMoKMh8o",
+   "foco": 50,
+   "titulo": "De ama de casa a reina: la traición desató a la millonaria",
+   "resumen": "Una ama de casa se convierte en reina después de sufrir una traición y hará rogar al hombre que la traicionó. Historia completa.",
+   "tags": [
+    "venganza",
+    "ama-de-casa",
+    "millonaria",
+    "traicion",
+    "reina"
+   ],
+   "claves": "venganza ama casa reina millonaria traicion rogar",
+   "portada": "portadas-hd/venganza-de-ama-de-casa-a-reina.jpg",
+   "completa": true,
+   "nueva": true,
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "C50bMoKMh8o"
+    }
+   ],
+   "vistasYT": 654256,
+   "duracionSeg": 4248
+  },
+  {
+   "id": "millonario-la-casaron-con-un-ciego-para",
+   "yt": "Bl-aLWabJ7A",
+   "foco": 80,
+   "titulo": "La casaron con un ciego para humillarla y era dueño de 11 hoteles",
+   "resumen": "La casaron con un hombre ciego para humillarla. Él resultaba ser el millonario propietario de once hoteles.",
+   "tags": [
+    "millonario",
+    "matrimonio",
+    "humillacion",
+    "hoteles",
+    "ciego"
+   ],
+   "claves": "millonario casaron ciego humillarla hoteles matrimonio",
+   "portada": "portadas-hd/millonario-la-casaron-con-un-ciego-para.jpg",
+   "completa": true,
+   "nueva": true,
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "Bl-aLWabJ7A"
+    }
+   ],
+   "vistasYT": 1927233,
+   "duracionSeg": 4097
+  },
+  {
+   "id": "millonario-el-hijo-del-millonario-se-disfrazo",
+   "yt": "QEEyjZy0TVo",
+   "foco": 50,
+   "titulo": "El hijo del millonario se disfrazó de chofer pobre por amor",
+   "resumen": "El hijo de un millonario se hace pasar por chofer pobre para encontrar un amor verdadero. Historia completa.",
+   "tags": [
+    "millonario",
+    "chofer",
+    "disfraz",
+    "amor-verdadero",
+    "heredero"
+   ],
+   "claves": "millonario hijo chofer pobre disfraz amor verdadero",
+   "portada": "portadas-hd/millonario-el-hijo-del-millonario-se-disfrazo.jpg",
+   "completa": true,
+   "nueva": true,
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "QEEyjZy0TVo"
+    }
+   ],
+   "vistasYT": 708741,
+   "duracionSeg": 4313
+  },
+  {
+   "id": "suegra-su-suegra-la-echo-sin-saber",
+   "yt": "5J472zs1j9I",
+   "foco": 50,
+   "titulo": "Su suegra la echó sin saber que era hija de un magnate",
+   "resumen": "Su suegra la echó sin saber que era hija de un magnate. Ella regresó convertida en CEO y arruinó a su antigua familia política.",
+   "tags": [
+    "suegra",
+    "nuera",
+    "ceo",
+    "magnate",
+    "venganza"
+   ],
+   "claves": "suegra echo nuera hija magnate ceo exfamilia",
+   "portada": "portadas-hd/suegra-su-suegra-la-echo-sin-saber.jpg",
+   "completa": true,
+   "nueva": true,
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "5J472zs1j9I"
+    }
+   ],
+   "vistasYT": 1211495,
+   "duracionSeg": 7180
+  },
+  {
+   "id": "suegra-mi-suegra-me-humillo-hasta-que",
+   "yt": "u-HcZM-Zc4A",
+   "foco": 50,
+   "titulo": "Mi suegra me humilló hasta que apareció mi madre millonaria",
+   "resumen": "Una mujer sufre las humillaciones de su suegra hasta que aparece su madre millonaria y todo cambia.",
+   "tags": [
+    "suegra",
+    "humillacion",
+    "madre",
+    "millonaria",
+    "nuera"
+   ],
+   "claves": "suegra humillo madre millonaria nuera aparecio",
+   "portada": "portadas-hd/suegra-mi-suegra-me-humillo-hasta-que.jpg",
+   "completa": true,
+   "nueva": true,
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "u-HcZM-Zc4A"
+    }
+   ],
+   "vistasYT": 2496879,
+   "duracionSeg": 4954
+  },
+  {
+   "id": "madre-madre-millonaria-deshereda-a-su-hija",
+   "yt": "GwqhHf1tqNE",
+   "foco": 16,
+   "titulo": "Madre millonaria deshereda a su hija en plena boda",
+   "resumen": "Durante la boda de su hija, una madre millonaria la deshereda y no le deja nada. Drama completo.",
+   "tags": [
+    "madre",
+    "hija",
+    "boda",
+    "herencia",
+    "millonaria"
+   ],
+   "claves": "madre millonaria hija boda desheredo amante herencia",
+   "portada": "portadas-hd/madre-madre-millonaria-deshereda-a-su-hija.jpg",
+   "completa": true,
+   "nueva": true,
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "GwqhHf1tqNE"
+    }
+   ],
+   "vistasYT": 798895,
+   "duracionSeg": 3005
+  },
+  {
+   "id": "madre-echaron-a-su-nina-de-la",
+   "yt": "jjeGeAvEpH8",
+   "foco": 80,
+   "titulo": "Echaron a su niña de la mesa y la madre les dio 7 días para irse",
+   "resumen": "Echan a una niña de la mesa y su madre responde dándoles siete días para abandonar la casa. Drama familiar completo.",
+   "tags": [
+    "madre",
+    "hija",
+    "familia",
+    "casa",
+    "humillacion"
+   ],
+   "claves": "madre nina mesa echaron siete dias casa familia",
+   "portada": "portadas-hd/madre-echaron-a-su-nina-de-la.jpg",
+   "completa": true,
+   "nueva": true,
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "jjeGeAvEpH8"
+    }
+   ],
+   "vistasYT": 820116,
+   "duracionSeg": 6224
+  },
+  {
+   "id": "anime-el-mundo-secreto-de-arrietty-pelicula",
+   "yt": "Bs3A9Sju85Y",
+   "foco": 88,
+   "titulo": "El mundo secreto de Arrietty: película completa en español latino",
+   "resumen": "Arrietty pertenece a una familia de diminutos seres que viven escondidos bajo el suelo de una casa. Un niño descubre su existencia y pone en peligro su secreto.",
+   "tags": [
+    "anime",
+    "familia",
+    "secreto",
+    "fantasia"
+   ],
+   "claves": "anime arrietty mundo secreto pelicula completa espanol latino diminutos familia ghibli",
+   "portada": "portadas-hd/anime-el-mundo-secreto-de-arrietty-pelicula.jpg",
+   "completa": true,
+   "nueva": true,
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "Bs3A9Sju85Y"
+    }
+   ],
+   "vistasYT": 2564,
+   "duracionSeg": 5671
+  },
+  {
+   "id": "anime-yu-gi-oh-temporada-1-completa",
+   "yt": "xeZcSlWME9o",
+   "foco": 12,
+   "titulo": "Yu-Gi-Oh!: temporada 1 completa en español, los 49 episodios",
+   "resumen": "Yugi arma el Rompecabezas del Milenio y viaja al Reino de los Duelistas para rescatar el alma de su abuelo. Temporada 1 completa en español.",
+   "tags": [
+    "anime",
+    "familia",
+    "secreto",
+    "justicia"
+   ],
+   "claves": "anime yu-gi-oh yugioh temporada 1 completa espanol latino duelos pegasus reino duelistas",
+   "portada": "portadas-hd/anime-yu-gi-oh-temporada-1-completa.jpg",
+   "completa": true,
+   "nueva": true,
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "xeZcSlWME9o"
+    }
+   ],
+   "vistasYT": 186052,
+   "duracionSeg": 54309
+  },
+  {
+   "id": "donghua-lo-encerraron-en-la-prision-celestial",
+   "yt": "29OD-rJ3gA8",
+   "foco": 33,
+   "titulo": "Lo encerraron en la Prisión Celestial… y cada día se hacía más fuerte (temporadas 1-3)",
+   "resumen": "Chen Ran termina de carcelero en la Prisión Celestial y su sistema convierte el tiempo en años de cultivo. Temporadas 1-3 en español.",
+   "tags": [
+    "donghua",
+    "fantasia",
+    "secreto",
+    "venganza"
+   ],
+   "claves": "donghua animacion china espanol completo prision celestial chen ran cultivo sistema temporadas",
+   "portada": "portadas-hd/donghua-lo-encerraron-en-la-prision-celestial.jpg",
+   "completa": true,
+   "nueva": true,
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "29OD-rJ3gA8"
+    }
+   ],
+   "vistasYT": 78745,
+   "duracionSeg": 34647
+  },
+  {
+   "id": "donghua-renacio-como-el-villano-y-su",
+   "yt": "qJ6ZLAdMXA4",
+   "foco": 88,
+   "titulo": "Renació como el villano… y su sistema le dio poderes antes de nacer",
+   "resumen": "Ji Xiu renace como el gran villano de una novela de cultivo, pero su sistema le concede poderes antes de nacer para cambiar su destino.",
+   "tags": [
+    "donghua",
+    "renacimiento",
+    "fantasia",
+    "secreto"
+   ],
+   "claves": "donghua animacion china espanol completo villano renacido sistema registro ji xiu cultivo",
+   "portada": "portadas-hd/donghua-renacio-como-el-villano-y-su.jpg",
+   "completa": true,
+   "nueva": true,
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "qJ6ZLAdMXA4"
+    }
+   ],
+   "vistasYT": 1409,
+   "duracionSeg": 20184
+  },
+  {
+   "id": "munequitos-barbie-en-el-cascanueces-pelicula-completa",
+   "yt": "yoD6UDgp2jI",
+   "foco": 80,
+   "titulo": "Barbie en el Cascanueces: película completa en español",
+   "resumen": "Barbie interpreta a Clara, a quien el Rey Ratón encoge junto a Cascanueces. Clásico animado completo en español.",
+   "tags": [
+    "munequitos",
+    "animacion",
+    "princesa",
+    "familia"
+   ],
+   "claves": "munequitos animacion dibujos animados barbie cascanueces pelicula completa espanol clara rey raton",
+   "portada": "portadas-hd/munequitos-barbie-en-el-cascanueces-pelicula-completa.jpg",
+   "completa": true,
+   "nueva": true,
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "yoD6UDgp2jI"
+    }
+   ],
+   "vistasYT": 415434,
+   "duracionSeg": 4585
+  },
+  {
+   "id": "munequitos-vampiros-en-la-habana-los-munequitos",
+   "yt": "_5grcnczem8",
+   "foco": 16,
+   "titulo": "Vampiros en La Habana: los muñequitos cubanos de Juan Padrón, completos",
+   "resumen": "Dos bandas de vampiros se disputan la fórmula que permite resistir el sol en La Habana. Largometraje animado cubano completo.",
+   "tags": [
+    "munequitos",
+    "animacion",
+    "terror",
+    "secreto"
+   ],
+   "claves": "munequitos animacion dibujos animados cubanos vampiros habana juan padron pelicula completa",
+   "portada": "portadas-hd/munequitos-vampiros-en-la-habana-los-munequitos.jpg",
+   "completa": true,
+   "nueva": true,
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "_5grcnczem8"
+    }
+   ],
+   "vistasYT": 92094,
+   "duracionSeg": 4147
+  },
+  {
+   "id": "herencia-lo-dieron-por-muerto-para-quedarse",
+   "yt": "YRAh2SmUwvE",
+   "foco": 8,
+   "titulo": "Lo dieron por muerto para quedarse con su herencia… sin saber que el abuelo seguía moviendo los hilos",
+   "resumen": "Un abuelo millonario desaparece y su familia lo da por muerto para repartirse la fortuna. La lectura del testamento lo destapa todo.",
+   "tags": [
+    "herencia",
+    "familia",
+    "testamento",
+    "justicia",
+    "traicion",
+    "secreto"
+   ],
+   "claves": "herencia abuelo testamento nieta fortuna familia traicion justicia pelicula completa espanol",
+   "portada": "portadas-hd/herencia-lo-dieron-por-muerto-para-quedarse.jpg",
+   "completa": true,
+   "nueva": true,
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "YRAh2SmUwvE"
+    }
+   ],
+   "vistasYT": 2228098,
+   "duracionSeg": 8106
+  },
+  {
+   "id": "jefa-la-patrona-le-quito-todo-al",
+   "yt": "rXeBzItyf5o",
+   "foco": 50,
+   "titulo": "La patrona le quitó todo al peón… sin saber que él guardaba el documento de la hacienda",
+   "resumen": "La patrona más poderosa del pueblo le quita al peón sus tierras, sin saber que él guarda un documento capaz de arrebatarle toda la hacienda.",
+   "tags": [
+    "jefa",
+    "pueblo",
+    "hacienda",
+    "humillacion",
+    "justicia",
+    "herencia"
+   ],
+   "claves": "jefa patrona peon pueblo hacienda humillacion herencia documento justicia pelicula completa espanol",
+   "portada": "portadas-hd/jefa-la-patrona-le-quito-todo-al.jpg",
+   "completa": true,
+   "nueva": true,
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "rXeBzItyf5o"
+    }
+   ],
+   "vistasYT": 128551,
+   "duracionSeg": 1943
   }
  ]
 }
