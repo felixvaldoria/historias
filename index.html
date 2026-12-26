@@ -387,6 +387,10 @@ body.claro .destacada{background:#f0f0f2;color:#111}
 /* Motivo personal: vive tras «ver más», no carga la foto */
 .reel .razon{display:block;font-size:12.5px;color:#ffd7df;margin-bottom:2px;
   text-shadow:0 1px 6px rgba(0,0,0,.85);white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
+.activas{display:flex;align-items:center;gap:10px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:14px 16px}
+.activas b{font-size:30px;line-height:1}
+.activas span:last-child{opacity:.85;font-size:14px}
+.puntoActivo{width:11px;height:11px;border-radius:50%;background:#2ee66b;box-shadow:0 0 0 4px rgba(46,230,107,.22);flex:none}
 /* Ranking y duración en cuadritos */
 .cuadrito .puestoC{position:absolute;top:5px;left:5px;background:rgba(0,0,0,.72);color:#ffd98a;
   font-size:11px;font-weight:800;border-radius:999px;padding:2px 8px;z-index:2}
@@ -476,8 +480,8 @@ body.claro .telegramNota{color:#666}
     <button class="btnPrincipal" id="btnPidePerfil">Pedir una historia completa</button>
     <h3>✈️ Comunidad en Telegram</h3>
     <div id="telegramPerfil"></div>
-    <h3>📊 Visitas de NovelaYa</h3>
-    <div id="visitasNovelaYa"><span class="vacia">Cargando visitas…</span></div>
+    <h3>👥 Personas activas</h3>
+    <div id="visitasNovelaYa"><span class="vacia">Cargando actividad…</span></div>
     <h3>▶ Seguir viendo</h3>
     <div class="listaPanel" id="seguirLista"></div>
     <h3>🔖 Guardar para después</h3>
@@ -616,8 +620,6 @@ function coincide(h,q){
     return opciones.some(o=>texto.includes(o));
   });
 }
-const fmtVistas=n=>!n?'':n>=1e6?(n/1e6).toFixed(1).replace('.',',')+' M'
-  :n>=1e3?Math.round(n/1e3)+' mil':String(n);
 const COLECCIONES={
   'llorar':{nombre:'😢 Para llorar',prueba:h=>
     /llor|lagrima|abandon|huerfan|murio|muere|perdio a su/.test(normalizar(h.titulo+' '+h.resumen+' '+(h.claves||'')))
@@ -755,7 +757,7 @@ function corazonFlota(reelEl){
 }
 function reel(h,idx,total){
   const insignia='<span class="insignia'+(vistas[h.id]&&!h.nueva?' vista':'')+'">'
-    +(filtro==='ranking'&&h.vistasYT?'🏆 👁 '+fmtVistas(h.vistasYT)+' en YouTube · ':'')
+    +(filtro==='ranking'?'🏆 Favorita · ':'')
     +(h.nueva?'Nueva · ':'')+(vistas[h.id]?'Ya la viste · ':'')+'✓ Completa'
     +(h.partes.length>1?' · ▶ Parte 1 de '+h.partes.length:'')+'</span>';
   /* Portada reel 420x910 (misma calidad visible en el teléfono) y
@@ -897,8 +899,7 @@ $('#feed').addEventListener('scroll',()=>{
    sigue todo el catálogo, no una sola historia encerrada */
 let listaCuadricula=[],cuadritosMostrados=0;
 function cuadritoHTML(h,puesto){
-  const meta=filtro==='ranking'&&h.vistasYT?'👁 '+fmtVistas(h.vistasYT)+' vistas en YouTube'
-    :coleccion==='cortas'&&h.duracionSeg?'⏱ '+Math.max(1,Math.round(h.duracionSeg/60))+' min · completa':'';
+  const meta=coleccion==='cortas'&&h.duracionSeg?'⏱ '+Math.max(1,Math.round(h.duracionSeg/60))+' min · completa':'';
   const p=progreso[h.id];
   const parte=p?Math.min(p.parte,h.partes.length-1):0;
   const pct=p?Math.round((parte+1)/h.partes.length*100):0;
@@ -939,7 +940,7 @@ function pintarCuadricula(){
   $('#conteoCuadricula').textContent=!listaCuadricula.length?''
     : filtro==='lista'?listaCuadricula.length+' guardada'+(listaCuadricula.length===1?'':'s')
         +' para después · toca una para verla'
-    : filtro==='ranking'?'🏆 Las más vistas en YouTube · números reales, sin inventar'
+    : filtro==='ranking'?'🏆 Las favoritas de la gente · toca una para verla'
     : coleccion&&COLECCIONES[coleccion]?COLECCIONES[coleccion].nombre+' · '
         +listaCuadricula.length+' historias completas'
     : filtro==='seguir'?listaCuadricula.length+' empezada'+(listaCuadricula.length===1?'':'s')
@@ -1319,8 +1320,7 @@ function pintarDestacada(){
     +'onerror="this.src=\'portadas-reel/'+h.id+'.jpg\'" alt="">'
     +'<span><span class="dEtiqueta">⭐ HOY EN NOVELAYA</span>'
     +'<span class="dTitulo">'+esc(h.titulo)+'</span>'
-    +'<span class="dMeta">✓ Completa · gratis'
-    +(h.vistasYT?' · 👁 '+fmtVistas(h.vistasYT)+' en YouTube':'')+'</span></span>'
+    +'<span class="dMeta">✓ Completa · gratis</span></span>'
     +'<span class="dPlay">▶</span></button>';
 }
 /* ===== Variante C: pestañas arriba «Para ti · Categorías · Mi lista» =====
@@ -1394,7 +1394,7 @@ const TARJETAS_CAT=[
   {tema:'donghua',nombre:'Donghua',sub:'cultivo y reinos'},
   {tema:'amor',nombre:'Amor',sub:'para enamorarse'},
   {tema:'munequitos',nombre:'Muñequitos',sub:'para los peques'},
-  {filtro:'ranking',nombre:'🏆 Ranking',sub:'las más vistas'},
+  {filtro:'ranking',nombre:'🏆 Ranking',sub:'las favoritas'},
   {filtro:'nuevas',nombre:'✨ Nuevas',sub:'recién subidas'},
   {coleccion:'llorar',nombre:'😢 Para llorar',sub:'a lágrima viva'},
   {coleccion:'final-feliz',nombre:'💖 Final feliz',sub:'terminan bien'},
@@ -1562,23 +1562,19 @@ function guardarAjustes(){guardar('ny_ajustes',ajustes);aplicarAjustes();}
    lo bloquea, se usa visitas.json, que se refresca en cada actualización. */
 async function cargarVisitas(){
   const caja=$('#visitasNovelaYa');if(!caja)return;
-  let d=null;
-  try{const r=await fetch('https://librecounter.org/felixvaldoria.github.io/siteStats?days=30');if(r.ok)d=await r.json();}catch(e){}
+  /* Solo actividad real, como el "jugadores en línea" de un juego, pero
+     honesto: entradas de hoy a NovelaYa según LibreCounter (days=1).
+     Nada de número inventado ni de vistas de YouTube en la página. */
+  let d=null,enVivo=false;
+  try{const r=await fetch('https://librecounter.org/felixvaldoria.github.io/siteStats?days=1');if(r.ok){d=await r.json();enVivo=true;}}catch(e){}
   if(!d){try{const r=await fetch('visitas.json',{cache:'no-store'});if(r.ok)d=await r.json();}catch(e){}}
-  if(!d){caja.innerHTML='<span class="vacia">Ahora mismo no se pudieron cargar las visitas. Prueba de nuevo en un rato.</span>';return;}
-  const hoyStr=new Date().toLocaleDateString('en-CA');
-  const hoy=(d.byDay||[]).filter(x=>String(x.day).startsWith(hoyStr)).reduce((s,x)=>s+x.value,0);
-  const novelas=(d.byPage&&d.byPage['/historias/'])||0;
-  const paises={CU:'🇨🇺 Cuba',US:'🇺🇸 Estados Unidos',VE:'🇻🇪 Venezuela',MX:'🇲🇽 México',ES:'🇪🇸 España',CO:'🇨🇴 Colombia',AR:'🇦🇷 Argentina',PE:'🇵🇪 Perú',CL:'🇨🇱 Chile',DO:'🇩🇴 Dominicana',PR:'🇵🇷 Puerto Rico',EC:'🇪🇨 Ecuador',GT:'🇬🇹 Guatemala',HN:'🇭🇳 Honduras',NI:'🇳🇮 Nicaragua',PA:'🇵🇦 Panamá',CR:'🇨🇷 Costa Rica',UY:'🇺🇾 Uruguay',PY:'🇵🇾 Paraguay',BO:'🇧🇴 Bolivia',BR:'🇧🇷 Brasil',CA:'🇨🇦 Canadá',IT:'🇮🇹 Italia',FR:'🇫🇷 Francia',DE:'🇩🇪 Alemania',GB:'🇬🇧 Reino Unido'};
-  const listaPaises=Object.entries(d.byCountry||{}).sort((a,b)=>b[1]-a[1])
-    .map(([c,n])=>(paises[c]||c)+': <b>'+n+'</b>').join(' · ');
-  caja.innerHTML='<div class="stats"><div><b>'+hoy+'</b><span>visitas hoy<br>(todo el sitio)</span></div>'
-    +'<div><b>'+novelas+'</b><span>visitas a NovelaYa<br>(últimos 30 días)</span></div>'
-    +'<div><b>'+(d.total||0)+'</b><span>total del sitio<br>(últimos 30 días)</span></div></div>'
-    +(listaPaises?'<p class="sub" style="margin-top:10px">De dónde entran: '+listaPaises+'</p>':'')
-    +'<p class="sub">Cuenta visitas, no personas: si alguien entra dos veces, cuenta dos. '
-    +'Los números se refrescan en cada actualización del día (8, 12, 17 y 22).'
-    +(d.actualizado?' Última vez: '+esc(d.actualizado)+'.':'')+'</p>';
+  if(!d){caja.innerHTML='<span class="vacia">Ahora mismo no se pudo cargar la actividad. Prueba de nuevo en un rato.</span>';return;}
+  const entradas=(d.byPage&&d.byPage['/historias/'])||0;
+  caja.innerHTML='<div class="activas"><span class="puntoActivo" aria-hidden="true"></span>'
+    +'<b>'+entradas+'</b><span>'+(enVivo?'entradas hoy a NovelaYa':'entradas a NovelaYa')+'</span></div>'
+    +'<p class="sub">Dato real para nosotros, sin inventar: cuenta entradas, '
+    +'si alguien entra dos veces cuenta dos.'
+    +(d.actualizado&&!enVivo?' Última vez: '+esc(d.actualizado)+'.':'')+'</p>';
 }
 function pintarPanel(){
   cargarVisitas();
@@ -1598,7 +1594,7 @@ function pintarPanel(){
   $('#cuentaContenido').innerHTML=perfil
     ? '<h2>'+perfil.avatar+' Hola, '+esc(perfil.nombre)+'</h2>'
       +'<p class="sub">Tu cuenta vive en este teléfono: tu lista, tu progreso y tus gustos se quedan aquí.</p>'
-      +'<div class="stats"><div><b>'+vistasN+'</b><span>vistas</span></div>'
+      +'<div class="stats"><div><b>'+vistasN+'</b><span>ya viste</span></div>'
       +'<div><b>'+miLista.length+'</b><span>en tu lista</span></div>'
       +'<div><b>'+gustanN+'</b><span>me gustan</span></div></div>'
       +'<button class="btnBorrar" id="borrarPerfil">Borrar mi perfil de este teléfono</button>'
