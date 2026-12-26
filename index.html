@@ -25,7 +25,16 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Ar
    cargado con todo junto. */
 .barra{position:fixed;top:0;left:0;right:0;z-index:26;
   padding:calc(8px + env(safe-area-inset-top)) 14px 0;
-  background:linear-gradient(180deg,rgba(0,0,0,.5),rgba(0,0,0,0))}
+  background:linear-gradient(180deg,rgba(0,0,0,.5),rgba(0,0,0,0));
+  transition:opacity .25s ease,transform .25s ease,visibility 0s}
+/* Toque corto en la pantalla: se esconden letras e interfaz para ver la
+   historia limpia; otro toque corto las trae de vuelta. Deslizar no
+   toca este estado: solo cambia de historia. */
+body.interfaz-oculta .barra{opacity:0;visibility:hidden;pointer-events:none;
+  transform:translateY(-14px);
+  transition:opacity .25s ease,transform .25s ease,visibility 0s linear .25s}
+body.interfaz-oculta #avisoPedido{opacity:0!important;visibility:hidden!important;
+  pointer-events:none!important}
 .barra .fila1{position:relative;display:flex;align-items:flex-start;justify-content:center}
 .pestanas{display:flex;gap:30px;align-items:flex-start}
 .pestanas button{position:relative;border:none;background:none;cursor:pointer;
@@ -133,7 +142,8 @@ body.claro .barraInferior{background:rgba(246,246,248,.97);border-top-color:rgba
   font-size:15.5px;font-weight:700;font-family:inherit}
 #cuadricula .sinResultados button:active{transform:scale(.97)}
 /* Reel a pantalla completa */
-#feed{height:100dvh;overflow-y:auto;scroll-snap-type:y mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+#feed{height:100dvh;overflow-y:auto;scroll-snap-type:y mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none;touch-action:pan-y pinch-zoom}
+.reel .info,.lateral,.barra{-webkit-touch-callout:none;user-select:none;-webkit-user-select:none}
 #feed::-webkit-scrollbar{display:none}
 .reel{position:relative;height:100dvh;scroll-snap-align:start;scroll-snap-stop:always;overflow:hidden;background:#111}
 /* Fiel al reel de Facebook de la captura de Felix: la imagen llena la
@@ -155,9 +165,15 @@ body.claro .barraInferior{background:rgba(246,246,248,.97);border-top-color:rgba
    arriba para las pestañas y suave abajo, sin tapar la escena. */
 .reel .velo{position:absolute;inset:0;pointer-events:none;
   background:linear-gradient(180deg,rgba(0,0,0,.34) 0%,rgba(0,0,0,0) 17%,
-    rgba(0,0,0,0) 48%,rgba(0,0,0,.34) 68%,rgba(0,0,0,.72) 87%,rgba(0,0,0,.88) 100%)}
+    rgba(0,0,0,0) 48%,rgba(0,0,0,.34) 68%,rgba(0,0,0,.72) 87%,rgba(0,0,0,.88) 100%);
+  transition:opacity .25s ease}
+body.interfaz-oculta .reel .velo{opacity:0}
 .reel .info{position:absolute;left:0;right:82px;bottom:0;z-index:4;
-  padding:12px 4px calc(34px + env(safe-area-inset-bottom)) 18px}
+  padding:12px 4px calc(34px + env(safe-area-inset-bottom)) 18px;
+  transition:opacity .25s ease,transform .25s ease,visibility 0s}
+body.interfaz-oculta .reel .info{opacity:0;visibility:hidden;pointer-events:none;
+  transform:translateY(14px);
+  transition:opacity .25s ease,transform .25s ease,visibility 0s linear .25s}
 /* Una sola etiqueta de tema, en pastilla translúcida como la maqueta B */
 .reel .etiqueta{display:inline-flex;align-items:center;border-radius:999px;
   border:1px solid rgba(255,255,255,.30);
@@ -209,7 +225,11 @@ body.claro .barraInferior{background:rgba(246,246,248,.97);border-top-color:rgba
 /* Columna lateral B: solo 3 iconos —corazón, guardar y compartir— en
    círculos translúcidos, sin etiquetas, como la maqueta escogida */
 .lateral{position:absolute;right:12px;bottom:172px;display:flex;flex-direction:column;
-  gap:24px;align-items:center;z-index:5}
+  gap:24px;align-items:center;z-index:5;
+  transition:opacity .25s ease,transform .25s ease,visibility 0s}
+body.interfaz-oculta .lateral{opacity:0;visibility:hidden;pointer-events:none;
+  transform:translateX(14px);
+  transition:opacity .25s ease,transform .25s ease,visibility 0s linear .25s}
 /* Liquid glass como antes: cristal líquido translúcido, desenfoque con
    saturación, borde luminoso, brillo especular arriba y sombra suave */
 .lateral button{position:relative;overflow:hidden;width:52px;height:52px;padding:0;
@@ -980,6 +1000,69 @@ function alternarSonido(){
     else e.player.mute();
   }catch(_){}}
 }
+/* Toque corto contra deslizar, bien separados:
+   - Toque corto (≤400 ms, dedo casi quieto, feed sin moverse): esconde
+     letras e interfaz; otro toque corto las muestra. Al esconder, la
+     historia queda reproduciéndose con sonido, como al tocar para verla.
+   - Deslizar (dedo se mueve >12 px, el feed se desplaza >4 px, gesto
+     cancelado por el scroll nativo o segundo dedo): cambia de historia
+     y NO esconde ni muestra la interfaz, ni alterna el sonido.
+   Los botones (corazón, guardar, compartir, Ver completa, ver más…)
+   nunca cuentan como toque de pantalla. */
+let gestoPantalla=null,suprimirClickPantallaHasta=0;
+function tocarPantallaReel(reelTocada){
+  const oculta=document.body.classList.toggle('interfaz-oculta');
+  if(!oculta)return; /* al volver la interfaz, el sonido no se apaga */
+  if(!sonido)alternarSonido();
+  const objetivo=(reelActivo&&reelActivo.dataset.reel)?reelActivo:reelTocada;
+  if(objetivo&&objetivo.dataset.reel&&!reproductorAbierto){
+    const e=feedPlayers.get(objetivo.dataset.reel);
+    if(!e)crearPlayerFeed(objetivo,true);
+    else if(e.listo&&e.player){try{e.player.unMute();e.player.setVolume(100);e.player.playVideo();}catch(_){}}
+    else e.quierePlay=true;
+  }
+}
+(function gestosPantalla(){
+  const feed=$('#feed');
+  const esControl=t=>!!(t.closest&&t.closest(
+    'button,a,input,select,textarea,label,[role="button"],.fin-tarjeta'));
+  feed.addEventListener('pointerdown',e=>{
+    if(e.pointerType==='mouse'&&e.button!==0)return;
+    if(esControl(e.target)){gestoPantalla=null;return;}
+    if(gestoPantalla){gestoPantalla.movio=true;return;} /* segundo dedo: no es toque */
+    const reelEl=e.target.closest('.reel');if(!reelEl)return;
+    gestoPantalla={id:e.pointerId,x:e.clientX,y:e.clientY,t:performance.now(),
+      scroll:feed.scrollTop,reel:reelEl,movio:false};
+  },{passive:true});
+  feed.addEventListener('pointermove',e=>{
+    if(!gestoPantalla||e.pointerId!==gestoPantalla.id)return;
+    if(Math.hypot(e.clientX-gestoPantalla.x,e.clientY-gestoPantalla.y)>12
+       ||Math.abs(feed.scrollTop-gestoPantalla.scroll)>4)gestoPantalla.movio=true;
+  },{passive:true});
+  feed.addEventListener('scroll',()=>{
+    if(gestoPantalla&&Math.abs(feed.scrollTop-gestoPantalla.scroll)>4){
+      gestoPantalla.movio=true;
+      suprimirClickPantallaHasta=Date.now()+700;
+    }
+  },{passive:true});
+  feed.addEventListener('pointerup',e=>{
+    if(!gestoPantalla||e.pointerId!==gestoPantalla.id)return;
+    const g=gestoPantalla;gestoPantalla=null;
+    const distancia=Math.hypot(e.clientX-g.x,e.clientY-g.y);
+    const duracion=performance.now()-g.t;
+    const desplazamiento=Math.abs(feed.scrollTop-g.scroll);
+    /* El click que el navegador dispara tras el gesto no debe alternar
+       el sonido: el toque ya se atendió aquí y el deslizar no es toque */
+    suprimirClickPantallaHasta=Date.now()+700;
+    if(!g.movio&&distancia<=12&&duracion<=400&&desplazamiento<=4)
+      tocarPantallaReel(g.reel);
+  },{passive:true});
+  feed.addEventListener('pointercancel',e=>{
+    if(!gestoPantalla||e.pointerId!==gestoPantalla.id)return;
+    gestoPantalla=null;
+    suprimirClickPantallaHasta=Date.now()+700;
+  },{passive:true});
+})();
 function crearPlayerFeed(el,reproducir){
   const id=el.dataset.reel,previo=feedPlayers.get(id);
   if(previo){previo.quierePlay=reproducir;return previo;}
@@ -1194,7 +1277,14 @@ document.addEventListener('click',async e=>{
   }
   if(btnCompartir){animarIcono(btnCompartir);sonidoUI('compartir');compartir(btnCompartir.dataset.compartir);return;}
   if(btnSonido){animarIcono(btnSonido);sonidoUI('toque');alternarSonido();return;}
-  if(e.target.closest('.reel'))alternarSonido();
+  /* Toque/deslizar ya se atendieron con pointer events: este click
+     residual no alterna sonido ni interfaz. Sin Pointer Events
+     (navegador viejo), el click hace de toque corto. */
+  if(Date.now()<suprimirClickPantallaHasta)return;
+  if(e.target.closest('.reel')){
+    if(window.PointerEvent)alternarSonido();
+    else tocarPantallaReel(e.target.closest('.reel'));
+  }
 });
 function votar(id,v){
   const h=historias.find(x=>x.id===id);if(!h)return;
