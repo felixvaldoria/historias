@@ -2765,6 +2765,11 @@ function guardarAjustes(){guardar('ny_ajustes',ajustes);aplicarAjustes();}
    teléfono (ny_sesion) y NO toca gustos, vistas, lista ni progreso. */
 const SUPABASE_URL='https://yepawwjbtkxxuldhbpnd.supabase.co';
 const SUPABASE_KEY='sb_publishable_h6sabTtYkozcnWBVVpHpRg_wVlWF0Wh';
+/* La confirmación y la recuperación deben volver SIEMPRE a NovelaYa,
+   no a la raíz de juegos del mismo dominio. Se pasa explícito en cada
+   petición; no se depende solo del Site URL del panel de Supabase. */
+const AUTH_REDIRECT='https://felixvaldoria.github.io/historias/';
+const AUTH_REDIRECT_Q='redirect_to='+encodeURIComponent(AUTH_REDIRECT);
 let sesion=leer('ny_sesion',null);
 let modoAuth='registro';
 async function supabaseAuth(ruta,cuerpo,token){
@@ -2955,7 +2960,7 @@ function pintarPanel(){
         mostrar('Escribe primero tu correo y toca de nuevo «Olvidé mi contraseña».');return;
       }
       try{
-        await supabaseAuth('recover',{email:correo});
+        await supabaseAuth('recover?'+AUTH_REDIRECT_Q,{email:correo});
         mostrar('Si ese correo tiene cuenta, te enviamos un enlace para poner una contraseña nueva.',true);
       }catch(e){mostrar(mensajeAuth(e));}
     });
@@ -2968,7 +2973,7 @@ function pintarPanel(){
       authBtn.disabled=true;authBtn.textContent='Un momento…';
       try{
         if(modoAuth==='registro'){
-          const d=await supabaseAuth('signup',{email:correo,password:clave,
+          const d=await supabaseAuth('signup?'+AUTH_REDIRECT_Q,{email:correo,password:clave,
             data:{nombre,avatar:avatarElegido}});
           if(guardarSesion(d)){
             pintarPanel();toast('Cuenta creada 🎉 Bienvenida, '+nombre);
