@@ -1097,8 +1097,24 @@ body.interfaz-oculta .lateral{opacity:0;visibility:hidden;pointer-events:none;
 .panel h2{margin:0 0 4px;font-size:21px}
 .panel .sub{color:#aaa;font-size:13px;margin:0 0 16px;line-height:1.45}
 .panel h3{margin:22px 0 10px;font-size:15px}
-.panel input[type=text]{width:100%;padding:13px 14px;border-radius:12px;border:none;
+.panel input[type=text],.panel input[type=email],.panel input[type=password]{
+  width:100%;padding:13px 14px;border-radius:12px;border:none;
   background:#232326;color:#fff;font-size:16px;outline:none}
+.panel input[type=email],.panel input[type=password]{margin-top:10px}
+.btnSecundario{width:100%;border:1px solid rgba(255,255,255,.22);cursor:pointer;
+  border-radius:999px;padding:13px;margin-top:10px;background:transparent;
+  color:#fff;font-size:15px;font-weight:700;font-family:inherit}
+.btnSecundario:active{transform:scale(.98)}
+.authMsg{display:none;margin-top:12px;border-radius:13px;padding:12px 14px;
+  font-size:14px;line-height:1.45}
+.authMsg.ok{display:block;background:#1e3a28;color:#9fe8b8}
+.authMsg.error{display:block;background:#3a1f28;color:#ff9db1}
+.authEnlaces{display:flex;justify-content:space-between;gap:10px;margin-top:6px}
+.authEnlaces button{background:none;border:none;color:#ffd7df;font-size:13.5px;
+  cursor:pointer;padding:8px 0;font-family:inherit;text-decoration:underline}
+.cuentaReal{color:#9fe8b8;font-weight:700}
+body.claro .btnSecundario{border-color:#ccc;color:#111}
+body.claro .authEnlaces button{color:#c21847}
 .avatares{display:flex;gap:9px;margin:14px 0;flex-wrap:wrap}
 .avatares button{width:50px;height:50px;border-radius:50%;border:2px solid transparent;
   background:#232326;font-size:24px;cursor:pointer}
@@ -1145,7 +1161,7 @@ body.claro .parecidas button,body.claro .pedidoAcciones button{background:#e7e7e
 .btnBorrar{background:none;border:none;color:#ff7a93;font-size:14px;cursor:pointer;padding:16px 0 0}
 body.claro .panel .hoja{background:#fff;color:#111}
 body.claro .panel .sub{color:#666}
-body.claro .panel input[type=text],body.claro .avatares button,body.claro .panel select,body.claro #panelBuscar input[type=search]{background:#eee;color:#111}
+body.claro .panel input[type=text],body.claro .panel input[type=email],body.claro .panel input[type=password],body.claro .avatares button,body.claro .panel select,body.claro #panelBuscar input[type=search]{background:#eee;color:#111}
 body.claro .promesa{color:#666}
 body.claro .listaPanel button,body.claro .stats div{background:#f0f0f2;color:#111}
 body.claro .panel .filaAjuste{border-bottom-color:#e5e5e8}
@@ -2741,6 +2757,95 @@ function aplicarAjustes(){
   document.querySelectorAll('.ver-completa').forEach(b=>b.textContent=en?'▶ Watch complete':'▶ Ver completa');
 }
 function guardarAjustes(){guardar('ny_ajustes',ajustes);aplicarAjustes();}
+/* Cuenta real con Supabase Auth: registro e inicio de sesión con correo
+   y contraseña, directo por su API (sin SDK pesado, para cuidar los datos
+   en Cuba) y sin VPN. La clave «publishable» es pública por diseño: va en
+   la página y solo permite lo que las reglas del proyecto dejan; la clave
+   secreta nunca sale del panel de Supabase. La sesión se guarda en este
+   teléfono (ny_sesion) y NO toca gustos, vistas, lista ni progreso. */
+const SUPABASE_URL='https://yepawwjbtkxxuldhbpnd.supabase.co';
+const SUPABASE_KEY='sb_publishable_h6sabTtYkozcnWBVVpHpRg_wVlWF0Wh';
+let sesion=leer('ny_sesion',null);
+let modoAuth='registro';
+async function supabaseAuth(ruta,cuerpo,token){
+  let r;
+  try{
+    r=await fetch(SUPABASE_URL+'/auth/v1/'+ruta,{
+      method:cuerpo===undefined?'GET':'POST',
+      headers:{'apikey':SUPABASE_KEY,
+        'Authorization':'Bearer '+(token||SUPABASE_KEY),
+        'Content-Type':'application/json'},
+      body:cuerpo===undefined?undefined:JSON.stringify(cuerpo)});
+  }catch(e){throw new Error('sin-conexion');}
+  let d=null;try{d=await r.json();}catch(e){}
+  if(!r.ok){
+    const err=new Error((d&&(d.error_code||d.code||d.msg||d.message))||('http-'+r.status));
+    err.detalle=d;throw err;
+  }
+  return d;
+}
+function mensajeAuth(e){
+  const m=String(e&&e.message||'');
+  if(m==='sin-conexion')return 'Sin conexión con el servidor de cuentas. Revisa tu internet y prueba de nuevo; las historias siguen gratis sin cuenta.';
+  if(/invalid.*login|invalid_credentials/i.test(m))return 'Correo o contraseña incorrectos. Revisa y prueba de nuevo.';
+  if(/already.*registered|user_already_exists|email_exists/i.test(m))return 'Ese correo ya tiene cuenta. Toca «Ya tengo cuenta» y entra con tu contraseña.';
+  if(/password.*(short|weak|least)|weak_password/i.test(m))return 'La contraseña es muy corta: pon una de 6 letras o números o más.';
+  if(/email.*not.*confirm|email_not_confirmed/i.test(m))return 'Tu correo aún no está confirmado. Abre el mensaje que te enviamos y toca el enlace.';
+  if(/rate|too many|over_.*limit/i.test(m))return 'Demasiados intentos seguidos. Espera un minuto y prueba de nuevo.';
+  if(/invalid.*email|email_address_invalid/i.test(m))return 'Ese correo no parece válido. Revisa que esté bien escrito.';
+  return 'No se pudo completar. Prueba de nuevo en un rato.';
+}
+function sincronizarPerfil(user){
+  if(!user)return;
+  const meta=user.user_metadata||{};
+  const nombre=meta.nombre||(perfil&&perfil.nombre)||String(user.email||'').split('@')[0]||'Invitada';
+  const avatar=meta.avatar||(perfil&&perfil.avatar)||avatarElegido;
+  perfil={nombre,avatar};avatarElegido=avatar;
+  guardar('ny_perfil',perfil);aplicarAjustes();
+}
+function guardarSesion(d){
+  if(!d||!d.access_token)return false;
+  sesion={access_token:d.access_token,refresh_token:d.refresh_token||'',
+    expires_at:d.expires_at||(Math.floor(Date.now()/1000)+(d.expires_in||3600)),
+    user:d.user||(sesion&&sesion.user)||null};
+  guardar('ny_sesion',sesion);
+  if(sesion.user)sincronizarPerfil(sesion.user);
+  return true;
+}
+function olvidarSesion(){sesion=null;localStorage.removeItem('ny_sesion');}
+async function iniciarAuth(){
+  /* Enlace de confirmación/recuperación: Supabase devuelve la sesión en
+     el # de la dirección. Se recoge, se limpia la dirección (sin perder
+     un ?ver= de historia compartida) y queda la cuenta abierta. */
+  if(location.hash&&location.hash.includes('access_token=')){
+    const p=new URLSearchParams(location.hash.slice(1));
+    const tipo=p.get('type')||'';
+    if(guardarSesion({access_token:p.get('access_token'),
+        refresh_token:p.get('refresh_token'),
+        expires_in:+p.get('expires_in')||3600})){
+      history.replaceState(null,'',location.pathname+location.search);
+      try{const user=await supabaseAuth('user',undefined,sesion.access_token);
+        sesion.user=user;guardar('ny_sesion',sesion);sincronizarPerfil(user);}catch(e){}
+      toast(tipo==='recovery'?'Ya puedes entrar con tu cuenta 🎉':'Correo confirmado 🎉 Bienvenida a NovelaYa');
+      if($('#panelCuenta').classList.contains('abierto'))pintarPanel();
+      return;
+    }
+  }
+  if(!sesion)return;
+  if(sesion.expires_at&&sesion.expires_at>Math.floor(Date.now()/1000)+60)return;
+  if(!sesion.refresh_token){olvidarSesion();return;}
+  try{
+    const d=await supabaseAuth('token?grant_type=refresh_token',
+      {refresh_token:sesion.refresh_token});
+    guardarSesion(d);
+  }catch(e){olvidarSesion();}
+}
+async function cerrarSesionReal(){
+  const token=sesion&&sesion.access_token;
+  olvidarSesion();
+  if(token){try{await supabaseAuth('logout',{},token);}catch(e){}}
+  pintarPanel();toast('Sesión cerrada. Tu lista y tus gustos siguen aquí');
+}
 /* Visitas en español: el panel de LibreCounter está en inglés, así que
    mostramos los números aquí. Se intenta leer en vivo y, si el navegador
    lo bloquea, se usa visitas.json, que se refresca en cada actualización. */
@@ -2764,19 +2869,36 @@ function pintarPanel(){
   cargarVisitas();
   const vistasN=Object.keys(vistas).filter(k=>!k.includes(':')).length;
   const gustanN=Object.values(gustos).filter(v=>v===1).length;
-  $('#cuentaContenido').innerHTML=perfil
-    ? '<h2>'+perfil.avatar+' Hola, '+esc(perfil.nombre)+'</h2>'
-      +'<p class="sub">Tu cuenta vive en este teléfono: tu lista, tu progreso y tus gustos se quedan aquí.</p>'
-      +'<div class="stats"><div><b>'+vistasN+'</b><span>ya viste</span></div>'
-      +'<div><b>'+miLista.length+'</b><span>en tu lista</span></div>'
-      +'<div><b>'+gustanN+'</b><span>me gustan</span></div></div>'
+  const statsHTML='<div class="stats"><div><b>'+vistasN+'</b><span>ya viste</span></div>'
+    +'<div><b>'+miLista.length+'</b><span>en tu lista</span></div>'
+    +'<div><b>'+gustanN+'</b><span>me gustan</span></div></div>';
+  const avataresHTML='<div class="avatares" id="avataresAuth">'+AVATARES.map(a=>'<button data-avatar="'+a+'" class="'
+    +(a===avatarElegido?'elegido':'')+'" aria-label="Avatar '+a+'">'+a+'</button>').join('')+'</div>';
+  $('#cuentaContenido').innerHTML=(sesion&&sesion.user)
+    ? '<h2>'+esc(perfil?perfil.avatar:'👤')+' Hola, '+esc(perfil?perfil.nombre:'')+'</h2>'
+      +'<p class="sub"><span class="cuentaReal">✓ Cuenta real</span> · '+esc(sesion.user.email||'')+'<br>'
+      +'Tu lista, tu progreso y tus gustos se quedan en este teléfono.</p>'
+      +statsHTML
+      +'<button class="btnSecundario" id="cerrarSesion">Cerrar sesión</button>'
       +'<button class="btnBorrar" id="borrarPerfil">Borrar mi perfil de este teléfono</button>'
-    : '<h2>Crea tu cuenta gratis</h2>'
-      +'<p class="sub">Sin correo ni contraseña: tu perfil, tu lista y donde ibas se guardan en este teléfono.</p>'
-      +'<input type="text" id="nombrePerfil" maxlength="24" placeholder="Tu nombre" aria-label="Tu nombre">'
-      +'<div class="avatares">'+AVATARES.map(a=>'<button data-avatar="'+a+'" class="'
-        +(a===avatarElegido?'elegido':'')+'" aria-label="Avatar '+a+'">'+a+'</button>').join('')+'</div>'
-      +'<button class="btnPrincipal" id="crearPerfil">Crear mi cuenta</button>';
+    : '<h2>'+(perfil?esc(perfil.avatar)+' Hola, '+esc(perfil.nombre):'Crea tu cuenta gratis')+'</h2>'
+      +'<p class="sub">Con correo y contraseña tu cuenta es de verdad y puedes '
+      +'entrar desde otro teléfono. Sin cuenta también ves todo gratis: '
+      +'tu lista y donde ibas se guardan en este teléfono.</p>'
+      +'<input type="text" id="nombrePerfil" maxlength="24" placeholder="Tu nombre" '
+      +'aria-label="Tu nombre" autocomplete="name" value="'+esc(perfil?perfil.nombre:'')+'">'
+      +avataresHTML
+      +'<input type="email" id="correoAuth" placeholder="Tu correo" aria-label="Tu correo" '
+      +'autocomplete="email" inputmode="email">'
+      +'<input type="password" id="claveAuth" placeholder="Tu contraseña (6 o más)" '
+      +'aria-label="Tu contraseña" autocomplete="current-password">'
+      +'<div class="authMsg" id="authMsg" role="status"></div>'
+      +'<button class="btnPrincipal" id="authPrincipal" style="margin-top:14px">Crear mi cuenta</button>'
+      +'<div class="authEnlaces"><button id="authCambiarModo">Ya tengo cuenta</button>'
+      +'<button id="authRecuperar">Olvidé mi contraseña</button></div>'
+      +(perfil
+        ? '<button class="btnBorrar" id="borrarPerfil">Borrar mi perfil de este teléfono</button>'
+        : '<button class="btnSecundario" id="crearPerfil">Seguir sin cuenta, solo en este teléfono</button>');
   const item=(h,parte,tipo)=>'<div class="filaPanel">'
     +'<button data-abrir-panel="'+h.id+':'+parte+'">'
     +'<img loading="lazy" style="object-position:'+(h.foco!=null?h.foco:50)+'% 50%" src="portadas-mini/'+h.id+'.jpg" onerror="this.src=\'portadas-reel/'+h.id+'.jpg\'" alt="">'
@@ -2807,8 +2929,69 @@ function pintarPanel(){
   if(crear)crear.addEventListener('click',()=>{
     const nombre=($('#nombrePerfil').value||'').trim()||'Invitada';
     perfil={nombre,avatar:avatarElegido};guardar('ny_perfil',perfil);
-    aplicarAjustes();pintarPanel();toast('Cuenta creada 🎉 Bienvenida, '+nombre);
+    aplicarAjustes();pintarPanel();toast('Perfil creado 🎉 Bienvenida, '+nombre);
   });
+  const cerrar=$('#cerrarSesion');
+  if(cerrar)cerrar.addEventListener('click',cerrarSesionReal);
+  const authBtn=$('#authPrincipal');
+  if(authBtn){
+    const msg=$('#authMsg');
+    const mostrar=(texto,ok)=>{msg.textContent=texto;msg.className='authMsg '+(ok?'ok':'error');};
+    const pintarModo=()=>{
+      authBtn.textContent=modoAuth==='registro'?'Crear mi cuenta':'Entrar';
+      $('#authCambiarModo').textContent=modoAuth==='registro'?'Ya tengo cuenta':'Quiero crear mi cuenta';
+      $('#nombrePerfil').style.display=modoAuth==='registro'?'':'none';
+      $('#avataresAuth').style.display=modoAuth==='registro'?'':'none';
+      $('#claveAuth').autocomplete=modoAuth==='registro'?'new-password':'current-password';
+      msg.className='authMsg';msg.textContent='';
+    };
+    pintarModo();
+    $('#authCambiarModo').addEventListener('click',()=>{
+      modoAuth=modoAuth==='registro'?'entrar':'registro';pintarModo();
+    });
+    $('#authRecuperar').addEventListener('click',async()=>{
+      const correo=($('#correoAuth').value||'').trim().toLowerCase();
+      if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(correo)){
+        mostrar('Escribe primero tu correo y toca de nuevo «Olvidé mi contraseña».');return;
+      }
+      try{
+        await supabaseAuth('recover',{email:correo});
+        mostrar('Si ese correo tiene cuenta, te enviamos un enlace para poner una contraseña nueva.',true);
+      }catch(e){mostrar(mensajeAuth(e));}
+    });
+    authBtn.addEventListener('click',async()=>{
+      const correo=($('#correoAuth').value||'').trim().toLowerCase();
+      const clave=$('#claveAuth').value||'';
+      const nombre=($('#nombrePerfil').value||'').trim()||'Invitada';
+      if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(correo)){mostrar('Escribe un correo válido, por ejemplo tunombre@gmail.com.');return;}
+      if(clave.length<6){mostrar('La contraseña debe tener 6 letras o números o más.');return;}
+      authBtn.disabled=true;authBtn.textContent='Un momento…';
+      try{
+        if(modoAuth==='registro'){
+          const d=await supabaseAuth('signup',{email:correo,password:clave,
+            data:{nombre,avatar:avatarElegido}});
+          if(guardarSesion(d)){
+            pintarPanel();toast('Cuenta creada 🎉 Bienvenida, '+nombre);
+          }else{
+            /* Confirmación por correo activada en Supabase: la cuenta
+               existe pero falta tocar el enlace del correo. */
+            mostrar('Tu cuenta quedó creada. Abre tu correo y toca el enlace de confirmación, y después entra aquí con tu contraseña.',true);
+            modoAuth='entrar';pintarModo();
+            mostrar('Tu cuenta quedó creada. Abre tu correo y toca el enlace de confirmación, y después entra aquí con tu contraseña.',true);
+          }
+        }else{
+          const d=await supabaseAuth('token?grant_type=password',
+            {email:correo,password:clave});
+          guardarSesion(d);pintarPanel();
+          toast('Bienvenida de nuevo 🎉 '+(perfil?perfil.nombre:''));
+        }
+      }catch(e){
+        mostrar(mensajeAuth(e));
+        authBtn.disabled=false;pintarModo();
+        mostrar(mensajeAuth(e));
+      }
+    });
+  }
   const borrar=$('#borrarPerfil');
   if(borrar)borrar.addEventListener('click',()=>{
     perfil=null;localStorage.removeItem('ny_perfil');aplicarAjustes();pintarPanel();
@@ -2839,6 +3022,7 @@ $('#ajSonidosUI').addEventListener('change',e=>{
 $('#ajTema').addEventListener('change',e=>{ajustes.tema=e.target.value;guardarAjustes();});
 $('#ajIdioma').addEventListener('change',e=>{ajustes.idioma=e.target.value;guardarAjustes();});
 aplicarAjustes();
+iniciarAuth();
 
 /* Pide tu historia: el pedido se guarda en la página (en este teléfono)
    y se confirma ahí mismo. Compartir NO es el paso principal: solo una

@@ -14,6 +14,16 @@ Las 4 actualizaciones diarias (8:00, 12:00, 17:00, 22:00 America/Havana) publica
 ## Telegram
 Bot existente: @AldeaEnObrasBot. La comunidad (canal/grupo) aún no existe: cuando Felix la cree, pegar su enlace en `TELEGRAM.comunidad` dentro de index.html y el botón «Comunidad en Telegram» llevará directo ahí. Mientras tanto el botón abre el bot real, sin enlace inventado.
 
+## Cuenta real (Supabase, 2026-12-27)
+Registro e inicio de sesión con correo y contraseña vía Supabase Auth
+(proyecto de Felix, cuenta del canal), directo por API sin SDK. En
+index.html van solo la URL del proyecto y la clave publishable (pública
+por diseño); la clave secreta nunca va en el repo. La sesión se guarda en
+localStorage `ny_sesion`; gustos/vistas/lista/progreso locales no se tocan
+y ver historias sigue gratis sin cuenta. Ojo: el plan gratuito de Supabase
+puede pausar el proyecto tras una semana de poca actividad (el login deja
+de responder hasta reactivarlo; la página y las historias siguen).
+
 ## SEO (Google)
 `python3 generar-seo.py` regenera `robots.txt`, `sitemap.xml` y los bloques
 indexables de `index.html` (JSON-LD + catálogo noscript) desde historias.json.
