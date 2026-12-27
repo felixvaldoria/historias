@@ -744,6 +744,14 @@ let perfil=leer('ny_perfil',null);
 let ajustes=Object.assign({calidad:'small',autoplay:true,sonido:false,sonidosUI:true,tema:'oscuro',idioma:'es'},leer('ny_ajustes',{}));
 let miLista=leer('ny_lista',[]),progreso=leer('ny_progreso',{});
 let noInteresa=leer('ny_no_interesa',[]);
+/* Eróticas: categoría separada solo para adultos. No entra al feed,
+   ranking, destacada ni colecciones; se abre tras confirmar 18+. */
+function confirmarAdulto(){
+  try{if(sessionStorage.getItem('ny_adulto_ok')==='1')return true;}catch(e){}
+  const ok=confirm('🔞 Sección solo para adultos\n\nEstas historias son eróticas y para mayores de 18 años. ¿Tienes 18 años o más y quieres entrar?');
+  if(ok){try{sessionStorage.setItem('ny_adulto_ok','1');}catch(e){}}
+  return ok;
+}
 
 /* Feed fresco en cada visita: semilla nueva al entrar, mezcla distinta,
    prioridad a nuevas y no vistas, y castigo a las primeras de la visita
@@ -777,7 +785,8 @@ const sinonimos={mendigo:['mendigo','vagabundo','limosnero'],vagabundo:['vagabun
   original:['original','originales','novelaya','nuestras'],originales:['original','originales','novelaya','nuestras'],nuestras:['original','originales','novelaya','nuestras'],
   terror:['terror','miedo','suspenso','fantasma','embrujada','maldicion'],miedo:['miedo','terror','suspenso'],suspenso:['suspenso','terror','miedo'],fantasma:['fantasma','terror','embrujada'],embrujada:['embrujada','terror','fantasma'],zombis:['zombis','zombies','muertos','terror'],
   crimen:['crimen','mafia','cartel','sicario','policia','detective'],mafia:['mafia','crimen','jefe','don','capo'],cartel:['cartel','crimen','narcotrafico','mafia'],sicario:['sicario','mafia','crimen','asesino'],policia:['policia','crimen','detective','agente'],
-  comedia:['comedia','risa','humor','divertida','graciosa'],risa:['risa','comedia','humor'],humor:['humor','comedia','risa'],divertida:['divertida','comedia','risa'],graciosa:['graciosa','comedia','risa']};
+  comedia:['comedia','risa','humor','divertida','graciosa'],risa:['risa','comedia','humor'],humor:['humor','comedia','risa'],divertida:['divertida','comedia','risa'],graciosa:['graciosa','comedia','risa'],
+  eroticas:['eroticas','erotica','adultos','pasion','deseo'],erotica:['eroticas','erotica','adultos','pasion','deseo'],adultos:['adultos','eroticas','erotica'],pasion:['pasion','eroticas','deseo'],deseo:['deseo','eroticas','pasion']};
 function coincide(h,q){
   const texto=normalizar(h.titulo+' '+h.resumen+' '+h.tags.join(' ')+' '+(h.claves||'')+(h.original||h.tipo==='texto'?' original originales novelaya nuestras':''));
   return q.split(/\s+/).filter(t=>t.length>1).every(t=>{
@@ -801,7 +810,7 @@ const COLECCIONES={
 /* «Porque te gustó…» en lenguaje humano, solo con motivo real:
    una historia que marcó Me gusta y comparte tema con esta */
 const NOMBRES_TEMA={fantasia:'Fantasía',ficcion:'Ficción',terror:'Terror',crimen:'Crimen y mafia',comedia:'Comedia',amor:'Amor',venganza:'Venganza',
-  millonario:'Millonario',secreto:'Secreto',epoca:'Época',herencia:'Herencia',
+  millonario:'Millonario',eroticas:'🔞 Eróticas · 18+',secreto:'Secreto',epoca:'Época',herencia:'Herencia',
   familia:'Familia',mendigo:'Mendigo',humillacion:'Humillación y justicia',
   anime:'Anime',donghua:'Donghua',munequitos:'Muñequitos',jefa:'Jefa',regreso:'Regreso',
   esposo:'Esposo',pueblo:'Pueblo',madre:'Madre',justicia:'Justicia',suegra:'Suegra',
@@ -821,7 +830,7 @@ function razonPara(h){
 function siguienteRecomendada(actualH){
   const candidatas=historias.filter(h=>h.id!==actualH.id&&!vistas[h.id]
     &&!noInteresa.includes(h.id)&&gustos[h.id]!==-1
-    &&!['munequitos','anime','donghua'].includes(h.tags[0]));
+    &&!['munequitos','anime','donghua','eroticas'].includes(h.tags[0]));
   candidatas.sort((a,b)=>{
     const puntos=h=>h.tags.reduce((s,t)=>s+(actualH.tags.includes(t)?10:0)
       +Math.max(-4,Math.min(4,pesos[t]||0)),0)
@@ -848,11 +857,11 @@ function parecidoPedido(titulo,h,soloTitulo){
 /* «Ya está» solo con coincidencia fuerte en título/claves: una parecida
    de tema (mendigo millonario) no debe fingir que la pedida entró */
 function historiaPedida(titulo){
-  return historias.find(h=>parecidoPedido(titulo,h,true)>=0.75)||null;
+  return historias.find(h=>h.tags[0]!=='eroticas'&&parecidoPedido(titulo,h,true)>=0.75)||null;
 }
 function parecidasPedido(titulo){
   const palabras=palabrasPedido(titulo);
-  return historias.map(h=>({h,r:parecidoPedido(titulo,h,true)
+  return historias.filter(h=>h.tags[0]!=='eroticas').map(h=>({h,r:parecidoPedido(titulo,h,true)
       +palabras.filter(w=>normalizar(h.titulo).includes(w)).length*0.01}))
     .filter(x=>x.r>=0.25&&x.r<0.75)
     .sort((a,b)=>b.r-a.r).slice(0,3).map(x=>x.h);
@@ -973,8 +982,11 @@ function listaActual(){
     /* Muñequitos y anime viven en su categoría separada: no se mezclan
        con las historias de personas del feed principal. Solo salen al
        elegir su categoría, buscarlas, o en lista/seguir/me gustan */
-    const separada=['munequitos','anime','donghua'].includes(h.tags[0]);
-    if(separada&&tema!==h.tags[0]&&!q
+    const separada=['munequitos','anime','donghua','eroticas'].includes(h.tags[0]);
+    if(h.tags[0]==='eroticas'&&tema!=='eroticas'
+       &&filtro!=='lista'&&filtro!=='seguir'&&filtro!=='gustan'
+       &&h.id!==verDirecto)return false;
+    if(separada&&h.tags[0]!=='eroticas'&&tema!==h.tags[0]&&!q
        &&filtro!=='lista'&&filtro!=='seguir'&&filtro!=='gustan'&&filtro!=='ranking'
        &&h.id!==verDirecto)return false;
     if(noInteresa.includes(h.id)&&h.id!==verDirecto
@@ -1112,6 +1124,7 @@ function pintarCuadricula(){
         +listaCuadricula.length+' historias completas'
     : filtro==='seguir'?listaCuadricula.length+' empezada'+(listaCuadricula.length===1?'':'s')
         +' · sigue donde ibas'
+    : tema==='eroticas'?'🔞 Solo adultos · '+listaCuadricula.length+' historias completas · toca para verla'
     : listaCuadricula.length+(listaCuadricula.length===1?' historia completa · toca para verla'
       :' historias completas · toca una para verla');
   if(listaCuadricula.length)caja.innerHTML='';
@@ -1142,7 +1155,8 @@ function abrirDesdeCuadricula(id){
   /* Esa historia primera y detrás, deslizando, todo el catálogo;
      muñequitos y anime siguen dentro de su categoría separada */
   const h=historias.find(x=>x.id===id);
-  const separada=h&&(['munequitos','anime','donghua'].includes(h.tags[0]));
+  const separada=h&&(['munequitos','anime','donghua','eroticas'].includes(h.tags[0]));
+  if(h&&h.tags[0]==='eroticas'&&!confirmarAdulto())return;
   verDirecto=id;filtro='todas';coleccion='';tema=separada?h.tags[0]:'';busqueda='';$('#buscador').value='';
   cerrarMenu();
   if(location.hash)history.replaceState(null,'',location.pathname+location.search);
@@ -1330,7 +1344,7 @@ async function compartir(id){
   document.querySelectorAll('.panel.abierto').forEach(p=>p.classList.remove('abierto'));
   if(location.hash)history.replaceState(null,'',location.pathname+location.search);
   const url=location.origin+location.pathname+'?ver='+encodeURIComponent(id);
-  const texto='Aquí está completa 👇 «'+h.titulo+'» — '+(h.tipo==='texto'?'léela':'mírala')+' gratis en NovelaYa, sin monedas:';
+  const texto=(h.tags[0]==='eroticas'?'🔞 Solo adultos. ':'')+'Aquí está completa 👇 «'+h.titulo+'» — '+(h.tipo==='texto'?'léela':'mírala')+' gratis en NovelaYa, sin monedas:';
   if(navigator.share){
     try{await navigator.share({title:h.titulo,text:texto,url});return;}catch(e){if(e.name==='AbortError')return;}
   }
@@ -1492,7 +1506,7 @@ function pintarOriginales(){
 function pintarDestacada(){
   const caja=$('#destacadaDia');if(!caja||!historias.length)return;
   const candidatas=historias
-    .filter(h=>!['munequitos','anime','donghua'].includes(h.tags[0])&&h.vistasYT)
+    .filter(h=>!['munequitos','anime','donghua','eroticas'].includes(h.tags[0])&&h.vistasYT)
     .sort((a,b)=>b.vistasYT-a.vistasYT).slice(0,60);
   if(!candidatas.length){caja.innerHTML='';return;}
   const dia=Math.floor(Date.now()/86400000);
@@ -1573,6 +1587,7 @@ const TARJETAS_CAT=[
   {tema:'terror',nombre:'👻 Terror',sub:'miedo y suspenso'},
   {tema:'crimen',nombre:'🔫 Crimen y mafia',sub:'jefes, carteles y peligro'},
   {tema:'comedia',nombre:'😂 Comedia',sub:'para reírse un rato'},
+  {tema:'eroticas',nombre:'🔞 Eróticas',sub:'solo adultos · 18+'},
   {tema:'venganza',nombre:'Venganza',sub:'justicia final'},
   {tema:'millonario',nombre:'Millonario',sub:'identidad secreta'},
   {tema:'anime',nombre:'Anime',sub:'historias completas'},
@@ -1593,10 +1608,12 @@ const TARJETAS_CAT=[
 ];
 function portadaTarjeta(c){
   const candidatas=historias.filter(h=>
-    c.tema?h.tags.includes(c.tema)
+    c.tema==='eroticas'?h.tags[0]==='eroticas'
+    :h.tags[0]==='eroticas'?false
+    :c.tema?h.tags.includes(c.tema)
     :c.filtro==='nuevas'?h.nueva
     :c.coleccion?COLECCIONES[c.coleccion].prueba(h)
-    :!['munequitos','anime','donghua'].includes(h.tags[0]));
+    :!['munequitos','anime','donghua','eroticas'].includes(h.tags[0]));
   /* Portada de una historia de esa categoría de verdad (tema principal),
      no de una que solo la lleva de etiqueta secundaria */
   candidatas.sort((a,b)=>((c.tema&&b.tags[0]===c.tema)-(c.tema&&a.tags[0]===c.tema))
@@ -1623,6 +1640,7 @@ document.addEventListener('click',e=>{
   }
   const t=e.target.closest('[data-tarjeta]');if(!t)return;
   const c=TARJETAS_CAT[+t.dataset.tarjeta];if(!c)return;
+  if(c.tema==='eroticas'&&!confirmarAdulto())return;
   sonidoUI('toque');
   filtro=c.filtro||'todas';tema=c.tema||'';coleccion=c.coleccion||'';
   busqueda='';$('#buscador').value='';
@@ -2066,14 +2084,16 @@ function revisarPedidos(){
   }
 }
 
-fetch('historias.json?v=14',{cache:'no-cache'}).then(r=>r.json()).then(d=>{
+fetch('historias.json?v=15',{cache:'no-cache'}).then(r=>r.json()).then(d=>{
   historias=d.historias;
   /* Una historia de un solo video puede venir sin «partes»: se normaliza
      para que nunca rompa el feed entero */
   historias.forEach(h=>{if((!h.partes||!h.partes.length)&&h.yt)h.partes=[{n:'Historia completa',t:0,yt:h.yt}];});
   /* Enlace compartido de muñequitos/anime: abre en su categoría separada */
   const compartida=verDirecto&&historias.find(h=>h.id===verDirecto);
-  if(compartida&&(['munequitos','anime','donghua'].includes(compartida.tags[0]))){
+  if(compartida&&compartida.tags[0]==='eroticas'&&!confirmarAdulto()){
+    verDirecto=null;
+  }else if(compartida&&(['munequitos','anime','donghua','eroticas'].includes(compartida.tags[0]))){
     tema=compartida.tags[0];
   }
   pintar();
