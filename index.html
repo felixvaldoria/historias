@@ -775,7 +775,9 @@ const sinonimos={mendigo:['mendigo','vagabundo','limosnero'],vagabundo:['vagabun
   munequitos:['munequitos','animacion','dibujos','animado','cuento'],animacion:['animacion','munequitos','animado','anime'],dibujos:['dibujos','munequitos','animacion'],
   anime:['anime','japones','otaku'],donghua:['donghua','chino','cultivacion','xianxia'],otaku:['otaku','anime'],
   original:['original','originales','novelaya','nuestras'],originales:['original','originales','novelaya','nuestras'],nuestras:['original','originales','novelaya','nuestras'],
-  terror:['terror','miedo','suspenso','fantasma','embrujada','maldicion'],miedo:['miedo','terror','suspenso'],suspenso:['suspenso','terror','miedo'],fantasma:['fantasma','terror','embrujada'],embrujada:['embrujada','terror','fantasma'],zombis:['zombis','zombies','muertos','terror']};
+  terror:['terror','miedo','suspenso','fantasma','embrujada','maldicion'],miedo:['miedo','terror','suspenso'],suspenso:['suspenso','terror','miedo'],fantasma:['fantasma','terror','embrujada'],embrujada:['embrujada','terror','fantasma'],zombis:['zombis','zombies','muertos','terror'],
+  crimen:['crimen','mafia','cartel','sicario','policia','detective'],mafia:['mafia','crimen','jefe','don','capo'],cartel:['cartel','crimen','narcotrafico','mafia'],sicario:['sicario','mafia','crimen','asesino'],policia:['policia','crimen','detective','agente'],
+  comedia:['comedia','risa','humor','divertida','graciosa'],risa:['risa','comedia','humor'],humor:['humor','comedia','risa'],divertida:['divertida','comedia','risa'],graciosa:['graciosa','comedia','risa']};
 function coincide(h,q){
   const texto=normalizar(h.titulo+' '+h.resumen+' '+h.tags.join(' ')+' '+(h.claves||'')+(h.original||h.tipo==='texto'?' original originales novelaya nuestras':''));
   return q.split(/\s+/).filter(t=>t.length>1).every(t=>{
@@ -798,7 +800,7 @@ const COLECCIONES={
 };
 /* «Porque te gustó…» en lenguaje humano, solo con motivo real:
    una historia que marcó Me gusta y comparte tema con esta */
-const NOMBRES_TEMA={fantasia:'Fantasía',ficcion:'Ficción',terror:'Terror',amor:'Amor',venganza:'Venganza',
+const NOMBRES_TEMA={fantasia:'Fantasía',ficcion:'Ficción',terror:'Terror',crimen:'Crimen y mafia',comedia:'Comedia',amor:'Amor',venganza:'Venganza',
   millonario:'Millonario',secreto:'Secreto',epoca:'Época',herencia:'Herencia',
   familia:'Familia',mendigo:'Mendigo',humillacion:'Humillación y justicia',
   anime:'Anime',donghua:'Donghua',munequitos:'Muñequitos',jefa:'Jefa',regreso:'Regreso',
@@ -1569,6 +1571,8 @@ const TARJETAS_CAT=[
   {tema:'fantasia',nombre:'Fantasía',sub:'vampiros, lobos, aventuras y magia'},
   {tema:'ficcion',nombre:'Ficción',sub:'robots e IA'},
   {tema:'terror',nombre:'👻 Terror',sub:'miedo y suspenso'},
+  {tema:'crimen',nombre:'🔫 Crimen y mafia',sub:'jefes, carteles y peligro'},
+  {tema:'comedia',nombre:'😂 Comedia',sub:'para reírse un rato'},
   {tema:'venganza',nombre:'Venganza',sub:'justicia final'},
   {tema:'millonario',nombre:'Millonario',sub:'identidad secreta'},
   {tema:'anime',nombre:'Anime',sub:'historias completas'},

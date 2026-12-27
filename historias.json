@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T23:42:15.342250-04:00",
+ "actualizado": "2026-12-27T05:24:33.855324-04:00",
  "historias": [
   {
    "id": "fantasia-alfa-invierno-tres-hombres",
@@ -24,8 +24,7 @@
    ],
    "foco": 50,
    "vistasYT": 29350,
-   "duracionSeg": 2632,
-   "nueva": true
+   "duracionSeg": 2632
   },
   {
    "id": "fantasia-rey-lobo-hacha-vampiros",
@@ -50,8 +49,7 @@
    ],
    "foco": 50,
    "vistasYT": 0,
-   "duracionSeg": 3822,
-   "nueva": true
+   "duracionSeg": 3822
   },
   {
    "id": "fantasia-loba-madre-cazador",
@@ -76,8 +74,7 @@
    ],
    "foco": 50,
    "vistasYT": 0,
-   "duracionSeg": 1315,
-   "nueva": true
+   "duracionSeg": 1315
   },
   {
    "id": "fantasia-marcada-heredero-vampiro",
@@ -101,8 +98,7 @@
    ],
    "foco": 50,
    "vistasYT": 3399,
-   "duracionSeg": 6233,
-   "nueva": true
+   "duracionSeg": 6233
   },
   {
    "id": "fantasia-vampiros-cementerio-luna-sangre",
@@ -126,8 +122,7 @@
    ],
    "foco": 50,
    "vistasYT": 0,
-   "duracionSeg": 5144,
-   "nueva": true
+   "duracionSeg": 5144
   },
   {
    "id": "fantasia-el-vampiro-clasico",
@@ -151,8 +146,7 @@
    ],
    "foco": 50,
    "vistasYT": 0,
-   "duracionSeg": 4908,
-   "nueva": true
+   "duracionSeg": 4908
   },
   {
    "id": "fantasia-excalibur-kid-arturo",
@@ -177,8 +171,7 @@
    ],
    "foco": 50,
    "vistasYT": 56242,
-   "duracionSeg": 5430,
-   "nueva": true
+   "duracionSeg": 5430
   },
   {
    "id": "fantasia-barbaro-bruja-lobos",
@@ -202,8 +195,7 @@
    ],
    "foco": 50,
    "vistasYT": 0,
-   "duracionSeg": 3600,
-   "nueva": true
+   "duracionSeg": 3600
   },
   {
    "id": "fantasia-espada-olvidada",
@@ -227,8 +219,7 @@
    ],
    "foco": 50,
    "vistasYT": 0,
-   "duracionSeg": 3600,
-   "nueva": true
+   "duracionSeg": 3600
   },
   {
    "id": "fantasia-thor-conquistador",
@@ -253,8 +244,7 @@
    ],
    "foco": 50,
    "vistasYT": 0,
-   "duracionSeg": 3600,
-   "nueva": true
+   "duracionSeg": 3600
   },
   {
    "id": "fantasia-espada-magica-clasica",
@@ -279,8 +269,7 @@
    ],
    "foco": 50,
    "vistasYT": 12622,
-   "duracionSeg": 4820,
-   "nueva": true
+   "duracionSeg": 4820
   },
   {
    "id": "fantasia-leyenda-rey-arturo",
@@ -305,8 +294,7 @@
    ],
    "foco": 50,
    "vistasYT": 110,
-   "duracionSeg": 5081,
-   "nueva": true
+   "duracionSeg": 5081
   },
   {
    "id": "original-vampiro-espero-200-anos",
@@ -329,7 +317,6 @@
     }
    ],
    "duracionSeg": 64,
-   "nueva": true,
    "vertical": true
   },
   {
@@ -354,7 +341,6 @@
     }
    ],
    "duracionSeg": 56,
-   "nueva": true,
    "vertical": true
   },
   {
@@ -3597,7 +3583,8 @@
     "jefe",
     "mafia",
     "celos",
-    "secreto"
+    "secreto",
+    "crimen"
    ],
    "titulo": "La promesa que nadie conocía",
    "foco": 21.2,
@@ -4416,7 +4403,8 @@
     "mafia",
     "deudas",
     "sirvienta",
-    "venganza"
+    "venganza",
+    "crimen"
    ],
    "titulo": "Vendida por deudas: la novia del jefe de Las Vegas",
    "yt": "y0i-J-Ahz9c",
@@ -8578,6 +8566,492 @@
    ],
    "vistasYT": 256,
    "duracionSeg": 6035
+  },
+  {
+   "id": "crimen-comprada-don-mafia-subasta",
+   "yt": "-w1i5AQ-GMk",
+   "foco": 50,
+   "titulo": "Comprada por el don de la mafia en una subasta ilegal",
+   "resumen": "Joana cae en una red de engaños en Italia y termina en una subasta secreta. Dante Mancini, el don más temido, la compra para salvarla y derrumbar la red desde dentro.",
+   "tags": [
+    "crimen",
+    "mafia",
+    "rescate",
+    "amor",
+    "justicia",
+    "suspenso"
+   ],
+   "claves": "crimen mafia don subasta ilegal rescate italia amor justicia historia completa",
+   "completa": true,
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "-w1i5AQ-GMk"
+    }
+   ],
+   "vistasYT": 98,
+   "duracionSeg": 4739,
+   "nueva": true
+  },
+  {
+   "id": "crimen-esposa-jefe-mafia-desaparecio",
+   "yt": "_jeXdHnR6bY",
+   "foco": 50,
+   "titulo": "La esposa del jefe de la mafia escuchó su sentencia y desapareció",
+   "resumen": "Camila oye por accidente que su propio marido, el jefe Ricardo Salas, ordenó su muerte. Esa noche desaparece sin dejar rastro y prepara su regreso.",
+   "tags": [
+    "crimen",
+    "mafia",
+    "esposa",
+    "desaparecida",
+    "venganza",
+    "suspenso"
+   ],
+   "claves": "crimen mafia esposa jefe sentencia muerte desaparecio venganza final cerrado",
+   "completa": true,
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "_jeXdHnR6bY"
+    }
+   ],
+   "vistasYT": 10,
+   "duracionSeg": 2034,
+   "nueva": true
+  },
+  {
+   "id": "crimen-tatuaje-hizo-llorar-jefe",
+   "yt": "-v9aZvY8M8k",
+   "foco": 50,
+   "titulo": "Un tatuaje en su muñeca hizo llorar al jefe más temido",
+   "resumen": "Dominic Russo, jefe temido de la ciudad, recibe la noticia de una joven herida con un tatuaje de golondrina: es Elena, la hermana que alejó para protegerla.",
+   "tags": [
+    "crimen",
+    "mafia",
+    "hermana",
+    "familia",
+    "proteccion",
+    "drama"
+   ],
+   "claves": "crimen mafia jefe tatuaje muneca hermana proteccion familia redencion",
+   "completa": true,
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "-v9aZvY8M8k"
+    }
+   ],
+   "vistasYT": 76,
+   "duracionSeg": 805,
+   "nueva": true
+  },
+  {
+   "id": "crimen-caso-cafe-jefe-mafia",
+   "yt": "L_mCgcjzrvc",
+   "foco": 50,
+   "titulo": "Se casó con el jefe de la mafia para salvar su café",
+   "resumen": "Abby está a punto de perder su café y acepta un matrimonio por contrato con Cassian, el jefe de mafia más temido. La convivencia convierte el trato en amor.",
+   "tags": [
+    "crimen",
+    "mafia",
+    "matrimonio-contrato",
+    "cafe",
+    "amor",
+    "deudas"
+   ],
+   "claves": "crimen mafia jefe cafe matrimonio contrato deudas amor pelicula completa",
+   "completa": true,
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "L_mCgcjzrvc"
+    }
+   ],
+   "vistasYT": 118867,
+   "duracionSeg": 2246,
+   "nueva": true
+  },
+  {
+   "id": "crimen-caso-jefe-juro-destruirla",
+   "yt": "Y2VbCQhaOXo",
+   "foco": 50,
+   "titulo": "Se casó con el jefe de la mafia que juró destruirla",
+   "resumen": "Él la veía como enemiga y quería hacerla pagar, sin saber que ella ya estaba rota por dentro. Al descubrir su pasado, el odio empieza a cambiar.",
+   "tags": [
+    "crimen",
+    "mafia",
+    "matrimonio",
+    "enemigos",
+    "amor",
+    "secretos"
+   ],
+   "claves": "crimen mafia jefe matrimonio enemigos amor secretos traicion perdon",
+   "completa": true,
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "Y2VbCQhaOXo"
+    }
+   ],
+   "vistasYT": 5418,
+   "duracionSeg": 1822,
+   "nueva": true
+  },
+  {
+   "id": "crimen-panadera-bolso-jefe-mafia",
+   "yt": "pqso269OZ4M",
+   "foco": 50,
+   "titulo": "El jefe de la mafia mandó registrar el bolso de la panadera",
+   "resumen": "En una boda desaparece una reliquia y Damiano ordena registrar el bolso de Serena, la panadera. La verdad lo deja devastado y obligado a recuperar su confianza.",
+   "tags": [
+    "crimen",
+    "mafia",
+    "panadera",
+    "boda",
+    "amor",
+    "redencion"
+   ],
+   "claves": "crimen mafia jefe panadera bolso boda reliquia amor redencion",
+   "completa": true,
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "pqso269OZ4M"
+    }
+   ],
+   "vistasYT": 21721,
+   "duracionSeg": 3221,
+   "nueva": true
+  },
+  {
+   "id": "crimen-mafia-japonesa-exmarine",
+   "yt": "srxmiXMEALs",
+   "foco": 50,
+   "titulo": "La mafia japonesa desató la furia de un exmarine",
+   "resumen": "John Chapman viaja a Brasil tras el ataque a su hermana y se enfrenta a una organización criminal vinculada con la mafia japonesa. Película completa doblada.",
+   "tags": [
+    "crimen",
+    "mafia",
+    "accion",
+    "artes-marciales",
+    "venganza",
+    "pelicula"
+   ],
+   "claves": "crimen mafia japonesa exmarine accion artes marciales venganza pelicula completa",
+   "completa": true,
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "srxmiXMEALs"
+    }
+   ],
+   "vistasYT": 845359,
+   "duracionSeg": 5050,
+   "nueva": true
+  },
+  {
+   "id": "crimen-guerra-mafia-nueva-york",
+   "yt": "puEyXvFdi78",
+   "foco": 50,
+   "titulo": "La guerra de la mafia: Nueva York ardía por dentro",
+   "resumen": "Una incautación pone a John Falcone en el centro mediático y desata una guerra con el jefe criminal más poderoso de Nueva York. Película completa en español.",
+   "tags": [
+    "crimen",
+    "mafia",
+    "accion",
+    "nueva-york",
+    "traicion",
+    "pelicula"
+   ],
+   "claves": "crimen mafia guerra nueva york accion traicion poder pelicula completa",
+   "completa": true,
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "puEyXvFdi78"
+    }
+   ],
+   "vistasYT": 2735,
+   "duracionSeg": 6024,
+   "nueva": true
+  },
+  {
+   "id": "crimen-agente-novato-cartel",
+   "yt": "t2jFdgBPOqE",
+   "foco": 50,
+   "titulo": "Un agente novato contra el cartel más letal",
+   "resumen": "Un agente de Seguridad Nacional sigue una suma de dinero sucio rumbo a México, pero su ambición lo enfrenta al cartel más peligroso. Película completa.",
+   "tags": [
+    "crimen",
+    "cartel",
+    "agente",
+    "accion",
+    "corrupcion",
+    "pelicula"
+   ],
+   "claves": "crimen cartel agente novato dinero sucio mexico accion corrupcion pelicula",
+   "completa": true,
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "t2jFdgBPOqE"
+    }
+   ],
+   "vistasYT": 45965,
+   "duracionSeg": 6270,
+   "nueva": true
+  },
+  {
+   "id": "comedia-espero-16-anos-mercado",
+   "yt": "9_5zNAPErVg",
+   "foco": 50,
+   "titulo": "Esperó 16 años por él y cuando volvió no la reconoció",
+   "resumen": "Nayeli atiende su puesto de mole en el mercado cuando regresa Mateo, su amor de infancia. Entre un reto de 30 días y un mole que saca lágrimas de risa, vuelve el amor.",
+   "tags": [
+    "comedia",
+    "amor",
+    "mercado",
+    "regreso",
+    "familia",
+    "mexico"
+   ],
+   "claves": "comedia romantica mercado mole regreso amor infancia familia risa novela completa",
+   "completa": true,
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "9_5zNAPErVg"
+    }
+   ],
+   "vistasYT": 139,
+   "duracionSeg": 2381,
+   "nueva": true
+  },
+  {
+   "id": "comedia-marido-celos-otros-hombres",
+   "yt": "yzc9MzT7iHU",
+   "foco": 50,
+   "titulo": "Su marido apenas la miraba hasta que sintió celos de otros",
+   "resumen": "Tang Yi despierta dentro de una novela como esposa destinada a un final trágico. Su marido le ofrece millones por divorciarse, pero ella cambia su destino y él termina celoso y enamorado. 100 episodios completos doblados.",
+   "tags": [
+    "comedia",
+    "amor",
+    "matrimonio-contrato",
+    "celos",
+    "doblado",
+    "final-feliz"
+   ],
+   "claves": "comedia romantica marido celos matrimonio contrato divorcio doblado final feliz",
+   "completa": true,
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "yzc9MzT7iHU"
+    }
+   ],
+   "vistasYT": 43125,
+   "duracionSeg": 8258,
+   "nueva": true
+  },
+  {
+   "id": "comedia-cita-parecia-mafioso-mente",
+   "yt": "6bgGrWIiZIY",
+   "foco": 50,
+   "titulo": "Mi cita parecía un mafioso, pero podía leer su mente",
+   "resumen": "Lin Wan conoce a un hombre enorme que todos temen, pero descubre que puede escuchar sus pensamientos: por dentro es un romántico tímido que sueña con casarse con ella.",
+   "tags": [
+    "comedia",
+    "amor",
+    "cita-ciega",
+    "mente",
+    "mafia",
+    "final-feliz"
+   ],
+   "claves": "comedia romantica cita mafioso leer mente pensamientos amor final feliz doblado",
+   "completa": true,
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "6bgGrWIiZIY"
+    }
+   ],
+   "vistasYT": 1809,
+   "duracionSeg": 4594,
+   "nueva": true
+  },
+  {
+   "id": "comedia-novio-falso-navidad-prima",
+   "yt": "EEFfVki6yTg",
+   "foco": 50,
+   "titulo": "El novio falso que llevó a Navidad era el ex de su prima",
+   "resumen": "Llega a la cena de Navidad con novio y las tías por fin callan, hasta que su prima reconoce quién es él. Comedia romántica mexicana completa.",
+   "tags": [
+    "comedia",
+    "amor",
+    "navidad",
+    "familia",
+    "novio-falso",
+    "mexico"
+   ],
+   "claves": "comedia romantica novio falso navidad prima familia cena mexicana",
+   "completa": true,
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "EEFfVki6yTg"
+    }
+   ],
+   "vistasYT": 3168,
+   "duracionSeg": 623,
+   "nueva": true
+  },
+  {
+   "id": "comedia-viaje-nonna",
+   "yt": "XQ_aepP1X1M",
+   "foco": 50,
+   "titulo": "El viaje de la nonna",
+   "resumen": "Para cumplir el último deseo de la abuela, su familia organiza un falso viaje a Italia sin salir de México. Comedia familiar completa en español latino.",
+   "tags": [
+    "comedia",
+    "familia",
+    "abuela",
+    "italia",
+    "mexico",
+    "pelicula"
+   ],
+   "claves": "comedia familiar abuela nonna viaje italia mexico pelicula completa",
+   "completa": true,
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "XQ_aepP1X1M"
+    }
+   ],
+   "vistasYT": 41820,
+   "duracionSeg": 5608,
+   "nueva": true
+  },
+  {
+   "id": "comedia-ella-es-ramona",
+   "yt": "YLWlgNXY08o",
+   "foco": 50,
+   "titulo": "Ella es Ramona",
+   "resumen": "Ramona ha tocado fondo cuando unos escarabajos con poderes aparecen en una cafetería de tarot y le dan vuelta a su vida. Comedia completa en español latino.",
+   "tags": [
+    "comedia",
+    "romance",
+    "magia",
+    "cafeteria",
+    "pelicula",
+    "mexico"
+   ],
+   "claves": "comedia ramona escarabajos magia cafeteria tarot pelicula completa",
+   "completa": true,
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "YLWlgNXY08o"
+    }
+   ],
+   "vistasYT": 1257845,
+   "duracionSeg": 4992,
+   "nueva": true
+  },
+  {
+   "id": "comedia-lo-mas-sencillo-complicarlo",
+   "yt": "Vk2YdQOPH5s",
+   "foco": 50,
+   "titulo": "Lo más sencillo es complicarlo todo",
+   "resumen": "Una comedia romántica de celos, amor y locuras de juventud con Danna Paola y Marjorie de Sousa. Película completa en español.",
+   "tags": [
+    "comedia",
+    "amor",
+    "celos",
+    "juventud",
+    "pelicula",
+    "mexico"
+   ],
+   "claves": "comedia romantica danna paola celos amor juventud pelicula completa",
+   "completa": true,
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "Vk2YdQOPH5s"
+    }
+   ],
+   "vistasYT": 39044,
+   "duracionSeg": 5616,
+   "nueva": true
+  },
+  {
+   "id": "comedia-novia-muy-especial",
+   "yt": "e9QbSsuCa1g",
+   "foco": 50,
+   "titulo": "Una novia muy especial",
+   "resumen": "Una mentira por amor se convierte en un enredo enorme y la amistad tiene que sobrevivir al desastre. Comedia romántica completa en español latino.",
+   "tags": [
+    "comedia",
+    "amor",
+    "enredos",
+    "amistad",
+    "pelicula",
+    "romance"
+   ],
+   "claves": "comedia romantica novia especial mentira amor amistad enredos pelicula",
+   "completa": true,
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "e9QbSsuCa1g"
+    }
+   ],
+   "vistasYT": 17764,
+   "duracionSeg": 5329,
+   "nueva": true
+  },
+  {
+   "id": "comedia-club-separacion",
+   "yt": "ho2E_uBhGg4",
+   "foco": 50,
+   "titulo": "El club de la separación",
+   "resumen": "Dylan y su amigo dirigen un servicio que termina relaciones por otros, hasta que una periodista decide investigarlos. Comedia romántica completa.",
+   "tags": [
+    "comedia",
+    "amor",
+    "separacion",
+    "periodista",
+    "pelicula",
+    "romance"
+   ],
+   "claves": "comedia romantica club separacion terminar relaciones periodista pelicula completa",
+   "completa": true,
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "ho2E_uBhGg4"
+    }
+   ],
+   "vistasYT": 9994,
+   "duracionSeg": 6048,
+   "nueva": true
   }
  ]
 }

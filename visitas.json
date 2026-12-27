@@ -1,5 +1,5 @@
 {
- "total": 62,
+ "total": 95,
  "byDay": [
   {
    "day": "2026-12-26-hidden",
@@ -7,49 +7,58 @@
   },
   {
    "day": "2026-12-27-hidden",
-   "value": 4
+   "value": 37
   }
  ],
  "byBrowser": {
-  "Aloha Browser": 3,
-  "Chrome": 7,
-  "Chrome Mobile": 13,
+  "Aloha Browser": 4,
+  "Chrome": 16,
+  "Chrome Mobile": 24,
   "Chrome Mobile iOS": 1,
-  "Facebook": 8,
+  "Facebook": 11,
   "Facebook Lite": 1,
   "Firefox": 1,
   "Firefox Mobile": 2,
   "Microsoft Edge": 2,
-  "Mobile Safari": 24
+  "Mobile Safari": 29,
+  "Google-Safety": 4
  },
  "byCountry": {
   "CA": 1,
   "CR": 3,
-  "CU": 17,
+  "CU": 27,
   "DE": 2,
   "GB": 1,
   "MX": 8,
   "NL": 3,
   "UA": 1,
-  "US": 22,
-  "VE": 4
+  "US": 42,
+  "VE": 4,
+  "IN": 1,
+  "IS": 1,
+  "PK": 1
  },
  "byOs": {
-  "Android": 22,
-  "GNU/Linux": 1,
-  "Windows": 9,
-  "iOS": 30
+  "Android": 34,
+  "GNU/Linux": 2,
+  "Windows": 17,
+  "iOS": 38,
+  "bot": 4
  },
  "byPage": {
-  "/": 24,
-  "/historias/": 38
+  "/": 31,
+  "/historias/": 64
  },
  "byPlatform": {
-  "x64": 10
+  "x64": 19,
+  "ARM": 1,
+  "Crawler": 4
  },
  "byType": {
-  "desktop": 10,
-  "smartphone": 52
+  "desktop": 19,
+  "smartphone": 69,
+  "bot": 4,
+  "phablet": 3
  },
- "actualizado": "2026-12-26 21:00"
+ "actualizado": "2026-12-27 09:24"
 }
