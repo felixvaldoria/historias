@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26",
+ "actualizado": "2026-12-26T23:42:15.342250-04:00",
  "historias": [
   {
    "id": "fantasia-alfa-invierno-tres-hombres",
@@ -311,7 +311,6 @@
   {
    "id": "original-vampiro-espero-200-anos",
    "titulo": "El vampiro que la esperó 200 años la encontró casándose con otro",
-   "tipo": "texto",
    "original": true,
    "resumen": "Lucía está a punto de casarse cuando un desconocido de pelo gris y ojos azules interrumpe la boda y la llama por un nombre que nadie conoce. Adrián lleva 200 años esperándola, pero el hombre que ella va a desposar esconde el secreto que los separó en otra vida.",
    "tags": [
@@ -325,77 +324,16 @@
    "foco": 42,
    "partes": [
     {
-     "n": "El desconocido de la boda",
-     "texto": [
-      "Lucía estaba frente al altar, con el ramo temblándole entre las manos, cuando las puertas de la iglesia se abrieron de golpe.",
-      "Un hombre alto, de pelo gris y ojos azules, entró caminando entre los invitados. No llevaba invitación. No sonreía. Y cuando miró a Lucía, ella sintió que el corazón se le detenía, aunque estaba segura de no haberlo visto nunca.",
-      "—No te cases con él, Elena —dijo.",
-      "La iglesia quedó en silencio. Nadie la llamaba Elena. Lucía había soñado con ese nombre desde niña: una mujer con su mismo rostro, un castillo sobre un lago y un hombre que le prometía esperarla aunque pasaran doscientos años.",
-      "Rodrigo, su prometido, le apretó la mano con tanta fuerza que le hizo daño.",
-      "—¿Quién eres? —preguntó Lucía.",
-      "El desconocido sacó del bolsillo un anillo antiguo con una piedra roja.",
-      "—Soy Adrián. Y tú me diste este anillo la noche en que moriste en mis brazos.",
-      "Los invitados empezaron a murmurar. Rodrigo llamó a los guardias, pero Lucía no podía apartar los ojos de Adrián. En su mente apareció una imagen imposible: ella misma, con un vestido de otra época, corriendo por un jardín de rosas mientras alguien gritaba su nombre.",
-      "—Estás loca si le crees a este hombre —susurró Rodrigo—. Es un estafador. Solo quiere arruinar nuestra boda.",
-      "Adrián no se defendió. Solo dejó el anillo sobre el altar.",
-      "—Si de verdad no recuerdas nada, cásate. Pero pregúntale a Rodrigo por qué tiene en su casa el retrato de Elena, pintado en 1826, y por qué tu firma aparece en el testamento del castillo.",
-      "Lucía se volvió hacia su prometido. Rodrigo había palidecido.",
-      "—Lucía, no lo escuches…",
-      "—Respóndeme —dijo ella—. ¿Qué retrato?",
-      "Rodrigo soltó su mano y salió de la iglesia sin mirar atrás. Entonces Lucía entendió que el verdadero desconocido no era Adrián. Era el hombre con el que estaba a punto de casarse.",
-      "Adrián extendió la mano, pero no la tocó.",
-      "—Ven conmigo una sola noche. Te mostraré la verdad. Después, si quieres, te traigo de vuelta y desaparezco para siempre.",
-      "Lucía miró el anillo. Dentro llevaba grabadas dos palabras: «Te espero».",
-      "Y, delante de todos los invitados, dejó caer el ramo y tomó la mano del vampiro."
-     ]
-    },
-    {
-     "n": "La verdad del castillo",
-     "texto": [
-      "El castillo se alzaba sobre el lago, bajo una luna tan grande que parecía tocar las torres. Lucía reconoció el balcón, el jardín de rosas y la escalera de piedra antes de que Adrián abriera la puerta.",
-      "—Yo estuve aquí —murmuró.",
-      "—Viviste aquí —corrigió él—. Eras Elena, la heredera del castillo. Yo era el capitán de la guardia. Nos enamoramos a escondidas porque tu familia quería casarte con un hombre rico.",
-      "Adrián la llevó a una sala llena de retratos. En el centro colgaba una mujer idéntica a Lucía, con el mismo anillo de piedra roja.",
-      "—La noche de tu boda huimos —continuó—. Pero el prometido que tu familia había escogido nos encontró. Te hirió a ti y a mí me dejó morir en el bosque. Una anciana me encontró y me ofreció vivir para siempre a cambio de no volver a ver el sol. Acepté porque tú, antes de morir, me pediste que te esperara.",
-      "Lucía tocó el retrato. De pronto recordó el olor de las rosas, la risa de Adrián y una promesa hecha bajo la luna: «Si vuelvo a nacer, encuéntrame».",
-      "—¿Por qué tardaste tanto? —preguntó llorando.",
-      "—Te busqué en cada generación. Vi morir a personas que se parecían a ti, pero ninguna tenía tu alma. Hasta que hace un año vi tu fotografía. Eras tú. Pero ya estabas comprometida con Rodrigo.",
-      "Adrián abrió una caja fuerte y le mostró documentos antiguos y otros nuevos. Rodrigo era descendiente del hombre que había matado a Elena. Su familia había robado el castillo durante dos siglos, pero el testamento original decía que, si una heredera de Elena volvía, todo regresaría a ella.",
-      "—Rodrigo no te ama —dijo Adrián—. Se iba a casar contigo para que firmaras la renuncia al castillo. Después pensaba dejarte.",
-      "En ese momento se oyó un golpe en la puerta. Rodrigo entró con dos hombres y una carpeta.",
-      "—Firma esto y nadie saldrá herido —ordenó—. Este monstruo te ha llenado la cabeza de cuentos.",
-      "Lucía miró los papeles. Era la renuncia. Miró después a Adrián, que se había colocado entre ella y los hombres, dispuesto a protegerla aunque ella decidiera irse.",
-      "—No voy a firmar —dijo Lucía—. Y no vuelvas a llamarlo monstruo. El único que me mintió fuiste tú.",
-      "Rodrigo sacó una estaca de madera de su abrigo. Había venido preparado."
-     ]
-    },
-    {
-     "n": "La promesa de la luna",
-     "texto": [
-      "Rodrigo se lanzó contra Adrián, pero Lucía se interpuso y agarró la estaca con ambas manos. La madera se partió contra la piedra roja del anillo, que brilló como una pequeña luna.",
-      "Los dos hombres huyeron. Rodrigo cayó de rodillas, mirando el anillo con terror. Era la prueba que su familia había buscado durante generaciones para destruir la promesa.",
-      "—Elena protegió ese anillo con su sangre —dijo Adrián—. Mientras ella quiera, nadie puede separarnos.",
-      "Lucía llamó a la policía y entregó los documentos. Rodrigo fue detenido por fraude y por intentar obligarla a firmar. La investigación reveló que también había falsificado papeles para quedarse con propiedades de otras mujeres. El castillo volvió legalmente a Lucía, la heredera de Elena.",
-      "Cuando amaneció, Adrián se despidió en el balcón.",
-      "—Cumplí mi promesa. Te encontré y te devolví lo que era tuyo. Ahora eres libre.",
-      "—¿Y si no quiero que te vayas? —preguntó Lucía.",
-      "Adrián bajó la mirada.",
-      "—Soy un vampiro. No envejezco. No puedo darte una vida normal.",
-      "Lucía tomó su mano fría y la puso sobre su corazón.",
-      "—En otra vida me esperaste doscientos años. En esta, déjame escogerte a mí.",
-      "Adrián sonrió por primera vez en dos siglos. La anciana que lo había convertido le había dicho que la maldición se rompería si la mujer que amaba lo aceptaba sabiendo toda la verdad, sin miedo y sin obligación. Lucía lo aceptó.",
-      "Cuando el sol tocó el balcón, Adrián no se quemó. Sintió calor en la piel, oyó su propio corazón y lloró como un hombre que vuelve a nacer.",
-      "Un año después, Lucía y Adrián se casaron en el jardín de rosas del castillo, bajo la misma luna. Ella llevó el anillo de piedra roja. Él, por primera vez, pudo verla a la luz del día.",
-      "Porque el amor verdadero no siempre llega a tiempo. A veces espera doscientos años, cruza otra vida y entra por la puerta de una iglesia justo antes de que digas «sí» a la persona equivocada.",
-      "FIN."
-     ]
+     "n": "Historia completa",
+     "yt": "dBE6bLAR2-s"
     }
-   ]
+   ],
+   "duracionSeg": 64,
+   "nueva": true
   },
   {
    "id": "original-echaron-nochebuena-escritura-nombre",
    "titulo": "La echaron de la casa en Nochebuena sin saber que la escritura estaba a su nombre",
-   "tipo": "texto",
    "original": true,
    "resumen": "Carmen echa a su nuera en Nochebuena para meter a otra mujer en la casa, sin saber que la escritura está a nombre de Mariela y que el sobre de la notaría guarda una firma falsa.",
    "tags": [
@@ -410,58 +348,12 @@
    "foco": 34,
    "partes": [
     {
-     "n": "La echaron en Nochebuena",
-     "texto": [
-      "Mariela había cocinado desde las seis de la mañana. Preparó el cerdo, el arroz, los dulces que tanto le gustaban a su suegra y puso la mesa con el mantel blanco que solo salía en Navidad. Quería que aquella Nochebuena fuera distinta. Quería, por una vez, que Carmen la mirara como a una hija y no como a la empleada que se había casado con su hijo.",
-      "Pero cuando los invitados se fueron, Carmen cerró la puerta del comedor y le puso una maleta a los pies.",
-      "—Recoge tus cosas —le dijo—. Esta noche duermes fuera.",
-      "Mariela miró a Diego, su esposo. Esperó que dijera algo. Que la defendiera. Que al menos le preguntara a su madre qué estaba pasando. Diego bajó la cabeza y se quedó mirando el suelo.",
-      "—Mañana viene Valeria con su familia —continuó Carmen—. Ella sí está a la altura de esta casa. Tú llegaste aquí sin nada y sin nada te vas.",
-      "Mariela sintió que se le rompía algo por dentro. Durante siete años había cuidado aquella casa. Había pagado reparaciones cuando Diego se quedó sin trabajo. Había acompañado a Carmen a los médicos, le había dado sus medicinas y hasta había vendido la cadena de oro de su madre para arreglar el techo cuando empezó a llover dentro del cuarto.",
-      "—¿Y tú no vas a decir nada? —le preguntó a Diego.",
-      "—No hagas esto más difícil —respondió él—. Mi mamá ya decidió.",
-      "Carmen abrió la puerta. Afuera hacía frío y la calle estaba casi vacía. Mariela tomó la maleta con una mano. Con la otra apretó contra el pecho un sobre amarillo que había llegado aquella misma mañana, enviado por una notaría. Todavía no lo había abierto.",
-      "Antes de salir, Carmen sonrió con desprecio.",
-      "—Y no vuelvas mañana a pedir perdón. Esta casa nunca fue tuya.",
-      "Mariela bajó los escalones llorando. Se sentó en la acera, rompió el sobre y sacó los documentos. Leyó la primera página una vez. Después otra. Y entonces dejó de llorar.",
-      "Porque Carmen acababa de echar de la casa a la única persona cuyo nombre aparecía en la escritura."
-     ]
-    },
-    {
-     "n": "El sobre de la notaría",
-     "texto": [
-      "La casa había pertenecido a Rosa, la madre de Mariela. Años antes de morir, Rosa la había comprado con los ahorros de toda su vida y la puso directamente a nombre de su hija. Como Mariela todavía estudiaba en otra ciudad, un administrador la alquiló a la familia de Diego. Cuando Mariela volvió, conoció a Diego sin saber que él vivía en la casa que su madre le había dejado.",
-      "Diego sí lo supo. Lo descubrió meses antes de la boda, cuando Carmen intentó vender la propiedad para pagar sus deudas y el comprador exigió ver la escritura. La casa no estaba a nombre de Carmen. Estaba a nombre de Mariela.",
-      "Por eso Diego adelantó la boda. Por eso Carmen, que siempre la había despreciado, empezó a llamarla «mi niña». Necesitaban que Mariela firmara unos papeles. Durante años le pusieron documentos delante con cualquier excusa: un arreglo del techo, un permiso del banco, una autorización para la compañía eléctrica. Ella nunca firmó sin leer. Y eso les impidió vender la casa.",
-      "El sobre de la notaría contenía algo todavía peor: una copia de una autorización falsa con la firma imitada de Mariela. Carmen y Diego habían intentado vender la casa a escondidas. El comprador sospechó, detuvo la operación y la notaría avisó a la verdadera dueña.",
-      "Mariela no volvió esa noche. Durmió en casa de su vecina Teresa, que la abrazó sin hacer preguntas. A la mañana siguiente llamó a la abogada cuyo número venía en el sobre. Revisaron la escritura, la autorización falsa y los mensajes que Diego le había enviado durante años pidiéndole que firmara «un papelito sin importancia».",
-      "Al mediodía, Mariela regresó a la casa acompañada por la abogada y un notario. Carmen estaba enseñándole la sala a Valeria y a sus padres, como si ya fueran los nuevos dueños.",
-      "—¿Qué haces aquí? —gritó Carmen—. ¡Te dije que no volvieras!",
-      "Mariela dejó la escritura sobre la mesa de Navidad.",
-      "—Volví porque esta es mi casa.",
-      "Carmen se echó a reír, pero la risa se le borró cuando el notario leyó el nombre de la propietaria. Diego palideció. Valeria miró la autorización falsa y entendió que también la habían engañado a ella.",
-      "—Diego me dijo que la casa era de su familia —murmuró—. Me dijo que tú solo eras una inquilina que no quería irse.",
-      "Mariela la miró con tristeza.",
-      "—A ti también te mintieron."
-     ]
-    },
-    {
-     "n": "La verdadera dueña",
-     "texto": [
-      "La venta quedó anulada. La abogada dejó claro que la firma falsa podía traer consecuencias serias si Mariela decidía denunciar. Carmen empezó a llorar. Ya no gritaba. Ya no señalaba la puerta. Por primera vez en siete años, le pidió perdón mirándola a los ojos.",
-      "Diego también se arrodilló.",
-      "—Perdóname, Mariela. Te amo. Mi mamá me obligó.",
-      "Mariela recordó la noche anterior. Recordó su silencio. Recordó cada vez que él había visto cómo la humillaban y había bajado la cabeza.",
-      "—No me amas —le respondió—. Amas esta casa. Y anoche escogiste quedarte con ella sin mí.",
-      "Mariela les dio treinta días para mudarse. No los echó a la calle en Navidad, aunque ellos sí habían intentado hacerlo con ella. Carmen vendió sus joyas para alquilar un apartamento pequeño y Diego tuvo que buscar trabajo para pagar sus deudas. Valeria rompió el compromiso y, antes de irse, le dio las gracias a Mariela por decirle la verdad.",
-      "El día de Año Nuevo, Mariela abrió las puertas de la casa. Invitó a Teresa, a los vecinos que la habían ayudado y a dos mujeres del barrio que también habían pasado la Navidad solas. Puso otra vez el mantel blanco, pero esta vez nadie tuvo que ganarse un lugar en la mesa.",
-      "Antes de cenar, colgó en la sala una fotografía de su madre. Debajo escribió una frase que Rosa le repetía cuando era niña: «Nunca permitas que te hagan sentir visita en la vida que tú construiste».",
-      "Mariela se divorció, conservó su casa y convirtió una habitación en un pequeño taller de costura. Con el tiempo, empezó a enseñar gratis a mujeres que querían aprender un oficio y salir adelante por sí mismas.",
-      "Carmen la había echado en Nochebuena creyendo que Mariela no tenía nada. Pero Mariela tenía algo que ellos nunca pudieron quitarle: la verdad, la escritura a su nombre y, por fin, el valor de cerrar la puerta a quienes nunca la quisieron.",
-      "FIN."
-     ]
+     "n": "Historia completa",
+     "yt": "CGns5uYg9CI"
     }
-   ]
+   ],
+   "duracionSeg": 56,
+   "nueva": true
   },
   {
    "claves": "fantasia princesa dragon sangre reina reino corona magia traicion hermana poder",
