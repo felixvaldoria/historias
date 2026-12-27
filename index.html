@@ -1113,6 +1113,30 @@ body.interfaz-oculta .lateral{opacity:0;visibility:hidden;pointer-events:none;
 .authEnlaces button{background:none;border:none;color:#ffd7df;font-size:13.5px;
   cursor:pointer;padding:8px 0;font-family:inherit;text-decoration:underline}
 .cuentaReal{color:#9fe8b8;font-weight:700}
+.authEtiqueta{display:block;margin:14px 0 0;font-size:14px;font-weight:700}
+.authAyuda{color:#aaa;font-size:13px;line-height:1.45;margin:7px 2px 0}
+.authAyuda b{color:#ffd7df}
+body.claro .authAyuda{color:#666}
+body.claro .authAyuda b{color:#c21847}
+.bienvenida{position:relative;overflow:hidden;text-align:center;border-radius:20px;
+  padding:26px 20px 22px;margin-bottom:16px;color:#fff;
+  background:linear-gradient(145deg,#3a1020,#7a1030 55%,#ff4d6d);
+  box-shadow:0 14px 34px rgba(255,77,109,.28)}
+.bienvenida:before{content:"";position:absolute;inset:-70px -40px auto;height:170px;
+  background:radial-gradient(closest-side,rgba(255,255,255,.32),transparent);pointer-events:none}
+.bienvenidaAvatar{position:relative;width:76px;height:76px;margin:0 auto 12px;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;font-size:40px;
+  background:rgba(255,255,255,.18);border:2px solid rgba(255,255,255,.65);
+  box-shadow:inset 0 1px 1px rgba(255,255,255,.7),0 8px 22px rgba(0,0,0,.28)}
+.bienvenidaMarca{position:relative;font-size:12px;font-weight:800;letter-spacing:.16em;
+  text-transform:uppercase;color:#ffd7df}
+.bienvenida h2{position:relative;margin:6px 0 8px;font-size:25px;line-height:1.2}
+.bienvenida p{position:relative;margin:0 auto;max-width:420px;font-size:14.5px;line-height:1.55;color:#ffe9ee}
+.bienvenidaOk{position:relative;display:inline-block;margin-top:14px;border-radius:999px;
+  padding:7px 13px;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.45);
+  font-size:13px;font-weight:800}
+.bienvenida .btnPrincipal{position:relative;margin-top:18px;background:#fff;color:#c21847;
+  box-shadow:0 8px 20px rgba(0,0,0,.22)}
 body.claro .btnSecundario{border-color:#ccc;color:#111}
 body.claro .authEnlaces button{color:#c21847}
 .avatares{display:flex;gap:9px;margin:14px 0;flex-wrap:wrap}
@@ -2772,6 +2796,10 @@ const AUTH_REDIRECT='https://felixvaldoria.github.io/historias/';
 const AUTH_REDIRECT_Q='redirect_to='+encodeURIComponent(AUTH_REDIRECT);
 let sesion=leer('ny_sesion',null);
 let modoAuth='registro';
+/* Bienvenida profesional dentro de la página al crear la cuenta (el
+   correo de Supabase no manda bienvenida sin SMTP propio). Solo se
+   muestra justo después de registrarse, no en cada entrada. */
+let bienvenidaNueva=null;
 async function supabaseAuth(ruta,cuerpo,token){
   let r;
   try{
@@ -2792,8 +2820,8 @@ async function supabaseAuth(ruta,cuerpo,token){
 function mensajeAuth(e){
   const m=String(e&&e.message||'');
   if(m==='sin-conexion')return 'Sin conexión con el servidor de cuentas. Revisa tu internet y prueba de nuevo; las historias siguen gratis sin cuenta.';
-  if(/invalid.*login|invalid_credentials/i.test(m))return 'Correo o contraseña incorrectos. Revisa y prueba de nuevo.';
-  if(/already.*registered|user_already_exists|email_exists/i.test(m))return 'Ese correo ya tiene cuenta. Toca «Ya tengo cuenta» y entra con tu contraseña.';
+  if(/invalid.*login|invalid_credentials/i.test(m))return 'Correo o contraseña incorrectos. Recuerda: es la contraseña que creaste en NovelaYa, no la de tu correo.';
+  if(/already.*registered|user_already_exists|email_exists/i.test(m))return 'Ese correo ya tiene cuenta. Toca «Ya tengo cuenta» y entra con tu contraseña de NovelaYa.';
   if(/password.*(short|weak|least)|weak_password/i.test(m))return 'La contraseña es muy corta: pon una de 6 letras o números o más.';
   if(/email.*not.*confirm|email_not_confirmed/i.test(m))return 'Tu correo aún no está confirmado. Abre el mensaje que te enviamos y toca el enlace.';
   if(/rate|too many|over_.*limit/i.test(m))return 'Demasiados intentos seguidos. Espera un minuto y prueba de nuevo.';
@@ -2810,14 +2838,31 @@ function sincronizarPerfil(user){
 }
 function guardarSesion(d){
   if(!d||!d.access_token)return false;
-  sesion={access_token:d.access_token,refresh_token:d.refresh_token||'',
+  sesion={access_token:d.access_token,
+    refresh_token:d.refresh_token||(sesion&&sesion.refresh_token)||'',
     expires_at:d.expires_at||(Math.floor(Date.now()/1000)+(d.expires_in||3600)),
     user:d.user||(sesion&&sesion.user)||null};
   guardar('ny_sesion',sesion);
   if(sesion.user)sincronizarPerfil(sesion.user);
   return true;
 }
-function olvidarSesion(){sesion=null;localStorage.removeItem('ny_sesion');}
+/* La sesión NUNCA se cierra sola: queda guardada en este teléfono y solo
+   se borra cuando el usuario toca «Cerrar sesión». Si renovarla falla
+   (sin internet, servidor caído), se conserva y se reintenta después. */
+function olvidarSesion(){sesion=null;bienvenidaNueva=null;localStorage.removeItem('ny_sesion');}
+let renovandoSesion=false;
+async function renovarSesion(){
+  if(!sesion||renovandoSesion)return;
+  if(sesion.expires_at&&sesion.expires_at>Math.floor(Date.now()/1000)+300)return;
+  if(!sesion.refresh_token)return;
+  renovandoSesion=true;
+  try{
+    const d=await supabaseAuth('token?grant_type=refresh_token',
+      {refresh_token:sesion.refresh_token});
+    guardarSesion(d);
+  }catch(e){/* Sin cerrar: se reintenta al volver la conexión. */}
+  renovandoSesion=false;
+}
 async function iniciarAuth(){
   /* Enlace de confirmación/recuperación: Supabase devuelve la sesión en
      el # de la dirección. Se recoge, se limpia la dirección (sin perder
@@ -2836,15 +2881,16 @@ async function iniciarAuth(){
       return;
     }
   }
-  if(!sesion)return;
-  if(sesion.expires_at&&sesion.expires_at>Math.floor(Date.now()/1000)+60)return;
-  if(!sesion.refresh_token){olvidarSesion();return;}
-  try{
-    const d=await supabaseAuth('token?grant_type=refresh_token',
-      {refresh_token:sesion.refresh_token});
-    guardarSesion(d);
-  }catch(e){olvidarSesion();}
+  await renovarSesion();
 }
+/* Renovar en segundo plano para que la sesión siga viva sin pedir la
+   contraseña otra vez: cada 5 minutos, al volver internet y al volver
+   a la página. Nunca cierra la sesión por un fallo. */
+setInterval(renovarSesion,5*60*1000);
+window.addEventListener('online',renovarSesion);
+document.addEventListener('visibilitychange',()=>{
+  if(!document.hidden)renovarSesion();
+});
 async function cerrarSesionReal(){
   const token=sesion&&sesion.access_token;
   olvidarSesion();
@@ -2879,10 +2925,24 @@ function pintarPanel(){
     +'<div><b>'+gustanN+'</b><span>me gustan</span></div></div>';
   const avataresHTML='<div class="avatares" id="avataresAuth">'+AVATARES.map(a=>'<button data-avatar="'+a+'" class="'
     +(a===avatarElegido?'elegido':'')+'" aria-label="Avatar '+a+'">'+a+'</button>').join('')+'</div>';
+  const bienvenidaHTML=bienvenidaNueva
+    ? '<div class="bienvenida" role="status">'
+      +'<div class="bienvenidaAvatar" aria-hidden="true">'+esc(bienvenidaNueva.avatar||'🎉')+'</div>'
+      +'<div class="bienvenidaMarca">NovelaYa</div>'
+      +'<h2>¡Te damos la bienvenida, '+esc(bienvenidaNueva.nombre)+'!</h2>'
+      +'<p>Tu cuenta ya está creada. Aquí las historias están <b>completas, '
+      +'gratis y sin monedas</b>: guarda tus favoritas, sigue donde ibas '
+      +'y pide la historia que quieras ver.</p>'
+      +'<span class="bienvenidaOk">✓ Cuenta creada · '+esc(sesion&&sesion.user?sesion.user.email||'':'')+'</span>'
+      +'<button class="btnPrincipal" id="bienvenidaEmpezar">Empezar a ver historias ▶</button>'
+      +'</div>'
+    : '';
   $('#cuentaContenido').innerHTML=(sesion&&sesion.user)
-    ? '<h2>'+esc(perfil?perfil.avatar:'👤')+' Hola, '+esc(perfil?perfil.nombre:'')+'</h2>'
+    ? bienvenidaHTML
+      +'<h2>'+esc(perfil?perfil.avatar:'👤')+' Hola, '+esc(perfil?perfil.nombre:'')+'</h2>'
       +'<p class="sub"><span class="cuentaReal">✓ Cuenta real</span> · '+esc(sesion.user.email||'')+'<br>'
-      +'Tu lista, tu progreso y tus gustos se quedan en este teléfono.</p>'
+      +'Tu sesión queda abierta en este teléfono hasta que toques «Cerrar sesión». '
+      +'Tu lista, tu progreso y tus gustos se quedan aquí.</p>'
       +statsHTML
       +'<button class="btnSecundario" id="cerrarSesion">Cerrar sesión</button>'
       +'<button class="btnBorrar" id="borrarPerfil">Borrar mi perfil de este teléfono</button>'
@@ -2893,10 +2953,20 @@ function pintarPanel(){
       +'<input type="text" id="nombrePerfil" maxlength="24" placeholder="Tu nombre" '
       +'aria-label="Tu nombre" autocomplete="name" value="'+esc(perfil?perfil.nombre:'')+'">'
       +avataresHTML
-      +'<input type="email" id="correoAuth" placeholder="Tu correo" aria-label="Tu correo" '
+      +'<label class="authEtiqueta" for="correoAuth">Correo electrónico</label>'
+      +'<input type="email" id="correoAuth" placeholder="tunombre@gmail.com" aria-label="Correo electrónico" '
       +'autocomplete="email" inputmode="email">'
-      +'<input type="password" id="claveAuth" placeholder="Tu contraseña (6 o más)" '
-      +'aria-label="Tu contraseña" autocomplete="current-password">'
+      +'<label class="authEtiqueta" id="etiquetaClave" for="claveAuth">Crea una contraseña nueva</label>'
+      +'<input type="password" id="claveAuth" placeholder="Contraseña nueva (6 o más)" '
+      +'aria-label="Contraseña nueva" autocomplete="new-password">'
+      +'<p class="authAyuda" id="ayudaClave">Inventa una contraseña <b>solo para NovelaYa</b>. '
+      +'No tiene que ser la de tu correo; mejor una distinta, que recuerdes.</p>'
+      +'<div id="confirmarClaveBloque">'
+      +'<label class="authEtiqueta" for="claveAuth2">Confirmar contraseña</label>'
+      +'<input type="password" id="claveAuth2" placeholder="Repite tu contraseña nueva" '
+      +'aria-label="Confirmar contraseña" autocomplete="new-password">'
+      +'<p class="authAyuda">Escríbela otra vez igual, para comprobar que no te equivocaste.</p>'
+      +'</div>'
       +'<div class="authMsg" id="authMsg" role="status"></div>'
       +'<button class="btnPrincipal" id="authPrincipal" style="margin-top:14px">Crear mi cuenta</button>'
       +'<div class="authEnlaces"><button id="authCambiarModo">Ya tengo cuenta</button>'
@@ -2938,16 +3008,31 @@ function pintarPanel(){
   });
   const cerrar=$('#cerrarSesion');
   if(cerrar)cerrar.addEventListener('click',cerrarSesionReal);
+  const empezar=$('#bienvenidaEmpezar');
+  if(empezar)empezar.addEventListener('click',()=>{
+    bienvenidaNueva=null;
+    $('#panelCuenta').classList.remove('abierto');
+    toast('¡A ver historias! Desliza hacia abajo para cambiar 🎬');
+  });
   const authBtn=$('#authPrincipal');
   if(authBtn){
     const msg=$('#authMsg');
     const mostrar=(texto,ok)=>{msg.textContent=texto;msg.className='authMsg '+(ok?'ok':'error');};
     const pintarModo=()=>{
-      authBtn.textContent=modoAuth==='registro'?'Crear mi cuenta':'Entrar';
-      $('#authCambiarModo').textContent=modoAuth==='registro'?'Ya tengo cuenta':'Quiero crear mi cuenta';
-      $('#nombrePerfil').style.display=modoAuth==='registro'?'':'none';
-      $('#avataresAuth').style.display=modoAuth==='registro'?'':'none';
-      $('#claveAuth').autocomplete=modoAuth==='registro'?'new-password':'current-password';
+      const registro=modoAuth==='registro';
+      authBtn.textContent=registro?'Crear mi cuenta':'Entrar';
+      $('#authCambiarModo').textContent=registro?'Ya tengo cuenta':'Quiero crear mi cuenta';
+      $('#nombrePerfil').style.display=registro?'':'none';
+      $('#avataresAuth').style.display=registro?'':'none';
+      $('#confirmarClaveBloque').style.display=registro?'':'none';
+      const claveInput=$('#claveAuth');
+      claveInput.autocomplete=registro?'new-password':'current-password';
+      claveInput.placeholder=registro?'Contraseña nueva (6 o más)':'Tu contraseña de NovelaYa';
+      claveInput.setAttribute('aria-label',registro?'Contraseña nueva':'Tu contraseña de NovelaYa');
+      $('#etiquetaClave').textContent=registro?'Crea una contraseña nueva':'Tu contraseña de NovelaYa';
+      $('#ayudaClave').innerHTML=registro
+        ? 'Inventa una contraseña <b>solo para NovelaYa</b>. No tiene que ser la de tu correo; mejor una distinta, que recuerdes.'
+        : 'La contraseña que creaste al registrarte en NovelaYa, <b>no la de tu correo</b>.';
       msg.className='authMsg';msg.textContent='';
     };
     pintarModo();
@@ -2969,14 +3054,22 @@ function pintarPanel(){
       const clave=$('#claveAuth').value||'';
       const nombre=($('#nombrePerfil').value||'').trim()||'Invitada';
       if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(correo)){mostrar('Escribe un correo válido, por ejemplo tunombre@gmail.com.');return;}
-      if(clave.length<6){mostrar('La contraseña debe tener 6 letras o números o más.');return;}
+      if(clave.length<6){mostrar('La contraseña nueva debe tener 6 letras o números o más.');return;}
+      if(modoAuth==='registro'&&clave!==($('#claveAuth2').value||'')){
+        mostrar('Las dos contraseñas no coinciden. Revisa «Confirmar contraseña» y escríbela igual que la nueva.');
+        $('#claveAuth2').focus();return;
+      }
       authBtn.disabled=true;authBtn.textContent='Un momento…';
       try{
         if(modoAuth==='registro'){
           const d=await supabaseAuth('signup?'+AUTH_REDIRECT_Q,{email:correo,password:clave,
             data:{nombre,avatar:avatarElegido}});
           if(guardarSesion(d)){
-            pintarPanel();toast('Cuenta creada 🎉 Bienvenida, '+nombre);
+            bienvenidaNueva={nombre,avatar:avatarElegido};
+            pintarPanel();
+            const hoja=document.querySelector('#panelCuenta .hoja');
+            if(hoja)hoja.scrollTop=0;
+            sonidoUI('guardar');
           }else{
             /* Confirmación por correo activada en Supabase: la cuenta
                existe pero falta tocar el enlace del correo. */
