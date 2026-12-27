@@ -1299,6 +1299,138 @@ body.claro .redesNota{color:#666}
   .capitulos button{margin:0}
   #siguienteAuto{left:auto;right:40px;width:430px;bottom:34px}
   .pestanas button:hover,.lateral button:hover{filter:brightness(1.18)}
+  /* --- Pulido profesional de escritorio (foto de Felix en su PC):
+     ambiente de la portada llenando la pantalla en vez de negro vacío,
+     cabecera con marca y pestañas en pastilla, tarjeta centrada con
+     estado visible y raíl de iconos como dock de cristal. --- */
+  ::selection{background:#ff2e63;color:#fff}
+  button:focus-visible,a:focus-visible,input:focus-visible{
+    outline:2px solid #ff8fa5;outline-offset:3px}
+  /* Cabecera */
+  .barra{padding:0 40px;background:linear-gradient(180deg,rgba(8,8,11,.88),rgba(8,8,11,.62));
+    border-bottom:1px solid rgba(255,255,255,.12);
+    box-shadow:0 12px 40px rgba(0,0,0,.35)}
+  .barra .fila1{height:72px}
+  .barra .fila1::before{font-size:29px;letter-spacing:-.5px;margin-right:16px;
+    background:linear-gradient(92deg,#fff 52%,#ff8fa5 88%);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+    text-shadow:none}
+  .barra .fila1::after{color:rgba(255,255,255,.66);font-size:13px;
+    letter-spacing:.2px;margin-right:40px}
+  .pestanas{gap:4px;padding:5px;border-radius:999px;
+    background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);
+    box-shadow:inset 0 1px 1px rgba(255,255,255,.14)}
+  .pestanas button{font-size:16px;padding:9px 20px;border-radius:999px;
+    text-shadow:none;transition:background .18s ease,color .18s ease}
+  .pestanas button:hover{background:rgba(255,255,255,.10);color:#fff}
+  .pestanas button.activa{background:#ff2e63;color:#fff;
+    box-shadow:0 6px 18px rgba(255,46,99,.42)}
+  .pestanas button.activa::after{display:none}
+  #btnCuenta{width:auto;height:43px;padding:0 20px;border-radius:999px;
+    font-size:0;letter-spacing:.2px}
+  #btnCuenta::after{content:"Mi perfil";font-size:15px;font-weight:750}
+  /* Ambiente: la propia portada, difuminada y oscurecida, llena el
+     fondo como en las plataformas profesionales; nada de vacío negro */
+  .reel::before{content:"";position:absolute;inset:-48px;z-index:0;
+    background-image:var(--portada);background-size:cover;
+    background-position:center 30%;
+    filter:blur(52px) saturate(145%) brightness(.52);transform:scale(1.12)}
+  .reel .escena{z-index:1;background:transparent}
+  .reel .velo{z-index:2;background:
+    linear-gradient(90deg,rgba(5,5,8,.55),rgba(5,5,8,0) 42%,rgba(5,5,8,.34) 76%,rgba(5,5,8,.62)),
+    linear-gradient(180deg,rgba(5,5,8,.42),rgba(5,5,8,0) 24%,rgba(5,5,8,0) 70%,rgba(5,5,8,.55))}
+  .reel::after{content:"Rueda del ratón o flechas ↓ ↑ para cambiar de historia · Toca el video para el sonido";
+    position:absolute;left:40px;bottom:20px;z-index:3;pointer-events:none;
+    padding:8px 16px;border-radius:999px;font-size:12.5px;font-weight:600;
+    color:rgba(255,255,255,.82);background:rgba(10,10,13,.48);
+    border:1px solid rgba(255,255,255,.14);
+    backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+    transition:opacity .25s ease}
+  .reel.fin-feed::after{display:none}
+  body.interfaz-oculta .reel::after{opacity:0}
+  /* Escenario más grande, con brillo de marca */
+  .reel .escena img.portada{left:40px;top:calc(50% + 30px);border-radius:22px;
+    width:min(calc(100vw - 520px),148dvh);
+    height:min(calc((100vw - 520px)*.5625),83dvh);
+    box-shadow:0 40px 110px rgba(0,0,0,.78),0 18px 60px rgba(255,46,99,.16),
+      0 0 0 1px rgba(255,255,255,.18)}
+  .reel .video-fondo iframe{border-radius:22px;
+    width:min(calc(100vw - 520px),148dvh);
+    height:min(calc((100vw - 520px)*.5625),83dvh);
+    left:calc(40px + min(calc(100vw - 520px),148dvh)/2);top:calc(50% + 30px);
+    box-shadow:0 40px 110px rgba(0,0,0,.78),0 18px 60px rgba(255,46,99,.16),
+      0 0 0 1px rgba(255,255,255,.18)}
+  /* Tarjeta de información centrada en vertical, con acento superior */
+  .reel .info{right:36px;bottom:auto;top:calc(50% + 30px);width:360px;
+    transform:translateY(-50%);padding:28px 28px 30px;border-radius:28px}
+  .reel .info::before{content:"";position:absolute;left:28px;right:28px;top:0;
+    height:3px;border-radius:0 0 99px 99px;
+    background:linear-gradient(90deg,transparent,#ff2e63,#ff8fa5,transparent)}
+  body.interfaz-oculta .reel .info{transform:translate(18px,-50%)}
+  .reel .etiqueta{text-transform:uppercase;letter-spacing:1.1px;
+    font-size:12px;font-weight:800;padding:7px 14px}
+  .reel h2{font-size:29px;line-height:1.22;margin-top:16px;text-shadow:none}
+  .ver-titulo{color:#ff8fa5;font-weight:700;text-shadow:none;padding-bottom:4px}
+  /* Estado siempre visible en PC: completa y parte, sin abrir «ver más» */
+  .reel .detalle-reel{display:block;margin:8px 0 18px}
+  .reel .insignia{font-size:13.5px;color:#ffb3c2;text-shadow:none}
+  .reel .razon{text-shadow:none;margin-bottom:6px}
+  .detalle-reel .opciones{margin-top:14px}
+  .detalle-reel .opciones button{background:rgba(255,255,255,.09);
+    border:1px solid rgba(255,255,255,.14);backdrop-filter:none}
+  .detalle-reel .opciones button:hover{background:rgba(255,255,255,.16)}
+  .ver-completa{background:linear-gradient(92deg,#ff2e63,#ff5c7a);
+    padding:17px 20px;transition:transform .16s ease,box-shadow .16s ease}
+  .ver-completa:hover{transform:translateY(-2px);
+    box-shadow:0 14px 34px rgba(255,46,99,.48),0 4px 16px rgba(0,0,0,.4)}
+  .ver-mas{transition:transform .16s ease}
+  .ver-mas:hover{transform:translateY(-2px)}
+  /* Iconos como dock vertical de cristal entre video y tarjeta */
+  .lateral{right:412px;bottom:auto;top:calc(50% + 30px);
+    transform:translateY(-50%);gap:14px;padding:14px 9px;border-radius:999px;
+    background:rgba(12,12,16,.52);border:1px solid rgba(255,255,255,.16);
+    backdrop-filter:blur(16px) saturate(150%);
+    -webkit-backdrop-filter:blur(16px) saturate(150%);
+    box-shadow:0 24px 60px rgba(0,0,0,.5),inset 0 1px 1px rgba(255,255,255,.18)}
+  body.interfaz-oculta .lateral{transform:translate(14px,-50%)}
+  .lateral button{width:54px;height:54px;transition:transform .16s ease,filter .16s ease}
+  .lateral button:hover{transform:translateY(-2px)}
+  .corazon-flota{right:420px;bottom:auto;top:calc(50% - 150px)}
+  /* Categorías / Mi lista: contenedor ancho centrado y tarjetas con vida */
+  #panelBuscar .hoja{padding:104px 48px 96px}
+  #vistaCategorias,#vistaCuadritos{width:min(1500px,100%);margin:0 auto}
+  #buscadorWrap{width:min(840px,100%);margin:0 auto}
+  #panelBuscar input[type=search]{background:rgba(255,255,255,.08);
+    border:1px solid rgba(255,255,255,.14);
+    box-shadow:inset 0 1px 1px rgba(255,255,255,.10)}
+  #panelBuscar input[type=search]:focus{border-color:rgba(255,143,165,.65);
+    background:rgba(255,255,255,.11)}
+  .tarjetasCat{grid-template-columns:repeat(auto-fill,minmax(242px,1fr));gap:20px}
+  .tarjetaCat{box-shadow:0 18px 44px rgba(0,0,0,.42);
+    transition:transform .2s ease,box-shadow .2s ease}
+  .tarjetaCat:hover{transform:translateY(-5px);
+    box-shadow:0 28px 60px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.16)}
+  .tarjetaCat img{transition:transform .35s ease}
+  .tarjetaCat:hover img{transform:scale(1.06)}
+  .tituloSeccion{font-size:22px;letter-spacing:-.2px;margin-top:38px}
+  .originalesNovelaYa{padding:22px 26px;border-radius:24px}
+  .originalesNovelaYa:hover{border-color:rgba(255,92,122,.8)}
+  .enlacesSuaves,.btnYouTube,.youtubeNota,.promesa{
+    width:min(840px,100%);margin-left:auto;margin-right:auto}
+  .enlacesSuaves{margin-top:26px}
+  #cuadricula{gap:16px}
+  .cuadrito{box-shadow:0 14px 34px rgba(0,0,0,.4)}
+  .cuadrito img{transition:transform .35s ease}
+  .cuadrito:hover img{transform:scale(1.06)}
+  .barraInferior{justify-content:center;gap:10px;
+    background:rgba(10,10,13,.82);backdrop-filter:blur(16px) saturate(150%);
+    -webkit-backdrop-filter:blur(16px) saturate(150%)}
+  .barraInferior button{flex:0 0 170px;padding:8px 0;border-radius:999px}
+  .barraInferior button:hover{background:rgba(255,255,255,.08)}
+  .barraInferior button.activa{background:rgba(255,46,99,.16)}
+  /* Cajón derecho con sombra de escritorio */
+  .panel .hoja{box-shadow:-30px 0 80px rgba(0,0,0,.55);
+    border-left:1px solid rgba(255,255,255,.12)}
 }
 @media (min-width:900px) and (max-width:1180px){
   .barra .fila1::after{display:none}
@@ -1306,7 +1438,9 @@ body.claro .redesNota{color:#666}
     height:min(calc((100vw - 452px)*.5625),80dvh);left:calc(34px + min(calc(100vw - 452px),142dvh)/2)}
   .reel .escena img.portada{width:min(calc(100vw - 452px),142dvh);height:min(calc((100vw - 452px)*.5625),80dvh)}
   .reel .info{width:308px;right:22px}
-  .lateral{right:348px}
+  .lateral{right:344px}
+  .reel::after{left:24px;font-size:11.5px}
+  .barra{padding:0 24px}
 }
 </style>
 </head>
@@ -1693,7 +1827,7 @@ function reel(h,idx,total){
      respaldo en la miniatura: las copias HD ya no se publican. */
   const portadaReel='portadas-reel/'+h.id+'.jpg';
   const respaldoReel='this.onerror=null;this.src=\'portadas-mini/'+h.id+'.jpg\'';
-  return '<article class="reel" data-reel="'+h.id+'" data-estado="portada">'
+  return '<article class="reel" data-reel="'+h.id+'" data-estado="portada" style="--portada:url(\''+portadaReel+'\')">'
     +'<div class="escena">'
     +'<img class="portada" decoding="async" '+(idx===0?'fetchpriority="high" src="':'data-src="')+portadaReel+'" onerror="'+respaldoReel+'" alt="Portada de '+esc(h.titulo)+'">'
     +'<div class="video-fondo'+(h.original||h.vertical?' vertical':'')+'" data-video="'+h.id+'"></div>'
