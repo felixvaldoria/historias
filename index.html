@@ -90,9 +90,9 @@ body.claro #panelBuscar,body.claro #panelBuscar .hoja{background:#f6f6f8}
 body.claro .originalesNovelaYa{color:#111;background:linear-gradient(145deg,#ffe3eb,#fff)}
 body.claro .originalesNovelaYa .oSub{color:#555}
 .enlacesSuaves{display:flex;gap:10px;margin-top:22px}
-.enlacesSuaves button{flex:1;border:none;cursor:pointer;border-radius:999px;
+.enlacesSuaves button,.enlacesSuaves a{flex:1;display:flex;align-items:center;justify-content:center;box-sizing:border-box;border:none;cursor:pointer;border-radius:999px;
   padding:14px 8px;font-size:14.5px;font-weight:700;font-family:inherit}
-.enlacesSuaves button:active{transform:scale(.97)}
+.enlacesSuaves button:active,.enlacesSuaves a:active{transform:scale(.97)}
 /* Vista de cuadritos (categoría, búsqueda o Mi lista) */
 #vistaCuadritos{flex:1;min-height:0;display:none;flex-direction:column}
 #vistaCuadritos.visible{display:flex}
@@ -547,10 +547,15 @@ body.claro .destacada{background:#f0f0f2;color:#111}
 .btnYouTube:active{transform:scale(.98)}
 .youtubeNota{color:#aaa;font-size:12.5px;line-height:1.5;margin:8px 2px 0;text-align:center}
 body.claro .youtubeNota{color:#666}
-/* Telegram: comunidad y bot, sin enlace inventado */
-#btnTelegram{background:#229ed9;color:#fff}
-.telegramNota{color:#aaa;font-size:12.5px;line-height:1.5;margin:8px 2px 0}
-body.claro .telegramNota{color:#666}
+/* Síguenos: Instagram y Facebook (Página NovelaYa) */
+.btnRed{display:flex;align-items:center;justify-content:center;gap:8px;
+  width:100%;box-sizing:border-box;margin-top:10px;padding:14px;border-radius:999px;
+  color:#fff;font-size:15.5px;font-weight:800;text-decoration:none;text-align:center}
+.btnRed:active{transform:scale(.98)}
+.btnInstagram{background:linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888)}
+.btnFacebook{background:#1877f2}
+.redesNota{color:#aaa;font-size:12.5px;line-height:1.5;margin:8px 2px 0;text-align:center}
+body.claro .redesNota{color:#666}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -580,7 +585,8 @@ body.claro .telegramNota{color:#666}
       <div id="destacadaDia"></div>
       <div class="enlacesSuaves">
         <button id="btnPide" style="background:#ff4d6d;color:#fff">✉️ Pide tu historia</button>
-        <button id="btnTelegram" style="background:#229ed9;color:#fff">✈️ Telegram</button>
+        <a id="btnInstagram" href="https://www.instagram.com/yisyahmed/" target="_blank" rel="noopener" style="background:linear-gradient(45deg,#dc2743,#bc1888);color:#fff;text-decoration:none;text-align:center">📸 Instagram</a>
+        <a id="btnFacebook" href="https://www.facebook.com/profile.php?id=61597836853559" target="_blank" rel="noopener" style="background:#1877f2;color:#fff;text-decoration:none;text-align:center">👍 Facebook</a>
       </div>
       <a class="btnYouTube" href="https://www.youtube.com/@NovelaYaTV" target="_blank" rel="noopener">▶️ Nuestro canal en YouTube · @NovelaYaTV</a>
       <p class="youtubeNota">Ahí están nuestras historias originales en video, completas y gratis.</p>
@@ -621,8 +627,10 @@ body.claro .telegramNota{color:#666}
     <h3>▶️ Nuestro canal en YouTube</h3>
     <a class="btnYouTube" style="margin-top:0" href="https://www.youtube.com/@NovelaYaTV" target="_blank" rel="noopener">▶️ @NovelaYaTV en YouTube</a>
     <p class="youtubeNota">Nuestras historias originales en video, completas y gratis. Suscríbete y activa la campana.</p>
-    <h3>✈️ Comunidad en Telegram</h3>
-    <div id="telegramPerfil"></div>
+    <h3>📣 Síguenos en Instagram y Facebook</h3>
+    <a class="btnRed btnInstagram" style="margin-top:0" href="https://www.instagram.com/yisyahmed/" target="_blank" rel="noopener">📸 Instagram · @yisyahmed</a>
+    <a class="btnRed btnFacebook" href="https://www.facebook.com/profile.php?id=61597836853559" target="_blank" rel="noopener">👍 Facebook · Página NovelaYa</a>
+    <p class="redesNota">Ahí avisamos de las historias nuevas y puedes pedir la tuya.</p>
     <h3>👥 Personas activas</h3>
     <div id="visitasNovelaYa"><span class="vacia">Cargando actividad…</span></div>
     <h3>▶ Seguir viendo</h3>
@@ -731,11 +739,6 @@ body.claro .telegramNota{color:#666}
 <script>
 const $=s=>document.querySelector(s);
 let historias=[],filtro='todas',busqueda='',tema='',coleccion='';
-/* Telegram: el bot @AldeaEnObrasBot ya existe (es de Felix).
-   La comunidad (canal/grupo) aún no existe: cuando Felix la cree,
-   pega su enlace en `comunidad` y el botón llevará directo ahí.
-   Nunca se inventa un enlace falso. */
-const TELEGRAM={bot:'https://t.me/AldeaEnObrasBot',comunidad:''};
 const leer=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))||d}catch(e){return d}};
 const guardar=(k,v)=>localStorage.setItem(k,JSON.stringify(v));
 let vistas=leer('yf_vistas',{}),gustos=leer('yf_gustos',{}),pesos=leer('yf_pesos',{});
@@ -1646,15 +1649,6 @@ document.addEventListener('click',e=>{
   busqueda='';$('#buscador').value='';
   mostrarCuadritos('categorias');pintarCuadricula();
 });
-function abrirTelegram(){
-  sonidoUI('toque');
-  /* Si Felix ya pegó el enlace de la comunidad, va directo ahí;
-     si no, a nuestro bot real, sin inventar canal */
-  window.open(TELEGRAM.comunidad||TELEGRAM.bot,'_blank');
-  if(!TELEGRAM.comunidad)
-    toast('Nuestro bot en Telegram: @AldeaEnObrasBot · comunidad en camino');
-}
-$('#btnTelegram').addEventListener('click',abrirTelegram);
 /* Mi lista: Seguir viendo / Guardadas / Me gustan en cuadritos */
 function irAFiltroMenu(f){
   sonidoUI('toque');filtro=f;tema='';coleccion='';busqueda='';$('#buscador').value='';
@@ -1838,17 +1832,6 @@ async function cargarVisitas(){
 }
 function pintarPanel(){
   cargarVisitas();
-  $('#telegramPerfil').innerHTML=
-    '<button class="btnPrincipal" id="btnTelegramPerfil" style="background:#229ed9">'
-    +'✈️ '+(TELEGRAM.comunidad?'Entrar a la comunidad':'Nuestro bot en Telegram')+'</button>'
-    +'<p class="telegramNota">'
-    +(TELEGRAM.comunidad
-      ?'Ahí avisamos de las historias nuevas y la gente pide las suyas.'
-      :'Estamos creando la comunidad de NovelaYa en Telegram. '
-       +'Nuestro bot ya existe, @AldeaEnObrasBot: pronto abrirá NovelaYa '
-       +'y ahí avisaremos de las historias nuevas.')
-    +'</p>';
-  $('#btnTelegramPerfil').addEventListener('click',abrirTelegram);
   const vistasN=Object.keys(vistas).filter(k=>!k.includes(':')).length;
   const gustanN=Object.values(gustos).filter(v=>v===1).length;
   $('#cuentaContenido').innerHTML=perfil
