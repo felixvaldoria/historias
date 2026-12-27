@@ -174,6 +174,9 @@ body.claro .barraInferior{background:rgba(246,246,248,.97);border-top-color:rgba
 .reel .video-fondo iframe{position:absolute;top:50%;left:50%;border:none;pointer-events:none;
   width:max(100vw,177.78dvh);height:max(100dvh,56.25vw);
   transform:translate(-50%,-50%)}
+/* Originales NovelaYa son Shorts verticales 9:16: llenan la pantalla
+   completa igual que las demás, sin columna pequeña ni bandas. */
+.reel .video-fondo.vertical iframe{width:max(100vw,56.25dvh);height:max(100dvh,177.78vw)}
 /* Variante B equilibrada escogida por Felix: la foto respira, velo leve
    arriba para las pestañas y suave abajo, sin tapar la escena. */
 .reel .velo{position:absolute;inset:0;pointer-events:none;
@@ -329,6 +332,10 @@ body.interfaz-oculta .lateral{opacity:0;visibility:hidden;pointer-events:none;
   object-position:center 32%;display:block;transition:opacity .5s ease}
 .marco.listo img.repPortada{opacity:0}
 .marco iframe,.marco>div#yt{position:absolute;inset:0;width:100%;height:100%;border:none;background:transparent}
+/* Original vertical en «Ver completa»: marco 9:16 grande, casi toda
+   la pantalla, centrado; no el marco 16:9 que la dejaba pequeña. */
+.marco.vertical{aspect-ratio:9/16;width:min(100%,calc((100dvh - 150px)*.5625));
+  max-height:calc(100dvh - 150px);margin:0 auto}
 .marco .cargando{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);
   display:flex;align-items:center;gap:8px;padding:8px 15px;border-radius:999px;
   border:1px solid rgba(255,255,255,.32);color:#fff;font-size:13px;font-weight:650;
@@ -924,7 +931,7 @@ function reel(h,idx,total){
   return '<article class="reel" data-reel="'+h.id+'" data-estado="portada">'
     +'<div class="escena">'
     +'<img class="portada" decoding="async" '+(idx===0?'fetchpriority="high" src="':'data-src="')+portadaReel+'" onerror="'+respaldoReel+'" alt="Portada de '+esc(h.titulo)+'">'
-    +'<div class="video-fondo" data-video="'+h.id+'"></div>'
+    +'<div class="video-fondo'+(h.original||h.vertical?' vertical':'')+'" data-video="'+h.id+'"></div>'
     +'</div>'
     +'<div class="velo"></div>'
     +'<div class="info">'
@@ -1724,6 +1731,7 @@ function abrir(id,i){
   pintarCapitulos();
   const esTexto=actual.tipo==='texto'||!!p.texto;
   $('#repMarco').style.display=esTexto?'none':'';
+  $('#repMarco').classList.toggle('vertical',!!(actual.original||actual.vertical));
   $('#repCalidad').style.display=esTexto?'none':'';
   $('#repAviso').textContent=esTexto
     ?'Historia original completa y gratis. Sin monedas y sin dejarte a medias.'

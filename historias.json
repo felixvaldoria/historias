@@ -329,7 +329,8 @@
     }
    ],
    "duracionSeg": 64,
-   "nueva": true
+   "nueva": true,
+   "vertical": true
   },
   {
    "id": "original-echaron-nochebuena-escritura-nombre",
@@ -353,7 +354,8 @@
     }
    ],
    "duracionSeg": 56,
-   "nueva": true
+   "nueva": true,
+   "vertical": true
   },
   {
    "claves": "fantasia princesa dragon sangre reina reino corona magia traicion hermana poder",
