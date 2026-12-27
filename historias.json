@@ -2,6 +2,533 @@
  "actualizado": "2026-12-27",
  "historias": [
   {
+   "id": "fantasia-regreso-madre-dragon",
+   "titulo": "El regreso de la Madre Dragón: la temporada 1 completa en una película",
+   "resumen": "Temporada 1 completa reeditada en una sola película de fantasía épica en español, centrada en el joven dragón Solren y su madre Eira.",
+   "tags": [
+    "fantasia",
+    "dragon",
+    "madre",
+    "reino"
+   ],
+   "claves": "dragon madre dragon solren eira fantasia epica magia reino criatura legendaria",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "IFYhyqSqsnk"
+    }
+   ],
+   "foco": 50,
+   "nueva": true
+  },
+  {
+   "id": "fantasia-pequena-bruja",
+   "titulo": "La pequeña bruja: con 127 años, demasiado joven para el baile de las brujas",
+   "resumen": "Con solo 127 años, La Pequeña Bruja es demasiado joven para asistir al encuentro de brujas. Película de fantasía familiar doblada, de brujas y magia.",
+   "tags": [
+    "fantasia",
+    "bruja",
+    "magia",
+    "familia"
+   ],
+   "claves": "bruja brujita magia hechicera cuento familia hechizo",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "nBUOuZn5YCc"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "vistasYT": 1613706,
+   "duracionSeg": 5941
+  },
+  {
+   "id": "ficcion-transformers-autobots-decepticons",
+   "titulo": "Transformers: Autobots y Decepticons se enfrentan en la Tierra",
+   "resumen": "Los Autobots y los Decepticons llegan a la Tierra para enfrentarse en una guerra de robots que podría cambiar el destino de la humanidad, en español latino.",
+   "tags": [
+    "ficcion",
+    "robots",
+    "espacio",
+    "futuro"
+   ],
+   "claves": "robots transformers autobots decepticons optimus prime bumblebee extraterrestres ciencia ficcion",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "BrYaCyb6o4g"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "vistasYT": 13859,
+   "duracionSeg": 6981
+  },
+  {
+   "id": "ficcion-biggles-viajero-tiempo",
+   "titulo": "Biggles, el viajero del tiempo: del presente a la Primera Guerra Mundial",
+   "resumen": "Jim Ferguson, un joven ejecutivo neoyorquino, se ve ligado a Biggles, piloto de la Primera Guerra Mundial, en una aventura de viajes en el tiempo.",
+   "tags": [
+    "ficcion",
+    "viaje-tiempo",
+    "futuro",
+    "aventura"
+   ],
+   "claves": "viaje en el tiempo viajero pasado futuro piloto primera guerra mundial ciencia ficcion",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "XJtlULH6fuY"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "vistasYT": 119960,
+   "duracionSeg": 5561
+  },
+  {
+   "id": "terror-cabana-del-abuelo",
+   "titulo": "La cabaña del abuelo: vacaciones de otoño en una cabaña maldita",
+   "resumen": "CJ se reúne con su amiga Sophia y dos amigas en la aislada cabaña de su abuelo; descubren a un vagabundo, el coche se avería sin cobertura y Sophia desaparece.",
+   "tags": [
+    "terror",
+    "cabana",
+    "misterio",
+    "suspenso"
+   ],
+   "claves": "cabana maldita cabana bosque desaparicion miedo suspenso casa embrujada",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "o0hJ0OEV5Tw"
+    }
+   ],
+   "foco": 50,
+   "nueva": true
+  },
+  {
+   "id": "terror-turno-nocturno-fantasmas",
+   "titulo": "Turno nocturno de fantasmas: provocan al espectro de la casa",
+   "resumen": "Una familia recién llegada se instala en el barrio obsesionada con provocar al espectro que, según todos, ya reclama esa casa como suya.",
+   "tags": [
+    "terror",
+    "fantasma",
+    "casa-embrujada",
+    "suspenso"
+   ],
+   "claves": "fantasma espectro casa embrujada casa maldita espiritu miedo sobrenatural",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "f1Mq0bcdhAs"
+    }
+   ],
+   "foco": 50,
+   "nueva": true
+  },
+  {
+   "id": "terror-mandy-muneca-maldita",
+   "titulo": "Mandy, la muñeca maldita: esta noche la niñera es la muñeca",
+   "resumen": "Tres delincuentes se hacen pasar por niñeras para vaciar una mansión, pero dentro los espera Mandy, una muñeca poseída por el espíritu de una niña muerta en 1910.",
+   "tags": [
+    "terror",
+    "muneca",
+    "posesion",
+    "casa-embrujada"
+   ],
+   "claves": "muneca maldita muneca poseida espiritu mansion posesion miedo sobrenatural",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "urV5m3cLLro"
+    }
+   ],
+   "foco": 50,
+   "nueva": true
+  },
+  {
+   "id": "amor-casada-hermana-millonario-arruinado",
+   "titulo": "Se casó por su hermana con un millonario arruinado, pero él terminó enamorándose de ella",
+   "resumen": "Se casa en lugar de su hermana con un millonario arruinado, en un matrimonio por contrato, y él acaba enamorándose de ella de verdad.",
+   "tags": [
+    "amor",
+    "matrimonio-contrato",
+    "novia-sustituta",
+    "millonario"
+   ],
+   "claves": "matrimonio arreglado casada por su hermana sustituta esposo millonario romance boda forzada amor verdadero",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "LfuHR1ZswN0"
+    }
+   ],
+   "foco": 50,
+   "nueva": true
+  },
+  {
+   "id": "amor-marea-prohibida-empresario",
+   "titulo": "Marea prohibida: romance prohibido con un poderoso empresario",
+   "resumen": "Una joven universitaria se envuelve en un romance prohibido con un poderoso empresario, entre secretos, celos y rivalidades.",
+   "tags": [
+    "amor",
+    "amor-prohibido",
+    "empresario",
+    "secreto",
+    "celos"
+   ],
+   "claves": "amor prohibido universitaria empresario poderoso romance secreto celos rivalidades pasion",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "cpfPmG2ICWs"
+    }
+   ],
+   "foco": 50,
+   "nueva": true
+  },
+  {
+   "id": "venganza-volvi-rico-casa-echo-pobre",
+   "titulo": "Volví rico a la casa que me echó por pobre",
+   "resumen": "Lo echaron de la casa por pobre, con su esposa embarazada y dos bolsas negras; años después volvió rico y compró esa misma casa.",
+   "tags": [
+    "venganza",
+    "humillacion",
+    "justicia",
+    "regreso"
+   ],
+   "claves": "echado por pobre volvio rico compro la casa humillacion karma esposa embarazada revancha",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "CldtHnG3DqA"
+    }
+   ],
+   "foco": 50,
+   "nueva": true
+  },
+  {
+   "id": "venganza-exesposa-nego-tratamiento-hijo",
+   "titulo": "Su exesposa se negó a pagar el tratamiento de su hijo, pero al verlo prosperar quiso volver con él",
+   "resumen": "Humillado y traicionado, con una identidad oculta, prospera hasta convertirse en alguien a quien nadie se atreve a desafiar, y su ex quiere regresar.",
+   "tags": [
+    "venganza",
+    "humillacion",
+    "identidad-oculta",
+    "justicia"
+   ],
+   "claves": "exesposa tratamiento del hijo traicion identidad secreta prospero contraataque karma",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "pHbSzA48exc"
+    }
+   ],
+   "foco": 50,
+   "nueva": true
+  },
+  {
+   "id": "venganza-noche-bodas-ex-aliada-enemigo",
+   "titulo": "Su esposo la dejó sola en su noche de bodas por su ex… y ella lo expuso",
+   "resumen": "Tras seis años de relación, su esposo la traiciona en la noche de bodas por su antigua amante y su familia intenta humillarla; ella reúne pruebas y se enfrenta a ellos buscando verdad y justicia.",
+   "tags": [
+    "venganza",
+    "traicion",
+    "humillacion",
+    "justicia",
+    "infidelidad"
+   ],
+   "claves": "noche de bodas ex amante esposo infiel pruebas exposicion dignidad familia poderosa",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "aDCJzdpYnH0"
+    }
+   ],
+   "foco": 50,
+   "nueva": true
+  },
+  {
+   "id": "millonario-abuelo-fingio-pobre-dueno-empresa",
+   "titulo": "Mi abuelo fingió ser pobre y era el dueño de toda la empresa",
+   "resumen": "El multimillonario Juan se hace pasar por indigente para probar a su nieto Jaime, maltratado por su esposa cazafortunas; al revelarse que Jaime es el heredero, ella termina en la cárcel por malversación.",
+   "tags": [
+    "millonario",
+    "mendigo",
+    "identidad-secreta",
+    "heredero",
+    "herencia"
+   ],
+   "claves": "abuelo disfrazado fingio ser pobre indigente dueno empresa nieto heredero cazafortunas prueba lealtad",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "rxu1ZSE8FOU"
+    }
+   ],
+   "foco": 50,
+   "nueva": true
+  },
+  {
+   "id": "millonario-novio-pobre-dueno-empresa",
+   "titulo": "Humilló a su novio por creerlo pobre, sin imaginar que era el millonario dueño de la empresa",
+   "resumen": "Bárbara abandona y humilla públicamente a Cristian creyéndolo un simple empleado, sin saber que es el millonario dueño de la Corporación de la Torre; él conoce a Dayana, una arquitecta humilde.",
+   "tags": [
+    "millonario",
+    "identidad-secreta",
+    "humillacion",
+    "amor"
+   ],
+   "claves": "novio pobre dueno secreto presidente fondo inversion traicion arquitecta leccion humildad",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "DjIb0I4DVb0"
+    }
+   ],
+   "foco": 50,
+   "nueva": true
+  },
+  {
+   "id": "suegra-humillo-boda-llave-dorada",
+   "titulo": "Mi suegra me humilló en mi propia boda… pero lo que descubrí en su habitación me dejó sin palabras",
+   "resumen": "Marina soportó tres años de humillaciones de su suegra tras la boda. Una llave dorada escondida bajo el colchón abre una caja con cartas bancarias, recibos de empeño y un informe médico que cambia su mirada sobre su suegra y su esposo.",
+   "tags": [
+    "suegra",
+    "nuera",
+    "boda",
+    "secreto",
+    "familia"
+   ],
+   "claves": "suegra mala nuera humillada llave dorada secreto familiar deudas sacrificio matrimonio perdon",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "5iUyRGEe50g"
+    }
+   ],
+   "foco": 50,
+   "nueva": true
+  },
+  {
+   "id": "suegra-trapear-entrevista-fabrica-juguetes",
+   "titulo": "Puso a su suegra a trapear en la entrevista… sin saber que era la dueña de la fábrica de juguetes",
+   "resumen": "Doña Ofelia, de 64 años, se forma para pedir trabajo en una fábrica de juguetes y su nuera Paola, directora de compras, le tira el café al piso y le pone un trapeador delante de todos.",
+   "tags": [
+    "suegra",
+    "nuera",
+    "humillacion",
+    "justicia",
+    "fabrica"
+   ],
+   "claves": "suegra humillada nuera soberbia trapear duena secreta fabrica juguetes hijo desagradecido karma",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "PlmGT8jZWGg"
+    }
+   ],
+   "foco": 50,
+   "nueva": true
+  },
+  {
+   "id": "suegra-nuera-ensalada-restaurante-lujo",
+   "titulo": "Mi nuera dijo en el restaurante de lujo: «Pide solo una ensalada, no necesitas más»",
+   "resumen": "En una cena familiar en un restaurante de lujo, la nuera humilla a su suegra delante de todos diciéndole que pida solo una ensalada, y su hijo sigue mirando el menú como si nada. Ella decide no aceptar la humillación.",
+   "tags": [
+    "suegra",
+    "nuera",
+    "restaurante",
+    "humillacion",
+    "justicia"
+   ],
+   "claves": "nuera irrespetuosa suegra humillada restaurante lujo ensalada hijo no defiende dignidad",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "C13OJ5HFK2Y"
+    }
+   ],
+   "foco": 50,
+   "nueva": true
+  },
+  {
+   "id": "madre-remodelo-casita-hija-camion",
+   "titulo": "Remodelé la casita de mi difunta madre en secreto… luego mi hija llegó con un camión de mudanza",
+   "resumen": "Rosa pasó casi dos años remodelando en secreto la casita de su difunta madre y su hija Valeria llegó con un camión exigiendo la propiedad. Rosa descubre que su hija falsificó su firma para estafar a una familia joven y la denuncia hasta llevarla a juicio.",
+   "tags": [
+    "madre",
+    "hija",
+    "casa",
+    "secreto",
+    "familia",
+    "justicia"
+   ],
+   "claves": "madre e hija casita remodelada hija ingrata firma falsificada estafa juicio herencia",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "kDDVVgAOCos"
+    }
+   ],
+   "foco": 50,
+   "nueva": true
+  },
+  {
+   "id": "madre-hija-oculto-padre-abuela",
+   "titulo": "La hija que ocultó: cruzó el mar con su abuela para conocer al padre que nunca tuvo",
+   "resumen": "Doña Remedios toca la puerta de Darío con su nieta Paloma, de ocho años, y sale a la luz un secreto guardado casi una década. Paloma viaja desde la isla con su abuela para conocer al padre que nunca supo que tenía.",
+   "tags": [
+    "madre",
+    "hija",
+    "abuela",
+    "secreto",
+    "familia"
+   ],
+   "claves": "hija oculta padre no sabia abuela nieta secreto familia segundas oportunidades drama familiar",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "jv7ujVyzWeg"
+    }
+   ],
+   "foco": 50,
+   "nueva": true
+  },
+  {
+   "id": "epoca-duque-ciego-casate-tu",
+   "titulo": "«¡Cásate tú con ese duque ciego!» La empujaron al altar y él fingía su ceguera",
+   "resumen": "Granada, Navidad de 1884: Leyre es obligada a ocupar el lugar de la novia del duque Arístides de Alameda para evitar la subasta de la destilería de su difunto padre. Tras las gafas ahumadas, el duque finge su ceguera y lo ha visto todo.",
+   "tags": [
+    "epoca",
+    "duque",
+    "romance",
+    "historica",
+    "boda",
+    "secreto"
+   ],
+   "claves": "duque ciego matrimonio obligado siglo xix hermanastra baile navidad romance historico",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "-QZfB0F0OxA"
+    }
+   ],
+   "foco": 50,
+   "nueva": true
+  },
+  {
+   "id": "epoca-viuda-falsa-rancho-1901",
+   "titulo": "Ella mintió que era su viuda… él volvió vivo al rancho y mintió que era su esposo",
+   "resumen": "Lo dieron por muerto hace siete años y Ciro Arizmendi vuelve a su rancho en los Altos de Jalisco, 1901, donde una desconocida, Inés, es llamada su viuda. Empieza un matrimonio de mentira con una carta que nadie debía leer.",
+   "tags": [
+    "epoca",
+    "rancho",
+    "romance",
+    "historica",
+    "viuda",
+    "matrimonio"
+   ],
+   "claves": "viuda falsa esposo vivo rancho 1901 matrimonio mentira novela ranchera pueblo otra epoca",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "Va9e_2CwP9A"
+    }
+   ],
+   "foco": 50,
+   "nueva": true
+  },
+  {
+   "id": "anime-failure-frame-completo",
+   "titulo": "Failure Frame completo: de clase E y nivel 1 a nivel 2000, el fracaso que todos temen",
+   "resumen": "Resumen narrado completo de Failure Frame: la temporada entera en un solo video, capítulos 1 al 12, con Touka Mimori convertido en el Señor de las Moscas.",
+   "tags": [
+    "anime",
+    "isekai",
+    "venganza",
+    "fantasia"
+   ],
+   "claves": "failure frame hazurewaku clase e heroe inutil protagonista roto resumen anime completo",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "UP6Ulqg6xMU"
+    }
+   ],
+   "foco": 50,
+   "nueva": true
+  },
+  {
+   "id": "donghua-genio-imperio-sistema-demoniaco",
+   "titulo": "El genio del imperio y el sistema demoníaco (temporadas 1-5)",
+   "resumen": "Ouyang Chongtian, universitario del siglo XXI, despierta en un mundo de cultivo en el cuerpo del segundo joven señor de la familia Ouyang, vinculado al Sistema de Maldad Plena que lo recompensa cada vez que hace el mal.",
+   "tags": [
+    "donghua",
+    "cultivo",
+    "sistema",
+    "reencarnacion",
+    "fantasia"
+   ],
+   "claves": "donghua completo sistema demoniaco cultivacion transmigracion imperio temporadas",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "0R1J_nIyS1g"
+    }
+   ],
+   "foco": 50,
+   "nueva": true
+  },
+  {
+   "id": "munequitos-reino-para-todos-nosotros",
+   "titulo": "Un reino para todos nosotros: película animada completa en español",
+   "resumen": "Película animada completa doblada al español, de fantasía y animación para toda la familia.",
+   "tags": [
+    "munequitos",
+    "pelicula",
+    "animacion",
+    "fantasia",
+    "familia"
+   ],
+   "claves": "munequitos dibujos animados pelicula infantil reino animacion para ninos",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "1KOF04wO5BM"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "vistasYT": 75187,
+   "duracionSeg": 5183
+  },
+  {
    "id": "crimen-cartel-linea",
    "titulo": "El Cartel de la Línea: deportado y atrapado por el crimen organizado",
    "resumen": "Ernesto es deportado a Tijuana y, sin opciones, entra al mundo del cartel mientras su familia lo busca. Película completa de crimen.",
@@ -19,7 +546,6 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
    "vistasYT": 3482944,
    "duracionSeg": 7510
   },
@@ -41,7 +567,6 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
    "vistasYT": 10059870,
    "duracionSeg": 6530
   },
@@ -63,7 +588,6 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
    "vistasYT": 1220612,
    "duracionSeg": 4486
   },
@@ -84,7 +608,6 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
    "vistasYT": 13665,
    "duracionSeg": 5105
   },
@@ -106,7 +629,6 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
    "vistasYT": 12062,
    "duracionSeg": 5733
   },
@@ -128,7 +650,6 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
    "vistasYT": 1212241,
    "duracionSeg": 6147
   },
@@ -150,7 +671,6 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
    "vistasYT": 531,
    "duracionSeg": 512
   },
@@ -172,7 +692,6 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
    "vistasYT": 4034320,
    "duracionSeg": 5587
   },
@@ -194,8 +713,7 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
-   "vistasYT": 35577,
+   "vistasYT": 35754,
    "duracionSeg": 923
   },
   {
@@ -216,7 +734,6 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
    "vistasYT": 74,
    "duracionSeg": 5726
   },
@@ -238,7 +755,6 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
    "vistasYT": 1636,
    "duracionSeg": 22947
   },
@@ -260,7 +776,6 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
    "vistasYT": 923,
    "duracionSeg": 4305
   },
@@ -282,7 +797,6 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
    "vistasYT": 62826,
    "duracionSeg": 8992
   },
@@ -304,7 +818,6 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
    "vistasYT": 54546,
    "duracionSeg": 12263
   },
@@ -326,7 +839,6 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
    "vistasYT": 10226,
    "duracionSeg": 53826
   },
@@ -348,7 +860,6 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
    "vistasYT": 15305801,
    "duracionSeg": 2691
   },
@@ -370,7 +881,6 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
    "vistasYT": 13823,
    "duracionSeg": 1501
   },
@@ -392,7 +902,6 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
    "vistasYT": 29,
    "duracionSeg": 2017
   },
@@ -414,7 +923,6 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
    "vistasYT": 528661,
    "duracionSeg": 11426
   },
@@ -436,7 +944,6 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
    "vistasYT": 27335,
    "duracionSeg": 7595
   },
@@ -458,7 +965,6 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
    "vistasYT": 169038,
    "duracionSeg": 8842
   },
@@ -550,7 +1056,7 @@
     }
    ],
    "foco": 35,
-   "vistasYT": 11686,
+   "vistasYT": 11685,
    "duracionSeg": 13071,
    "adulto": true
   },
@@ -1522,7 +2028,7 @@
     }
    ],
    "foco": 52.3,
-   "vistasYT": 27497,
+   "vistasYT": 27501,
    "duracionSeg": 8531
   },
   {
@@ -1770,7 +2276,7 @@
     }
    ],
    "foco": 50.0,
-   "vistasYT": 357847,
+   "vistasYT": 357849,
    "duracionSeg": 646
   },
   {
@@ -2563,7 +3069,7 @@
     }
    ],
    "foco": 11.7,
-   "vistasYT": 4284,
+   "vistasYT": 4290,
    "duracionSeg": 1385
   },
   {
@@ -3190,7 +3696,7 @@
     }
    ],
    "foco": 79.5,
-   "vistasYT": 101962,
+   "vistasYT": 102089,
    "duracionSeg": 8612
   },
   {
@@ -3302,7 +3808,7 @@
     }
    ],
    "foco": 21.8,
-   "vistasYT": 394099,
+   "vistasYT": 396595,
    "duracionSeg": 3404
   },
   {
@@ -3393,7 +3899,7 @@
     }
    ],
    "foco": 14.6,
-   "vistasYT": 39113,
+   "vistasYT": 39126,
    "duracionSeg": 1581
   },
   {
@@ -4379,7 +4885,7 @@
     }
    ],
    "foco": 76.0,
-   "vistasYT": 28102,
+   "vistasYT": 28146,
    "duracionSeg": 1612,
    "adulto": true
   },
@@ -4980,7 +5486,7 @@
    ],
    "titulo": "Mi esposo quiso mandar a mi padre al garaje. Mi respuesta fue vender la casa",
    "foco": 15.1,
-   "vistasYT": 17452,
+   "vistasYT": 18182,
    "duracionSeg": 7594
   },
   {
@@ -6263,7 +6769,7 @@
     }
    ],
    "foco": 50,
-   "vistasYT": 159,
+   "vistasYT": 170,
    "duracionSeg": 846
   },
   {
@@ -6309,7 +6815,7 @@
     }
    ],
    "foco": 50,
-   "vistasYT": 668113,
+   "vistasYT": 673823,
    "duracionSeg": 6881
   },
   {
@@ -6467,7 +6973,7 @@
     }
    ],
    "foco": 50,
-   "vistasYT": 73461,
+   "vistasYT": 73544,
    "duracionSeg": 59107
   },
   {
@@ -6876,7 +7382,7 @@
      "yt": "uz0AdgqvjZw"
     }
    ],
-   "vistasYT": 233893,
+   "vistasYT": 233910,
    "duracionSeg": 5355
   },
   {
@@ -6954,7 +7460,7 @@
      "yt": "bVxveZhYAQ4"
     }
    ],
-   "vistasYT": 124706,
+   "vistasYT": 124744,
    "duracionSeg": 5643
   },
   {
@@ -7006,7 +7512,7 @@
      "yt": "QlKteJdGSkE"
     }
    ],
-   "vistasYT": 6925,
+   "vistasYT": 6956,
    "duracionSeg": 5131
   },
   {
@@ -8245,7 +8751,7 @@
      "yt": "4GLk2okaiy0"
     }
    ],
-   "vistasYT": 124428,
+   "vistasYT": 124501,
    "duracionSeg": 5187
   },
   {
@@ -8271,7 +8777,7 @@
      "yt": "vYxIu8ksMpk"
     }
    ],
-   "vistasYT": 1954350,
+   "vistasYT": 1954365,
    "duracionSeg": 5344
   },
   {
@@ -8349,7 +8855,7 @@
      "yt": "UjIDU1dh-Qk"
     }
    ],
-   "vistasYT": 36664,
+   "vistasYT": 37875,
    "duracionSeg": 1752
   },
   {
@@ -8947,7 +9453,7 @@
      "yt": "ysXvU8Q3sBg"
     }
    ],
-   "vistasYT": 555252,
+   "vistasYT": 555607,
    "duracionSeg": 6316
   },
   {
@@ -9181,7 +9687,7 @@
      "yt": "nrVERK7xmAA"
     }
    ],
-   "vistasYT": 4383,
+   "vistasYT": 4389,
    "duracionSeg": 6672
   },
   {
@@ -9597,7 +10103,7 @@
      "yt": "a3iAh7JQcFc"
     }
    ],
-   "vistasYT": 1244,
+   "vistasYT": 1269,
    "duracionSeg": 9609
   },
   {
