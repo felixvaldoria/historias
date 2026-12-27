@@ -2,12 +2,318 @@
  "actualizado": "2026-12-26",
  "historias": [
   {
+   "id": "fantasia-alfa-invierno-tres-hombres",
+   "titulo": "Tres hombres eligieron a otra… ella se casó con el Alfa del Invierno",
+   "resumen": "Adeline, rechazada por los tres hombres que fingieron amar a otra, se casa con el misterioso Alfa del Invierno y vuelve tres años después con su esposo y sus hijos. Historia completa doblada.",
+   "tags": [
+    "fantasia",
+    "hombres-lobo",
+    "alfa",
+    "amor",
+    "traicion",
+    "regreso"
+   ],
+   "claves": "alfa invierno hombre lobo manada matrimonio traicion regreso hijos amor verdadero",
+   "yt": "GtSf8CQW9rY",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "GtSf8CQW9rY"
+    }
+   ],
+   "foco": 50,
+   "vistasYT": 29350,
+   "duracionSeg": 2632,
+   "nueva": true
+  },
+  {
+   "id": "fantasia-rey-lobo-hacha-vampiros",
+   "titulo": "El Rey Lobo selló su poder para vivir como humano… y lo despertó por amor",
+   "resumen": "Gabriel, Rey Lobo bendecido por la Luna, vive como humano junto a Livia. Cuando el Imperio Oscuro y los vampiros la atrapan, rompe el sello y empuña su hacha legendaria. Historia completa doblada.",
+   "tags": [
+    "fantasia",
+    "hombres-lobo",
+    "vampiros",
+    "rey-lobo",
+    "amor",
+    "aventura"
+   ],
+   "claves": "rey lobo hacha legendaria vampiros luna linaje amor rescate aventura",
+   "yt": "J6AtMlbDFK0",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "J6AtMlbDFK0"
+    }
+   ],
+   "foco": 50,
+   "vistasYT": 0,
+   "duracionSeg": 3822,
+   "nueva": true
+  },
+  {
+   "id": "fantasia-loba-madre-cazador",
+   "titulo": "La loba que lo crió sin poder decirle que era su madre",
+   "resumen": "Alma fue convertida en loba muda por una bruja. Su hijo Mateo creció creyéndola muerta y fue entrenado para cazar a la gran loba del bosque, sin saber que es su madre. Película completa.",
+   "tags": [
+    "fantasia",
+    "loba",
+    "madre",
+    "familia",
+    "secreto",
+    "maldicion"
+   ],
+   "claves": "loba madre hijo cazador maldicion bruja secreto familia",
+   "yt": "v_Dwx6OzWYU",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "v_Dwx6OzWYU"
+    }
+   ],
+   "foco": 50,
+   "vistasYT": 0,
+   "duracionSeg": 1315,
+   "nueva": true
+  },
+  {
+   "id": "fantasia-marcada-heredero-vampiro",
+   "titulo": "Marcada por el heredero vampiro: su cruel enemigo era su pareja destinada",
+   "resumen": "Una estudiante humana debe organizar el baile junto al heredero vampiro que la humilla. Él la marca y descubre que su sangre es la de su pareja destinada. Historia completa subtitulada.",
+   "tags": [
+    "fantasia",
+    "vampiros",
+    "amor",
+    "pareja-destinada",
+    "secreto"
+   ],
+   "claves": "heredero vampiro marcada pareja destinada enemigos amantes academia sangre",
+   "yt": "eFyYVJbjVOs",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "eFyYVJbjVOs"
+    }
+   ],
+   "foco": 50,
+   "vistasYT": 3399,
+   "duracionSeg": 6233,
+   "nueva": true
+  },
+  {
+   "id": "fantasia-vampiros-cementerio-luna-sangre",
+   "titulo": "Rodeados por vampiros en un cementerio bajo la luna de sangre",
+   "resumen": "En luna llena, dos hombres entran en un cementerio abandonado y son atacados por vampiros veloces. Deben escapar antes del amanecer o convertirse en sus víctimas. Película completa doblada.",
+   "tags": [
+    "fantasia",
+    "vampiros",
+    "terror",
+    "accion",
+    "luna-llena"
+   ],
+   "claves": "vampiros cementerio luna llena caceria amanecer terror accion",
+   "yt": "jiXURmLnBGE",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "jiXURmLnBGE"
+    }
+   ],
+   "foco": 50,
+   "vistasYT": 0,
+   "duracionSeg": 5144,
+   "nueva": true
+  },
+  {
+   "id": "fantasia-el-vampiro-clasico",
+   "titulo": "El Vampiro: la caja misteriosa que llegó a la hacienda",
+   "resumen": "Marta viaja a visitar a su tía enferma y sigue en una carreta que recogió una caja misteriosa. Al llegar descubre que su tía murió y queda a merced de los vampiros. Clásico completo en español.",
+   "tags": [
+    "fantasia",
+    "vampiros",
+    "terror",
+    "clasico",
+    "secreto"
+   ],
+   "claves": "el vampiro clasico mexicano hacienda caja misteriosa pelicula completa",
+   "yt": "PD75ts4bFkQ",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "PD75ts4bFkQ"
+    }
+   ],
+   "foco": 50,
+   "vistasYT": 0,
+   "duracionSeg": 4908,
+   "nueva": true
+  },
+  {
+   "id": "fantasia-excalibur-kid-arturo",
+   "titulo": "Un joven viaja al reino del Rey Arturo para proteger Excalibur",
+   "resumen": "Un joven es transportado al mundo del Rey Arturo y se une a Merlín para impedir que una hechicera cambie el destino del reino y se apodere de Excalibur. Aventura completa en español.",
+   "tags": [
+    "fantasia",
+    "aventura",
+    "arturo",
+    "merlin",
+    "espada",
+    "reino"
+   ],
+   "claves": "rey arturo merlin excalibur aventura medieval espada reino magia",
+   "yt": "XKd4vmZKSPk",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "XKd4vmZKSPk"
+    }
+   ],
+   "foco": 50,
+   "vistasYT": 56242,
+   "duracionSeg": 5430,
+   "nueva": true
+  },
+  {
+   "id": "fantasia-barbaro-bruja-lobos",
+   "titulo": "El bárbaro contra la bruja que controlaba un ejército de hombres lobo",
+   "resumen": "Ilias emprende un viaje por una tierra dominada por el mal. Con ayuda de Mace deberá enfrentar a la bruja Ocron y su ejército de hombres lobo. Película completa en español latino.",
+   "tags": [
+    "fantasia",
+    "aventura",
+    "bruja",
+    "hombres-lobo",
+    "guerrero"
+   ],
+   "claves": "barbaro bruja hombres lobo guerrero aventura espada hechiceria",
+   "yt": "a4xrq6uyAGY",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "a4xrq6uyAGY"
+    }
+   ],
+   "foco": 50,
+   "vistasYT": 0,
+   "duracionSeg": 3600,
+   "nueva": true
+  },
+  {
+   "id": "fantasia-espada-olvidada",
+   "titulo": "La espada olvidada eligió al joven que todos creían débil",
+   "resumen": "En Aetherion las espadas eligen a sus portadores. Sylas, considerado débil, recibe una espada antigua y olvidada que esconde un poder capaz de cambiar su destino. Temporada completa en español.",
+   "tags": [
+    "fantasia",
+    "aventura",
+    "espada",
+    "medieval",
+    "magia"
+   ],
+   "claves": "espada olvidada aventura medieval magia guerrero destino temporada completa",
+   "yt": "VjFQn0x9HHg",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "VjFQn0x9HHg"
+    }
+   ],
+   "foco": 50,
+   "vistasYT": 0,
+   "duracionSeg": 3600,
+   "nueva": true
+  },
+  {
+   "id": "fantasia-thor-conquistador",
+   "titulo": "Criado en secreto, desenterró la espada de su padre para derrocar al tirano",
+   "resumen": "Thor crece sin conocer su origen, desentierra el arma legendaria de su padre y emprende un viaje para rescatar a las guerreras cautivas y acabar con el reinado de Gnut. Película completa.",
+   "tags": [
+    "fantasia",
+    "historia",
+    "aventura",
+    "espada",
+    "guerrero",
+    "reino"
+   ],
+   "claves": "thor conquistador espada hechicero aventura historia epica reino tirano",
+   "yt": "KwmGh5L_GKU",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "KwmGh5L_GKU"
+    }
+   ],
+   "foco": 50,
+   "vistasYT": 0,
+   "duracionSeg": 3600,
+   "nueva": true
+  },
+  {
+   "id": "fantasia-espada-magica-clasica",
+   "titulo": "La espada mágica: el caballero que desafió a las fuerzas oscuras",
+   "resumen": "Un valiente caballero debe enfrentar criaturas míticas y fuerzas oscuras para rescatar a una princesa. Clásico completo de fantasía y aventuras en español.",
+   "tags": [
+    "fantasia",
+    "historia",
+    "aventura",
+    "caballero",
+    "princesa",
+    "magia"
+   ],
+   "claves": "espada magica caballero princesa aventura clasica medieval magia",
+   "yt": "6EA3gEN2VFs",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "6EA3gEN2VFs"
+    }
+   ],
+   "foco": 50,
+   "vistasYT": 12622,
+   "duracionSeg": 4820,
+   "nueva": true
+  },
+  {
+   "id": "fantasia-leyenda-rey-arturo",
+   "titulo": "La leyenda del Rey Arturo: Excalibur, Camelot y la caída del reino",
+   "resumen": "Historia completa de la leyenda: la espada Excalibur, los caballeros de la Mesa Redonda, las traiciones y la batalla final que marcó la caída de Camelot.",
+   "tags": [
+    "fantasia",
+    "historia",
+    "leyenda",
+    "arturo",
+    "camelot",
+    "mitologia"
+   ],
+   "claves": "rey arturo camelot excalibur leyenda historia mitologia caballeros",
+   "yt": "3nqgT117eyk",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "3nqgT117eyk"
+    }
+   ],
+   "foco": 50,
+   "vistasYT": 110,
+   "duracionSeg": 5081,
+   "nueva": true
+  },
+  {
    "id": "original-vampiro-espero-200-anos",
    "titulo": "El vampiro que la esperó 200 años la encontró casándose con otro",
    "tipo": "texto",
    "original": true,
-   "nueva": true,
-   "resumen": "Lucía está a punto de casarse cuando un desconocido de ojos claros interrumpe la boda y la llama por un nombre que nadie conoce. Adrián lleva 200 años esperándola, pero el hombre que ella va a desposar esconde el secreto que los separó en otra vida.",
+   "resumen": "Lucía está a punto de casarse cuando un desconocido de pelo gris y ojos azules interrumpe la boda y la llama por un nombre que nadie conoce. Adrián lleva 200 años esperándola, pero el hombre que ella va a desposar esconde el secreto que los separó en otra vida.",
    "tags": [
     "fantasia",
     "amor",
@@ -22,7 +328,7 @@
      "n": "El desconocido de la boda",
      "texto": [
       "Lucía estaba frente al altar, con el ramo temblándole entre las manos, cuando las puertas de la iglesia se abrieron de golpe.",
-      "Un hombre alto, de pelo negro y ojos claros, entró caminando entre los invitados. No llevaba invitación. No sonreía. Y cuando miró a Lucía, ella sintió que el corazón se le detenía, aunque estaba segura de no haberlo visto nunca.",
+      "Un hombre alto, de pelo gris y ojos azules, entró caminando entre los invitados. No llevaba invitación. No sonreía. Y cuando miró a Lucía, ella sintió que el corazón se le detenía, aunque estaba segura de no haberlo visto nunca.",
       "—No te cases con él, Elena —dijo.",
       "La iglesia quedó en silencio. Nadie la llamaba Elena. Lucía había soñado con ese nombre desde niña: una mujer con su mismo rostro, un castillo sobre un lago y un hombre que le prometía esperarla aunque pasaran doscientos años.",
       "Rodrigo, su prometido, le apretó la mano con tanta fuerza que le hizo daño.",
@@ -91,7 +397,6 @@
    "titulo": "La echaron de la casa en Nochebuena sin saber que la escritura estaba a su nombre",
    "tipo": "texto",
    "original": true,
-   "nueva": true,
    "resumen": "Carmen echa a su nuera en Nochebuena para meter a otra mujer en la casa, sin saber que la escritura está a nombre de Mariela y que el sobre de la notaría guarda una firma falsa.",
    "tags": [
     "suegra",
@@ -7850,7 +8155,6 @@
    ],
    "claves": "fantasia nina dragon padre madre hechizo bosque guardianes sangre fuego pelicula completa",
    "completa": true,
-   "nueva": true,
    "partes": [
     {
      "n": "Historia completa",
@@ -7877,7 +8181,6 @@
    ],
    "claves": "fantasia principe lisiado pareja destinada omega hombres lobo reino rey tirano matrimonio",
    "completa": true,
-   "nueva": true,
    "partes": [
     {
      "n": "Historia completa",
@@ -7904,7 +8207,6 @@
    ],
    "claves": "ficcion espacio nave agujero negro robots maximilian cygnus ciencia ficcion pelicula completa",
    "completa": true,
-   "nueva": true,
    "partes": [
     {
      "n": "Historia completa",
@@ -7931,7 +8233,6 @@
    ],
    "claves": "ficcion titan experimento genetico evolucion otro planeta futuro militar transformacion",
    "completa": true,
-   "nueva": true,
    "partes": [
     {
      "n": "Historia completa",
@@ -7958,7 +8259,6 @@
    ],
    "claves": "terror premoniciones visiones vinedo casa embrujada isla fisher horror sobrenatural",
    "completa": true,
-   "nueva": true,
    "partes": [
     {
      "n": "Historia completa",
@@ -7985,7 +8285,6 @@
    ],
    "claves": "terror casa embrujada agua negra susurros alquiler enterrado miedo pelicula completa",
    "completa": true,
-   "nueva": true,
    "partes": [
     {
      "n": "Historia completa",
@@ -8012,7 +8311,6 @@
    ],
    "claves": "amor matrimonio contrato deuda millonario secreto jimena diego salvo vida drama completo",
    "completa": true,
-   "nueva": true,
    "partes": [
     {
      "n": "Historia completa",
@@ -8039,7 +8337,6 @@
    ],
    "claves": "amor prohibido prometido traicion hermanastra tio millonario matrimonio contrato heredera",
    "completa": true,
-   "nueva": true,
    "partes": [
     {
      "n": "Historia completa",
@@ -8066,7 +8363,6 @@
    ],
    "claves": "venganza humillaron boda esposo hacienda matrimonio desconocido herencia justicia",
    "completa": true,
-   "nueva": true,
    "partes": [
     {
      "n": "Historia completa",
@@ -8093,7 +8389,6 @@
    ],
    "claves": "venganza humillaciones cheque divorcio jefe ex amor infancia mujer fuerte",
    "completa": true,
-   "nueva": true,
    "partes": [
     {
      "n": "Historia completa",
@@ -8120,7 +8415,6 @@
    ],
    "claves": "millonario heredera rica identidad secreta empresa presidente ex humillo drama chino",
    "completa": true,
-   "nueva": true,
    "partes": [
     {
      "n": "Historia completa",
@@ -8147,7 +8441,6 @@
    ],
    "claves": "millonaria fingio casarse conductor matrimonio fingido traidor empresaria secretos",
    "completa": true,
-   "nueva": true,
    "partes": [
     {
      "n": "Historia completa",
@@ -8174,7 +8467,6 @@
    ],
    "claves": "suegra nuera caja vacia nochebuena navidad costurera timbre justicia familia",
    "completa": true,
-   "nueva": true,
    "partes": [
     {
      "n": "Historia completa",
@@ -8201,7 +8493,6 @@
    ],
    "claves": "suegra nuera echo casa navidad caja escrituras deuda hijo secreto",
    "completa": true,
-   "nueva": true,
    "partes": [
     {
      "n": "Historia completa",
@@ -8228,7 +8519,6 @@
    ],
    "claves": "madre hija nina parabrisas medalla abuela secreto familia flores tumba",
    "completa": true,
-   "nueva": true,
    "partes": [
     {
      "n": "Historia completa",
@@ -8255,7 +8545,6 @@
    ],
    "claves": "madre hija arrebataron lucia esperanza amor de madre telenovela historia completa",
    "completa": true,
-   "nueva": true,
    "partes": [
     {
      "n": "Historia completa",
@@ -8282,7 +8571,6 @@
    ],
    "claves": "epoca duque navidad 1885 sanadora bosque anciana velas pueblo historica",
    "completa": true,
-   "nueva": true,
    "partes": [
     {
      "n": "Historia completa",
@@ -8309,7 +8597,6 @@
    ],
    "claves": "epoca duque vestido rojo nieve baile navidad segovia 1884 joven pobre",
    "completa": true,
-   "nueva": true,
    "partes": [
     {
      "n": "Historia completa",
@@ -8336,7 +8623,6 @@
    ],
    "claves": "anime ghost in the shell hombre que rie pelicula completa doblado espanol androides",
    "completa": true,
-   "nueva": true,
    "partes": [
     {
      "n": "Historia completa",
@@ -8363,7 +8649,6 @@
    ],
    "claves": "donghua yerno tiempo dinastia familia realeza poemas negocios historia completa",
    "completa": true,
-   "nueva": true,
    "partes": [
     {
      "n": "Historia completa",
@@ -8390,7 +8675,6 @@
    ],
    "claves": "munequitos pelicula huevos pollo toto animada completa espanol familia",
    "completa": true,
-   "nueva": true,
    "partes": [
     {
      "n": "Historia completa",
