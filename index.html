@@ -166,20 +166,17 @@ body.claro .barraInferior{background:rgba(246,246,248,.97);border-top-color:rgba
 .reel .escena{position:absolute;inset:0;overflow:hidden;background:#000}
 .reel .escena img.portada{position:absolute;inset:0;width:100%;height:100%;
   object-fit:cover;object-position:center 38%;display:block}
-/* Video autoplay al deslizar, sin controles, toque = sonido.
-   Felix (27 dic): sin recortes, perfecto como en «Ver completa».
-   El marco 16:9 va COMPLETO a todo el ancho (nada se corta por los
-   lados ni los subtítulos) centrado sobre la portada, que llena el
-   resto de la pantalla. Antes crecía hasta cubrir y recortaba. */
-.reel .video-fondo{position:absolute;inset:0;overflow:hidden;opacity:0;transition:opacity .45s;background:transparent}
+/* Video autoplay a pantalla completa como en Facebook, sin controles,
+   toque = sonido: el marco 16:9 crece hasta cubrir la pantalla y se
+   centra, así la escena vertical del centro llena el teléfono. */
+.reel .video-fondo{position:absolute;inset:0;overflow:hidden;opacity:0;transition:opacity .45s;background:#000}
 .reel .video-fondo.activo{opacity:1}
-.reel .video-fondo iframe{position:absolute;top:44%;left:50%;border:none;pointer-events:none;
-  width:100vw;height:56.25vw;background:#000;
-  box-shadow:0 18px 50px rgba(0,0,0,.55);
+.reel .video-fondo iframe{position:absolute;top:50%;left:50%;border:none;pointer-events:none;
+  width:max(100vw,177.78dvh);height:max(100dvh,56.25vw);
   transform:translate(-50%,-50%)}
 /* Originales NovelaYa son Shorts verticales 9:16: llenan la pantalla
    completa igual que las demás, sin columna pequeña ni bandas. */
-.reel .video-fondo.vertical iframe{top:50%;width:max(100vw,56.25dvh);height:max(100dvh,177.78vw)}
+.reel .video-fondo.vertical iframe{width:max(100vw,56.25dvh);height:max(100dvh,177.78vw)}
 /* Variante B equilibrada escogida por Felix: la foto respira, velo leve
    arriba para las pestañas y suave abajo, sin tapar la escena. */
 .reel .velo{position:absolute;inset:0;pointer-events:none;
