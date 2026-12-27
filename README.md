@@ -13,3 +13,9 @@ Las 4 actualizaciones diarias (8:00, 12:00, 17:00, 22:00 America/Havana) publica
 
 ## Telegram
 Bot existente: @AldeaEnObrasBot. La comunidad (canal/grupo) aún no existe: cuando Felix la cree, pegar su enlace en `TELEGRAM.comunidad` dentro de index.html y el botón «Comunidad en Telegram» llevará directo ahí. Mientras tanto el botón abre el bot real, sin enlace inventado.
+
+## SEO (Google)
+`python3 generar-seo.py` regenera `robots.txt`, `sitemap.xml` y los bloques
+indexables de `index.html` (JSON-LD + catálogo noscript) desde historias.json.
+Correrlo tras cada actualización del catálogo y publicar junto a la tanda.
+Las eróticas (18+) quedan fuera del sitemap y del índice.

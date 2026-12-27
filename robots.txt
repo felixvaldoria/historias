@@ -1,0 +1,5 @@
+# NovelaYa — historias completas en español, gratis y sin monedas
+User-agent: *
+Allow: /historias/
+
+Sitemap: https://felixvaldoria.github.io/historias/sitemap.xml
