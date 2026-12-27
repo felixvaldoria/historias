@@ -76,6 +76,19 @@ body.claro #panelBuscar,body.claro #panelBuscar .hoja{background:#f6f6f8}
 .tarjetaCat .tcNombre{display:block;color:#fff;font-size:21px;font-weight:800;line-height:1.15}
 .tarjetaCat .tcSub{display:block;color:rgba(255,255,255,.88);font-size:13.5px;margin-top:2px}
 .tituloSeccion{font-size:16px;font-weight:800;margin:24px 2px 4px}
+/* Originales NovelaYa: lo nuestro, limpio y sin cargar Categorías */
+.originalesNovelaYa{display:flex;align-items:center;gap:14px;width:100%;text-align:left;
+  margin-top:18px;padding:14px;border:1px solid rgba(255,46,99,.45);border-radius:20px;
+  background:linear-gradient(145deg,rgba(255,46,99,.20),rgba(255,255,255,.06));
+  color:#fff;font-family:inherit;cursor:pointer}
+.originalesNovelaYa:active{transform:scale(.98)}
+.originalesNovelaYa img{width:58px;height:84px;object-fit:cover;border-radius:12px;flex:0 0 auto}
+.originalesNovelaYa .oEtiqueta{color:#ff8fa5;font-size:11.5px;font-weight:800;letter-spacing:.4px}
+.originalesNovelaYa .oNombre{display:block;font-size:21px;font-weight:850;line-height:1.15;margin:3px 0}
+.originalesNovelaYa .oSub{display:block;color:#d8d8de;font-size:13.5px;line-height:1.4}
+.originalesNovelaYa .oFlecha{margin-left:auto;font-size:26px;color:#ff8fa5;flex:0 0 auto}
+body.claro .originalesNovelaYa{color:#111;background:linear-gradient(145deg,#ffe3eb,#fff)}
+body.claro .originalesNovelaYa .oSub{color:#555}
 .enlacesSuaves{display:flex;gap:10px;margin-top:22px}
 .enlacesSuaves button{flex:1;border:none;cursor:pointer;border-radius:999px;
   padding:14px 8px;font-size:14.5px;font-weight:700;font-family:inherit}
@@ -544,6 +557,7 @@ body.claro .telegramNota{color:#666}
       <input id="buscador" type="search" placeholder="Buscar título o tema…" aria-label="Buscar una historia">
     </div>
     <div id="vistaCategorias">
+      <div id="originalesNovelaYa"></div>
       <div class="tarjetasCat" id="tarjetasCat" aria-label="Categorías, toca una para ver sus historias"></div>
       <h3 class="tituloSeccion">⭐ Hoy en NovelaYa</h3>
       <div id="destacadaDia"></div>
@@ -738,15 +752,17 @@ const sinonimos={mendigo:['mendigo','vagabundo','limosnero'],vagabundo:['vagabun
   ficcion:['ficcion','futurista','futuro','robot','ia','apocalipsis','espacio'],futurista:['ficcion','futurista','futuro','robot','ia','apocalipsis','espacio'],futuro:['futuro','ficcion','futurista'],robot:['robot','androide','ia','ficcion'],ia:['ia','inteligencia','robot','ficcion'],apocalipsis:['apocalipsis','zombis','supervivencia','ficcion'],espacio:['espacio','astronautas','nave','galaxia','ficcion'],
   munequitos:['munequitos','animacion','dibujos','animado','cuento'],animacion:['animacion','munequitos','animado','anime'],dibujos:['dibujos','munequitos','animacion'],
   anime:['anime','japones','otaku'],donghua:['donghua','chino','cultivacion','xianxia'],otaku:['otaku','anime'],
+  original:['original','originales','novelaya','nuestras'],originales:['original','originales','novelaya','nuestras'],nuestras:['original','originales','novelaya','nuestras'],
   terror:['terror','miedo','suspenso','fantasma','embrujada','maldicion'],miedo:['miedo','terror','suspenso'],suspenso:['suspenso','terror','miedo'],fantasma:['fantasma','terror','embrujada'],embrujada:['embrujada','terror','fantasma'],zombis:['zombis','zombies','muertos','terror']};
 function coincide(h,q){
-  const texto=normalizar(h.titulo+' '+h.resumen+' '+h.tags.join(' ')+' '+(h.claves||''));
+  const texto=normalizar(h.titulo+' '+h.resumen+' '+h.tags.join(' ')+' '+(h.claves||'')+(h.original||h.tipo==='texto'?' original originales novelaya nuestras':''));
   return q.split(/\s+/).filter(t=>t.length>1).every(t=>{
     const opciones=sinonimos[t]||[t];
     return opciones.some(o=>texto.includes(o));
   });
 }
 const COLECCIONES={
+  'originales':{nombre:'✍️ Originales NovelaYa',prueba:h=>!!h.original||h.tipo==='texto'},
   'llorar':{nombre:'😢 Para llorar',prueba:h=>
     /llor|lagrima|abandon|huerfan|murio|muere|perdio a su/.test(normalizar(h.titulo+' '+h.resumen+' '+(h.claves||'')))
     ||h.tags[0]==='madre'},
@@ -885,7 +901,7 @@ function reel(h,idx,total){
   const insignia='<span class="insignia'+(vistas[h.id]&&!h.nueva?' vista':'')+'">'
     +(filtro==='ranking'?'🏆 Favorita · ':'')
     +(h.nueva?'Nueva · ':'')+(vistas[h.id]?'Ya la viste · ':'')+'✓ Completa'
-    +(h.tipo==='texto'?' · 📖 Original':'')+(h.partes.length>1?' · '+(h.tipo==='texto'?'Capítulo 1 de ':'▶ Parte 1 de ')+h.partes.length:'')+'</span>';
+    +(h.tipo==='texto'||h.original?' · ✍️ Original NovelaYa':'')+(h.partes.length>1?' · '+(h.tipo==='texto'?'Capítulo 1 de ':'▶ Parte 1 de ')+h.partes.length:'')+'</span>';
   /* Portada reel 420x910 (misma calidad visible en el teléfono) y
      respaldo en la miniatura: las copias HD ya no se publican. */
   const portadaReel='portadas-reel/'+h.id+'.jpg';
@@ -1433,6 +1449,21 @@ $('#buscador').addEventListener('keydown',e=>{
 });
 /* Destacada del día: rota cada mañana entre las más vistas de verdad,
    para crear el hábito de volver. Solo en Categorías, nunca sobre el reel. */
+function pintarOriginales(){
+  const caja=$('#originalesNovelaYa');if(!caja||!historias.length)return;
+  const propias=historias.filter(h=>h.original||h.tipo==='texto');
+  if(!propias.length){caja.innerHTML='';return;}
+  const h=propias[0];
+  caja.innerHTML='<button class="originalesNovelaYa" data-originales="1" '
+    +'aria-label="Originales NovelaYa, historias escritas por nosotros">'
+    +'<img loading="lazy" decoding="async" src="portadas-mini/'+h.id+'.jpg" '
+    +'onerror="this.onerror=null;this.src=\'portadas-reel/'+h.id+'.jpg\'" alt="">'
+    +'<span><span class="oEtiqueta">✍️ DE NOSOTROS</span>'
+    +'<span class="oNombre">Originales NovelaYa</span>'
+    +'<span class="oSub">Historias escritas por nosotros, completas y gratis · '
+    +propias.length+(propias.length===1?' historia':' historias')+'</span></span>'
+    +'<span class="oFlecha">›</span></button>';
+}
 function pintarDestacada(){
   const caja=$('#destacadaDia');if(!caja||!historias.length)return;
   const candidatas=historias
@@ -1486,7 +1517,7 @@ function irPestana(p){
   $('#panelBuscar').classList.add('abierto');
   if(p==='categorias'){
     if(busqueda.trim()){mostrarCuadritos('categorias');pintarCuadricula();}
-    else{mostrarCategorias();pintarTarjetasCat();pintarDestacada();}
+    else{mostrarCategorias();pintarOriginales();pintarTarjetasCat();pintarDestacada();}
   }else if(p==='milista'){
     filtro=Object.keys(progreso).length?'seguir':'lista';
     tema='';coleccion='';busqueda='';$('#buscador').value='';
@@ -1507,7 +1538,7 @@ document.querySelectorAll('[data-nav]').forEach(b=>b.addEventListener('click',()
 $('#volverCat').addEventListener('click',()=>{
   sonidoUI('toque');busqueda='';$('#buscador').value='';
   filtro='todas';tema='';coleccion='';
-  mostrarCategorias();pintarTarjetasCat();pintarDestacada();
+  mostrarCategorias();pintarOriginales();pintarTarjetasCat();pintarDestacada();
 });
 /* Tarjetas grandes de categoría con portada real, como la maqueta C.
    Al tocar una salen sus cuadritos; «← Categorías» vuelve a las tarjetas. */
@@ -1558,6 +1589,11 @@ function pintarTarjetasCat(){
   }).join('');
 }
 document.addEventListener('click',e=>{
+  if(e.target.closest('[data-originales]')){
+    sonidoUI('toque');filtro='todas';tema='';coleccion='originales';
+    busqueda='';$('#buscador').value='';
+    mostrarCuadritos('categorias');pintarCuadricula();return;
+  }
   const t=e.target.closest('[data-tarjeta]');if(!t)return;
   const c=TARJETAS_CAT[+t.dataset.tarjeta];if(!c)return;
   sonidoUI('toque');
