@@ -288,9 +288,10 @@ body.interfaz-oculta .lateral{opacity:0;visibility:hidden;pointer-events:none;
 .fin-tarjeta h2{margin:14px 0 8px;font-size:23px;line-height:1.25;white-space:normal}
 .fin-tarjeta p{margin:0 0 10px;color:#ddd;font-size:15px;line-height:1.55}
 .fin-tarjeta .fin-horario{color:#ffd7df;font-weight:700}
-.fin-tarjeta button{display:block;width:100%;border:none;cursor:pointer;border-radius:999px;
-  padding:14px;margin-top:10px;font-size:15.5px;font-weight:700;font-family:inherit}
-.fin-tarjeta button:active{transform:scale(.97)}
+.fin-tarjeta button,.fin-tarjeta a{display:block;width:100%;box-sizing:border-box;border:none;cursor:pointer;border-radius:999px;
+  padding:14px;margin-top:10px;font-size:15.5px;font-weight:700;font-family:inherit;text-decoration:none}
+.fin-tarjeta button:active,.fin-tarjeta a:active{transform:scale(.97)}
+.fin-tarjeta .fin-youtube{background:#ff0000;color:#fff}
 .fin-tarjeta .fin-pedir{background:#ff4d6d;color:#fff}
 .fin-tarjeta .fin-compartir{background:#fff;color:#000}
 .fin-tarjeta .fin-cuadricula{background:rgba(255,255,255,.16);color:#fff}
@@ -530,6 +531,15 @@ body.claro .destacada{background:#f0f0f2;color:#111}
   font-size:15px;font-weight:700;font-family:inherit}
 #siguienteAuto .saVer{background:#ff4d6d;color:#fff}
 #siguienteAuto .saCancelar{background:rgba(255,255,255,.16);color:#fff}
+/* YouTube @NovelaYaTV: doble promoción, de la página al canal
+   (los Shorts del canal enlazan de vuelta a NovelaYa) */
+.btnYouTube{display:flex;align-items:center;justify-content:center;gap:8px;
+  width:100%;box-sizing:border-box;margin-top:10px;padding:14px;border-radius:999px;
+  background:#ff0000;color:#fff;font-size:15.5px;font-weight:800;
+  text-decoration:none;text-align:center}
+.btnYouTube:active{transform:scale(.98)}
+.youtubeNota{color:#aaa;font-size:12.5px;line-height:1.5;margin:8px 2px 0;text-align:center}
+body.claro .youtubeNota{color:#666}
 /* Telegram: comunidad y bot, sin enlace inventado */
 #btnTelegram{background:#229ed9;color:#fff}
 .telegramNota{color:#aaa;font-size:12.5px;line-height:1.5;margin:8px 2px 0}
@@ -565,6 +575,8 @@ body.claro .telegramNota{color:#666}
         <button id="btnPide" style="background:#ff4d6d;color:#fff">✉️ Pide tu historia</button>
         <button id="btnTelegram" style="background:#229ed9;color:#fff">✈️ Telegram</button>
       </div>
+      <a class="btnYouTube" href="https://www.youtube.com/@NovelaYaTV" target="_blank" rel="noopener">▶️ Nuestro canal en YouTube · @NovelaYaTV</a>
+      <p class="youtubeNota">Ahí están nuestras historias originales en video, completas y gratis.</p>
       <p class="promesa" style="text-align:center">✓ 100% completas · gratis · sin monedas</p>
     </div>
     <div id="vistaCuadritos">
@@ -599,6 +611,9 @@ body.claro .telegramNota{color:#666}
     <div id="cuentaContenido"></div>
     <h3>✉️ Pide tu historia</h3>
     <button class="btnPrincipal" id="btnPidePerfil">Pedir una historia completa</button>
+    <h3>▶️ Nuestro canal en YouTube</h3>
+    <a class="btnYouTube" style="margin-top:0" href="https://www.youtube.com/@NovelaYaTV" target="_blank" rel="noopener">▶️ @NovelaYaTV en YouTube</a>
+    <p class="youtubeNota">Nuestras historias originales en video, completas y gratis. Suscríbete y activa la campana.</p>
     <h3>✈️ Comunidad en Telegram</h3>
     <div id="telegramPerfil"></div>
     <h3>👥 Personas activas</h3>
@@ -1014,6 +1029,7 @@ function anadirLote(){
       +'<span class="fin-horario">4 veces al día</span>: '
       +'en la mañana, al mediodía, en la tarde y en la noche.</p>'
       +'<p>Vuelve mañana y encontrarás historias nuevas, completas y gratis. 💖</p>'
+      +'<a class="fin-youtube" href="https://www.youtube.com/@NovelaYaTV" target="_blank" rel="noopener">▶️ Nuestro canal en YouTube · @NovelaYaTV</a>'
       +'<button class="fin-pedir" data-fin-pedir="1">✉️ Pide tu historia</button>'
       +'<button class="fin-compartir" data-fin-compartir="1">Compartir NovelaYa</button>'
       +'<button class="fin-cuadricula" data-fin-cuadricula="1">🧩 Ver todas en cuadritos</button>'
