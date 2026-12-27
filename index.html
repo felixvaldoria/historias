@@ -395,6 +395,16 @@ body.interfaz-oculta .lateral{opacity:0;visibility:hidden;pointer-events:none;
 .capitulos button.actual .estadoCap{color:#ffd7df}
 .capitulos button.vista-parte{color:#b9b9c0}
 .capitulos button.vista-parte .estadoCap{color:#8f8f98}
+.textoHistoria{margin-top:22px;padding:24px 20px;border-radius:20px;
+  background:rgba(255,255,255,.065);border:1px solid rgba(255,255,255,.11);
+  box-shadow:0 14px 38px rgba(0,0,0,.28)}
+.textoHistoria .capEtiqueta{color:#ff8fa5;font-size:12.5px;font-weight:800;
+  letter-spacing:.12em;text-transform:uppercase}
+.textoHistoria h3{margin:7px 0 18px;font-size:23px;line-height:1.3}
+.textoHistoria p{margin:0 0 17px;color:#f1eef0;font-size:17.5px;line-height:1.78}
+.textoHistoria p:last-child{margin-bottom:0}
+.textoHistoria .finHistoria{text-align:center;color:#ffd7df;font-weight:800;
+  letter-spacing:.18em;margin-top:24px}
 .aviso{color:#9a9aa2;font-size:12.5px;text-align:center;line-height:1.5;
   padding:16px 18px 0;margin:0}
 /* Cuenta local y ajustes */
@@ -658,7 +668,7 @@ body.claro .telegramNota{color:#666}
       <div class="repAcciones">
         <button id="repCompartir" data-compartir="" aria-label="Compartir esta historia"><span class="ic" id="repIconoCompartir"></span>Compartir</button>
         <button id="repGuardar" data-guardar="" aria-label="Guardar para después"><span class="ic" id="repIconoGuardar"></span><span id="repTextoGuardar">Guardar</span></button>
-        <label class="repCalidad">Calidad
+        <label class="repCalidad" id="repCalidad">Calidad
           <select id="calidad" aria-label="Calidad del video">
             <option value="tiny">Muy baja</option>
             <option value="small">Baja</option>
@@ -674,8 +684,9 @@ body.claro .telegramNota{color:#666}
       </div>
       <button id="verMasRep" class="verMasRep">Ver más historias ↓</button>
     </div>
+    <article class="textoHistoria" id="textoHistoria" hidden></article>
     <div class="capitulos" id="capitulos"></div>
-    <p class="aviso">Si la conexión está mala, baja la calidad y sigue viendo sin que se pare.</p>
+    <p class="aviso" id="repAviso">Si la conexión está mala, baja la calidad y sigue viendo sin que se pare.</p>
   </div>
   <div id="siguienteAuto" role="dialog" aria-label="Siguiente historia recomendada"></div>
 </div>
@@ -874,7 +885,7 @@ function reel(h,idx,total){
   const insignia='<span class="insignia'+(vistas[h.id]&&!h.nueva?' vista':'')+'">'
     +(filtro==='ranking'?'🏆 Favorita · ':'')
     +(h.nueva?'Nueva · ':'')+(vistas[h.id]?'Ya la viste · ':'')+'✓ Completa'
-    +(h.partes.length>1?' · ▶ Parte 1 de '+h.partes.length:'')+'</span>';
+    +(h.tipo==='texto'?' · 📖 Original':'')+(h.partes.length>1?' · '+(h.tipo==='texto'?'Capítulo 1 de ':'▶ Parte 1 de ')+h.partes.length:'')+'</span>';
   /* Portada reel 420x910 (misma calidad visible en el teléfono) y
      respaldo en la miniatura: las copias HD ya no se publican. */
   const portadaReel='portadas-reel/'+h.id+'.jpg';
@@ -900,10 +911,10 @@ function reel(h,idx,total){
     +'<div class="opciones">'
     +'<button data-nogusta="'+h.id+'" class="'+(gustos[h.id]===-1?'marcado':'')+'">No me gusta</button>'
     +'<button data-no-interesa="'+h.id+'">No me interesa</button>'
-    +'<button data-sonido="'+h.id+'"><span class="ic">'
-    +(sonido?ICONOS.sonidoSi:ICONOS.sonidoNo)+'</span>Sonido</button>'
+    +(h.tipo==='texto'?'':'<button data-sonido="'+h.id+'"><span class="ic">'
+    +(sonido?ICONOS.sonidoSi:ICONOS.sonidoNo)+'</span>Sonido</button>')
     +'</div></div>'
-    +'<button class="ver-completa" data-completa="'+h.id+'">Ver completa</button>'
+    +'<button class="ver-completa" data-completa="'+h.id+'">'+(h.tipo==='texto'?'📖 Leer completa':'Ver completa')+'</button>'
     +(verDirecto&&h.id===verDirecto
       ? '<button class="ver-mas" data-ver-mas="1">Ver más historias ↓</button>'
         +'<span class="desliza-mas">Desliza hacia abajo: hay muchas más historias completas</span>'
@@ -1180,7 +1191,8 @@ function crearPlayerFeed(el,reproducir){
   const id=el.dataset.reel,previo=feedPlayers.get(id);
   if(previo){previo.quierePlay=reproducir;return previo;}
   const h=historias.find(x=>x.id===id);if(!h||!h.partes.length)return null;
-  const p=h.partes[0],caja=el.querySelector('.video-fondo');
+  const p=h.partes[0];if(!p||!p.yt)return null;
+  const caja=el.querySelector('.video-fondo');
   caja.innerHTML='<div id="feed-'+id+'"></div>';
   const entrada={el,player:null,listo:false,quierePlay:reproducir};
   feedPlayers.set(id,entrada);el.dataset.estado='cargando';
@@ -1277,7 +1289,7 @@ async function compartir(id){
   document.querySelectorAll('.panel.abierto').forEach(p=>p.classList.remove('abierto'));
   if(location.hash)history.replaceState(null,'',location.pathname+location.search);
   const url=location.origin+location.pathname+'?ver='+encodeURIComponent(id);
-  const texto='Aquí está completa 👇 «'+h.titulo+'» — mírala gratis en NovelaYa, sin monedas:';
+  const texto='Aquí está completa 👇 «'+h.titulo+'» — '+(h.tipo==='texto'?'léela':'mírala')+' gratis en NovelaYa, sin monedas:';
   if(navigator.share){
     try{await navigator.share({title:h.titulo,text:texto,url});return;}catch(e){if(e.name==='AbortError')return;}
   }
@@ -1615,7 +1627,7 @@ function pintarCapitulos(){
       +(i===indice?'actual':(vistas[actual.id+':'+i]?'vista-parte':''))+'">'
       +'<span class="numCap">'+(i+1)+'</span>'
       +'<span class="nomCap">'+esc(p.n)+'</span>'
-      +'<span class="estadoCap">'+(i===indice?'▶ Viendo':vistas[actual.id+':'+i]?'✓ Vista':'')+'</span>'
+      +'<span class="estadoCap">'+(i===indice?(actual.tipo==='texto'?'📖 Leyendo':'▶ Viendo'):vistas[actual.id+':'+i]?(actual.tipo==='texto'?'✓ Leída':'✓ Vista'):'')+'</span>'
       +'</button>').join('');
 }
 function pintarReproductor(){
@@ -1624,6 +1636,7 @@ function pintarReproductor(){
   $('#repEtiqueta').textContent=NOMBRES_TEMA[actual.tags[0]]
     ||actual.tags[0].replace(/-/g,' ').replace(/^./,c=>c.toUpperCase());
   $('#repCompleta').textContent='✓ Completa'
+    +(actual.tipo==='texto'?' · Original de NovelaYa':'')
     +(actual.partes.length>1?' · Capítulo '+(indice+1)+' de '+actual.partes.length:'');
   const resumen=$('#repResumen');
   resumen.textContent=actual.resumen||'';
@@ -1657,6 +1670,24 @@ function abrir(id,i){
   document.querySelector('.reproductor .pie').style.display=
     actual.partes.length>1?'':'none';
   pintarCapitulos();
+  const esTexto=actual.tipo==='texto'||!!p.texto;
+  $('#repMarco').style.display=esTexto?'none':'';
+  $('#repCalidad').style.display=esTexto?'none':'';
+  $('#repAviso').textContent=esTexto
+    ?'Historia original completa y gratis. Sin monedas y sin dejarte a medias.'
+    :'Si la conexión está mala, baja la calidad y sigue viendo sin que se pare.';
+  const cajaTexto=$('#textoHistoria');
+  if(esTexto){
+    if(jugador&&jugador.stopVideo)jugador.stopVideo();
+    cajaTexto.hidden=false;
+    cajaTexto.innerHTML='<div class="capEtiqueta">Capítulo '+(indice+1)+' de '+actual.partes.length+'</div>'
+      +'<h3>'+esc(p.n)+'</h3>'
+      +(p.texto||[]).map(parrafo=>'<p>'+esc(parrafo)+'</p>').join('')
+      +(indice===actual.partes.length-1?'<div class="finHistoria">— FIN —</div>':'');
+    document.querySelector('.repScroll').scrollTop=0;
+    return;
+  }
+  cajaTexto.hidden=true;cajaTexto.innerHTML='';
   const calidad=$('#calidad').value;
   const crear=()=>{
     if(jugador&&jugador.loadVideoById){jugador.loadVideoById({videoId:p.yt,startSeconds:p.t,suggestedQuality:calidad});setTimeout(()=>$('#repMarco').classList.add('listo'),900);}
@@ -1971,11 +2002,11 @@ function revisarPedidos(){
   }
 }
 
-fetch('historias.json?v=13',{cache:'no-cache'}).then(r=>r.json()).then(d=>{
+fetch('historias.json?v=14',{cache:'no-cache'}).then(r=>r.json()).then(d=>{
   historias=d.historias;
   /* Una historia de un solo video puede venir sin «partes»: se normaliza
      para que nunca rompa el feed entero */
-  historias.forEach(h=>{if(!h.partes||!h.partes.length)h.partes=[{n:'Historia completa',t:0,yt:h.yt}];});
+  historias.forEach(h=>{if((!h.partes||!h.partes.length)&&h.yt)h.partes=[{n:'Historia completa',t:0,yt:h.yt}];});
   /* Enlace compartido de muñequitos/anime: abre en su categoría separada */
   const compartida=verDirecto&&historias.find(h=>h.id===verDirecto);
   if(compartida&&(['munequitos','anime','donghua'].includes(compartida.tags[0]))){

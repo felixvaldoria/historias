@@ -2,6 +2,78 @@
  "actualizado": "2026-12-26",
  "historias": [
   {
+   "id": "original-echaron-nochebuena-escritura-nombre",
+   "titulo": "La echaron de la casa en Nochebuena sin saber que la escritura estaba a su nombre",
+   "tipo": "texto",
+   "original": true,
+   "nueva": true,
+   "resumen": "Carmen echa a su nuera en Nochebuena para meter a otra mujer en la casa, sin saber que la escritura está a nombre de Mariela y que el sobre de la notaría guarda una firma falsa.",
+   "tags": [
+    "suegra",
+    "venganza",
+    "herencia",
+    "secreto",
+    "justicia",
+    "navidad"
+   ],
+   "claves": "suegra nuera echaron casa nochebuena navidad escritura nombre herencia secreto firma falsa esposo traicion justicia historia original completa",
+   "foco": 34,
+   "partes": [
+    {
+     "n": "La echaron en Nochebuena",
+     "texto": [
+      "Mariela había cocinado desde las seis de la mañana. Preparó el cerdo, el arroz, los dulces que tanto le gustaban a su suegra y puso la mesa con el mantel blanco que solo salía en Navidad. Quería que aquella Nochebuena fuera distinta. Quería, por una vez, que Carmen la mirara como a una hija y no como a la empleada que se había casado con su hijo.",
+      "Pero cuando los invitados se fueron, Carmen cerró la puerta del comedor y le puso una maleta a los pies.",
+      "—Recoge tus cosas —le dijo—. Esta noche duermes fuera.",
+      "Mariela miró a Diego, su esposo. Esperó que dijera algo. Que la defendiera. Que al menos le preguntara a su madre qué estaba pasando. Diego bajó la cabeza y se quedó mirando el suelo.",
+      "—Mañana viene Valeria con su familia —continuó Carmen—. Ella sí está a la altura de esta casa. Tú llegaste aquí sin nada y sin nada te vas.",
+      "Mariela sintió que se le rompía algo por dentro. Durante siete años había cuidado aquella casa. Había pagado reparaciones cuando Diego se quedó sin trabajo. Había acompañado a Carmen a los médicos, le había dado sus medicinas y hasta había vendido la cadena de oro de su madre para arreglar el techo cuando empezó a llover dentro del cuarto.",
+      "—¿Y tú no vas a decir nada? —le preguntó a Diego.",
+      "—No hagas esto más difícil —respondió él—. Mi mamá ya decidió.",
+      "Carmen abrió la puerta. Afuera hacía frío y la calle estaba casi vacía. Mariela tomó la maleta con una mano. Con la otra apretó contra el pecho un sobre amarillo que había llegado aquella misma mañana, enviado por una notaría. Todavía no lo había abierto.",
+      "Antes de salir, Carmen sonrió con desprecio.",
+      "—Y no vuelvas mañana a pedir perdón. Esta casa nunca fue tuya.",
+      "Mariela bajó los escalones llorando. Se sentó en la acera, rompió el sobre y sacó los documentos. Leyó la primera página una vez. Después otra. Y entonces dejó de llorar.",
+      "Porque Carmen acababa de echar de la casa a la única persona cuyo nombre aparecía en la escritura."
+     ]
+    },
+    {
+     "n": "El sobre de la notaría",
+     "texto": [
+      "La casa había pertenecido a Rosa, la madre de Mariela. Años antes de morir, Rosa la había comprado con los ahorros de toda su vida y la puso directamente a nombre de su hija. Como Mariela todavía estudiaba en otra ciudad, un administrador la alquiló a la familia de Diego. Cuando Mariela volvió, conoció a Diego sin saber que él vivía en la casa que su madre le había dejado.",
+      "Diego sí lo supo. Lo descubrió meses antes de la boda, cuando Carmen intentó vender la propiedad para pagar sus deudas y el comprador exigió ver la escritura. La casa no estaba a nombre de Carmen. Estaba a nombre de Mariela.",
+      "Por eso Diego adelantó la boda. Por eso Carmen, que siempre la había despreciado, empezó a llamarla «mi niña». Necesitaban que Mariela firmara unos papeles. Durante años le pusieron documentos delante con cualquier excusa: un arreglo del techo, un permiso del banco, una autorización para la compañía eléctrica. Ella nunca firmó sin leer. Y eso les impidió vender la casa.",
+      "El sobre de la notaría contenía algo todavía peor: una copia de una autorización falsa con la firma imitada de Mariela. Carmen y Diego habían intentado vender la casa a escondidas. El comprador sospechó, detuvo la operación y la notaría avisó a la verdadera dueña.",
+      "Mariela no volvió esa noche. Durmió en casa de su vecina Teresa, que la abrazó sin hacer preguntas. A la mañana siguiente llamó a la abogada cuyo número venía en el sobre. Revisaron la escritura, la autorización falsa y los mensajes que Diego le había enviado durante años pidiéndole que firmara «un papelito sin importancia».",
+      "Al mediodía, Mariela regresó a la casa acompañada por la abogada y un notario. Carmen estaba enseñándole la sala a Valeria y a sus padres, como si ya fueran los nuevos dueños.",
+      "—¿Qué haces aquí? —gritó Carmen—. ¡Te dije que no volvieras!",
+      "Mariela dejó la escritura sobre la mesa de Navidad.",
+      "—Volví porque esta es mi casa.",
+      "Carmen se echó a reír, pero la risa se le borró cuando el notario leyó el nombre de la propietaria. Diego palideció. Valeria miró la autorización falsa y entendió que también la habían engañado a ella.",
+      "—Diego me dijo que la casa era de su familia —murmuró—. Me dijo que tú solo eras una inquilina que no quería irse.",
+      "Mariela la miró con tristeza.",
+      "—A ti también te mintieron."
+     ]
+    },
+    {
+     "n": "La verdadera dueña",
+     "texto": [
+      "La venta quedó anulada. La abogada dejó claro que la firma falsa podía traer consecuencias serias si Mariela decidía denunciar. Carmen empezó a llorar. Ya no gritaba. Ya no señalaba la puerta. Por primera vez en siete años, le pidió perdón mirándola a los ojos.",
+      "Diego también se arrodilló.",
+      "—Perdóname, Mariela. Te amo. Mi mamá me obligó.",
+      "Mariela recordó la noche anterior. Recordó su silencio. Recordó cada vez que él había visto cómo la humillaban y había bajado la cabeza.",
+      "—No me amas —le respondió—. Amas esta casa. Y anoche escogiste quedarte con ella sin mí.",
+      "Mariela les dio treinta días para mudarse. No los echó a la calle en Navidad, aunque ellos sí habían intentado hacerlo con ella. Carmen vendió sus joyas para alquilar un apartamento pequeño y Diego tuvo que buscar trabajo para pagar sus deudas. Valeria rompió el compromiso y, antes de irse, le dio las gracias a Mariela por decirle la verdad.",
+      "El día de Año Nuevo, Mariela abrió las puertas de la casa. Invitó a Teresa, a los vecinos que la habían ayudado y a dos mujeres del barrio que también habían pasado la Navidad solas. Puso otra vez el mantel blanco, pero esta vez nadie tuvo que ganarse un lugar en la mesa.",
+      "Antes de cenar, colgó en la sala una fotografía de su madre. Debajo escribió una frase que Rosa le repetía cuando era niña: «Nunca permitas que te hagan sentir visita en la vida que tú construiste».",
+      "Mariela se divorció, conservó su casa y convirtió una habitación en un pequeño taller de costura. Con el tiempo, empezó a enseñar gratis a mujeres que querían aprender un oficio y salir adelante por sí mismas.",
+      "Carmen la había echado en Nochebuena creyendo que Mariela no tenía nada. Pero Mariela tenía algo que ellos nunca pudieron quitarle: la verdad, la escritura a su nombre y, por fin, el valor de cerrar la puerta a quienes nunca la quisieron.",
+      "FIN."
+     ]
+    }
+   ]
+  },
+  {
    "claves": "fantasia princesa dragon sangre reina reino corona magia traicion hermana poder",
    "id": "fantasia-princesa-sangre-dragon",
    "resumen": "Rosalind, princesa sin magia, es traicionada en su coronación por sus tres protectores y su hermana adoptiva. Sus lágrimas activan la piedra mágica y el dragón primordial se arrodilla ante su verdadera reina.",
