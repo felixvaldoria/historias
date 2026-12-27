@@ -2,6 +2,510 @@
  "actualizado": "2026-12-27",
  "historias": [
   {
+   "id": "fantasia-ultima-princesa-vendida-enemigo",
+   "titulo": "La última princesa: la vendieron al enemigo y volvió por su corona",
+   "resumen": "Elara, la última princesa, fue vendida al enemigo como regalo —su propio prometido puso el precio—, sobrevivió a la traición y volvió para recuperar su corona. Los 40 episodios completos, doblados al español, en un solo video.",
+   "tags": [
+    "fantasia",
+    "princesa",
+    "corona",
+    "traicion"
+   ],
+   "claves": "princesa corona reino traicion vendida enemigo fantasia magia",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "s0YcLexEr80"
+    }
+   ],
+   "foco": 65,
+   "nueva": true
+  },
+  {
+   "id": "fantasia-hija-del-mar-lago",
+   "titulo": "La hija del mar: la joven con poder mágico que transformó el lago olvidado",
+   "resumen": "Arthur acoge a Marina, una joven sin familia con un misterioso vínculo con el océano. Su poder revela miles de esturiones blancos en un lago olvidado y descubre su verdadera identidad como hija del mar. Drama completo doblado al español.",
+   "tags": [
+    "fantasia",
+    "magia",
+    "mar",
+    "poder"
+   ],
+   "claves": "hija mar magia poder lago esturiones fantasia sirena",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "dyT1cNsHzq0"
+    }
+   ],
+   "foco": 45,
+   "nueva": true
+  },
+  {
+   "id": "ficcion-arma-otro-mundo",
+   "titulo": "Encontró un arma de otro mundo… y ahora todos quieren matarlo",
+   "resumen": "Eli, un adolescente de Detroit, encuentra entre la chatarra un dispositivo de tecnología de otro mundo; al huir con su hermano, la policía y unos misteriosos soldados futuristas intentan recuperarlo. Película completa de ciencia ficción en español latino.",
+   "tags": [
+    "ficcion",
+    "futuro",
+    "alienigena",
+    "arma"
+   ],
+   "claves": "ciencia ficcion futuro arma alienigena extraterrestre tecnologia robot",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "WtGlBZROG2w"
+    }
+   ],
+   "foco": 55,
+   "nueva": true
+  },
+  {
+   "id": "ficcion-encuentros-oscuridad-luces",
+   "titulo": "Encuentros en la oscuridad: la niña que desapareció y las luces entre los árboles",
+   "resumen": "Maisie, de ocho años, desaparece de su hogar en un pueblo de Pensilvania; un año después unas extrañas luces aparecen en el bosque, los aparatos fallan y una presencia se acerca a la casa. Película completa en español latino.",
+   "tags": [
+    "ficcion",
+    "alienigena",
+    "desaparicion",
+    "suspenso"
+   ],
+   "claves": "alienigena ovni luces desaparicion ciencia ficcion extraterrestre",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "lRuDYV6sWJA"
+    }
+   ],
+   "foco": 30,
+   "nueva": true
+  },
+  {
+   "id": "terror-archai-invocacion",
+   "titulo": "Archai: nunca debió invocarlo para salvar a la niña herida",
+   "resumen": "Zaccaria, un anciano ermitaño apartado del mundo, hace un pacto con fuerzas oscuras para salvar la vida de una niña herida, y el intento se convierte en un enfrentamiento con lo sobrenatural. Película completa de terror en español latino.",
+   "tags": [
+    "terror",
+    "demonio",
+    "pacto",
+    "sobrenatural"
+   ],
+   "claves": "terror demonio pacto invocacion sobrenatural miedo suspenso",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "Q0y-Ri_UQOQ"
+    }
+   ],
+   "foco": 25,
+   "nueva": true
+  },
+  {
+   "id": "terror-casa-fantasma-familia",
+   "titulo": "¡En esta casa vive un fantasma!: la familia que esperaba encontrarse con él",
+   "resumen": "Una familia se muda a un tranquilo vecindario para empezar de nuevo, pero su hogar esconde un secreto: un fantasma habita la casa. Película completa de terror de casa embrujada en español latino.",
+   "tags": [
+    "terror",
+    "fantasma",
+    "casa-embrujada",
+    "familia"
+   ],
+   "claves": "terror fantasma casa embrujada miedo espiritu familia",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "E3LpJRzWY_M"
+    }
+   ],
+   "foco": 40,
+   "nueva": true
+  },
+  {
+   "id": "amor-actor-prohibido-lluvia",
+   "titulo": "Se enamoró del actor prohibido: si la lluvia vuelve",
+   "resumen": "Se enamora de un actor prohibido y su historia de amor se cuenta completa, de principio a fin, en una sola película.",
+   "tags": [
+    "amor",
+    "actor",
+    "prohibido",
+    "romance"
+   ],
+   "claves": "amor prohibido actor romance enamorada lluvia",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "Bw1xOE2FxRA"
+    }
+   ],
+   "foco": 55,
+   "nueva": true
+  },
+  {
+   "id": "amor-sustituta-contrato-ceo",
+   "titulo": "Me casé como sustituta por contrato con un CEO frío… y él solo me consiente",
+   "resumen": "Ocupa el lugar de su hermana en un matrimonio por contrato con un CEO frío que, contra todo pronóstico, termina consintiéndola. Drama completo en español.",
+   "tags": [
+    "amor",
+    "matrimonio-contrato",
+    "ceo",
+    "sustituta"
+   ],
+   "claves": "amor matrimonio contrato ceo sustituta hermana jefe casada",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "_PXyCQ5Z9w0"
+    }
+   ],
+   "foco": 60,
+   "nueva": true
+  },
+  {
+   "id": "venganza-esposo-abandono-chef-elite",
+   "titulo": "Su esposo la abandonó por gorda… sin saber que era una chef de élite",
+   "resumen": "Abandonada por su esposo, reconstruye su vida como chef de élite y él descubre demasiado tarde el talento que despreció. Drama completo de venganza.",
+   "tags": [
+    "venganza",
+    "divorcio",
+    "chef",
+    "humillacion"
+   ],
+   "claves": "venganza divorcio chef esposo abandono humillacion justicia",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "AaBcE89T8mw"
+    }
+   ],
+   "foco": 30,
+   "nueva": true
+  },
+  {
+   "id": "venganza-esposa-echo-heredero",
+   "titulo": "Su esposa lo echó por su amante, sin saber que él era el heredero que buscaba",
+   "resumen": "Echado por su esposa, que se fue con su amante, resulta ser el heredero que ella misma buscaba. Drama completo de venganza y justicia.",
+   "tags": [
+    "venganza",
+    "heredero",
+    "amante",
+    "justicia"
+   ],
+   "claves": "venganza heredero amante esposa traicion justicia herencia",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "zN4u6fD76EU"
+    }
+   ],
+   "foco": 45,
+   "nueva": true
+  },
+  {
+   "id": "millonario-oculto-fortuna-divorcio",
+   "titulo": "Ocultó su fortuna 10 años: al exigirle el divorcio, recuperó la mansión",
+   "resumen": "Tras ocultar su fortuna durante diez años, el divorcio que le exigen termina con él recuperando la mansión. Drama completo de identidad oculta.",
+   "tags": [
+    "millonario",
+    "identidad-secreta",
+    "divorcio",
+    "mansion"
+   ],
+   "claves": "millonario fortuna identidad secreta divorcio mansion rico oculto",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "KzeRDMrbffU"
+    }
+   ],
+   "foco": 70,
+   "nueva": true
+  },
+  {
+   "id": "millonario-heredero-wall-street",
+   "titulo": "Me llamó pobre, sin saber que era el heredero de un imperio en Wall Street",
+   "resumen": "Lo desprecian por pobre sin saber que es el heredero de un imperio en Wall Street. Drama completo doblado al español.",
+   "tags": [
+    "millonario",
+    "heredero",
+    "humillacion",
+    "identidad-secreta"
+   ],
+   "claves": "millonario heredero pobre imperio wall street humillacion rico",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "EOTMSEEuwEs"
+    }
+   ],
+   "foco": 75,
+   "nueva": true
+  },
+  {
+   "id": "suegra-nuera-meseros-hotel",
+   "titulo": "Mi nuera me mandó a comer con los meseros, sin saber que el hotel era mío",
+   "resumen": "Doña Carmen cocinó treinta años en un hotel de Mérida; su nuera la deja en la cocina cuando hay invitados y en la gala la manda con los meseros, sin saber el secreto que guarda desde hace veinte años. Película completa.",
+   "tags": [
+    "suegra",
+    "nuera",
+    "hotel",
+    "secreto"
+   ],
+   "claves": "suegra nuera hotel meseros secreto duena humillacion",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "APTKogyEZco"
+    }
+   ],
+   "foco": 62,
+   "nueva": true
+  },
+  {
+   "id": "suegra-huerto-abuela-banco",
+   "titulo": "Se rieron del huerto de la abuela… y el banco vino a comprarlo",
+   "resumen": "Begoña humilla en el mercado a su suegra Remedios, viuda de 74 años que vende tomates de su huerto, y la presiona para irse a una residencia mientras un banco quiere comprar el huerto. Película completa.",
+   "tags": [
+    "suegra",
+    "abuela",
+    "huerto",
+    "familia"
+   ],
+   "claves": "suegra abuela huerto banco nuera residencia familia",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "5MwMUfdbSyY"
+    }
+   ],
+   "foco": 28,
+   "nueva": true
+  },
+  {
+   "id": "suegra-arrodillarse-duena-hacienda",
+   "titulo": "Su suegra la obligó a arrodillarse, sin saber que la hacienda ya era suya",
+   "resumen": "En plena cena, doña Elvira obliga a su nuera Rosa a recoger un plato de rodillas, sin saber que la hacienda Los Laureles ya es de Rosa. Novela completa en un solo video.",
+   "tags": [
+    "suegra",
+    "nuera",
+    "hacienda",
+    "humillacion"
+   ],
+   "claves": "suegra nuera hacienda arrodillarse duena humillacion venganza",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "UFLUWnfN4PQ"
+    }
+   ],
+   "foco": 55,
+   "nueva": true
+  },
+  {
+   "id": "madre-mansion-criada-propia-casa",
+   "titulo": "Le compró una mansión a su madre… y al volver la encontró de criada en su propia casa",
+   "resumen": "Daniel vuelve sin avisar a la mansión que compró para su madre Isabel y la encuentra de rodillas limpiando el mármol, tratada como criada. Novela completa en un solo video.",
+   "tags": [
+    "madre",
+    "hijo",
+    "mansion",
+    "familia"
+   ],
+   "claves": "madre hijo mansion criada familia nuera humillacion",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "Ae9PXqwBfs4"
+    }
+   ],
+   "foco": 55,
+   "nueva": true
+  },
+  {
+   "id": "madre-hijos-cerraron-puerta-amante",
+   "titulo": "Sus hijos le cerraron la puerta por la amante de su padre",
+   "resumen": "Amparo llega con un regalo a la foto familiar de diciembre y sus hijos le cierran la puerta, habiendo escogido a su padre y su amante; ella intentaba avisarles de una deuda y una firma. Película completa, sin segunda parte.",
+   "tags": [
+    "madre",
+    "hijos",
+    "familia",
+    "traicion"
+   ],
+   "claves": "madre hijos puerta amante padre familia traicion",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "1niGJIlx0Y4"
+    }
+   ],
+   "foco": 18,
+   "nueva": true
+  },
+  {
+   "id": "epoca-telon-madrid-1888",
+   "titulo": "Arrancaron el telón y todo Madrid vio quién cantaba tras la dama falsa",
+   "resumen": "En el Madrid de 1888, el duque César escucha cada crepúsculo una voz soprano tras el telón, atribuida a Lady Cordelia, sin imaginar que es la bibliotecaria Rafaela. Película completa de época.",
+   "tags": [
+    "epoca",
+    "duque",
+    "madrid",
+    "romance"
+   ],
+   "claves": "epoca duque madrid historica cantante telon romance antiguo",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "PhQeeDiljqc"
+    }
+   ],
+   "foco": 50,
+   "nueva": true
+  },
+  {
+   "id": "epoca-marido-estacion-duque",
+   "titulo": "Su marido la dejó en la estación tras la boda… y un duque la encontró",
+   "resumen": "Inés despierta sola en el tren en Atocha, abandonada por su marido con su dinero y la reliquia de su madre, y un cliente discreto del café de la estación resulta ser un duque. Película completa de época.",
+   "tags": [
+    "epoca",
+    "duque",
+    "boda",
+    "abandono"
+   ],
+   "claves": "epoca duque boda estacion abandono historica marido",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "0h2hZoSI49w"
+    }
+   ],
+   "foco": 22,
+   "nueva": true
+  },
+  {
+   "id": "anime-dragon-ball-broly-legendario",
+   "titulo": "Dragon Ball Z: Broly, el guerrero legendario (película completa en español latino)",
+   "resumen": "La primera película de Broly (1993), el saiyajin legendario de Dragon Ball Z, completa y doblada al español latino.",
+   "tags": [
+    "anime",
+    "dragon-ball",
+    "broly",
+    "pelicula"
+   ],
+   "claves": "anime dragon ball broly saiyajin goku pelicula",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "aHoXaqv1-pE"
+    }
+   ],
+   "foco": 75,
+   "nueva": true
+  },
+  {
+   "id": "donghua-invocador-debil-senor-mundos",
+   "titulo": "De invocador débil a señor de los mundos: ejército infinito de goblins",
+   "resumen": "En un futuro de invasiones espaciales lo toman por el invocador más débil; tras reencarnar obtiene un sistema que produce goblins sin límite y construye un ejército gigantesco contra la organización de las Mil Leyes y los falsos dioses. Historia completa.",
+   "tags": [
+    "donghua",
+    "reencarnacion",
+    "sistema",
+    "goblins"
+   ],
+   "claves": "donghua invocador reencarnacion sistema goblins ejercito chino",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "T3Tpg0Nu4oE"
+    }
+   ],
+   "foco": 65,
+   "nueva": true
+  },
+  {
+   "id": "munequitos-mavka-guardiana-bosque",
+   "titulo": "Mavka, guardiana del bosque: película animada completa en español",
+   "resumen": "Película animada familiar de fantasía y aventura sobre Mavka, guardiana del bosque, completa y doblada al español.",
+   "tags": [
+    "munequitos",
+    "animada",
+    "bosque",
+    "familia"
+   ],
+   "claves": "munequitos mavka bosque animada infantil familia pelicula",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "Kzk_PdxZXXE"
+    }
+   ],
+   "foco": 50,
+   "nueva": true
+  },
+  {
+   "id": "justicia-costurera-jueza-camion",
+   "titulo": "Una costurera le dio su asiento a una anciana en el camión… al otro día era la jueza de su caso",
+   "resumen": "Una costurera de Puebla acusada por su patrona de robar la raya le cede el asiento a una anciana en el camión y la defiende; al día siguiente, en el juzgado, la jueza de su caso es esa misma señora. Historia completa.",
+   "tags": [
+    "justicia",
+    "costurera",
+    "jueza",
+    "humillacion"
+   ],
+   "claves": "justicia costurera jueza juzgado anciana humillacion karma",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "uVnZgHrsrVI"
+    }
+   ],
+   "foco": 55,
+   "nueva": true
+  },
+  {
+   "id": "pueblo-caballo-cojo-nieta-campeona",
+   "titulo": "Se burlaron del viejo por comprar un caballo cojo… y su nieta era campeona",
+   "resumen": "En 1886, don Mateo gasta sus ahorros en un caballo cojo que nadie quería y el hacendado jura quitarle el rancho; su nieta Sofía, campeona de tiro montado, y todo el pueblo se unen para salvar Rancho Los Robles. Película completa.",
+   "tags": [
+    "pueblo",
+    "caballo",
+    "rancho",
+    "familia"
+   ],
+   "claves": "pueblo caballo rancho nieta campeona western viejo",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "D8ESlLy1fm8"
+    }
+   ],
+   "foco": 55,
+   "nueva": true
+  },
+  {
    "id": "fantasia-regreso-madre-dragon",
    "titulo": "El regreso de la Madre Dragón: la temporada 1 completa en una película",
    "resumen": "Temporada 1 completa reeditada en una sola película de fantasía épica en español, centrada en el joven dragón Solren y su madre Eira.",
@@ -19,8 +523,7 @@
      "yt": "IFYhyqSqsnk"
     }
    ],
-   "foco": 50,
-   "nueva": true
+   "foco": 50
   },
   {
    "id": "fantasia-pequena-bruja",
@@ -41,7 +544,6 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
    "vistasYT": 1613706,
    "duracionSeg": 5941
   },
@@ -64,7 +566,6 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
    "vistasYT": 13859,
    "duracionSeg": 6981
   },
@@ -87,7 +588,6 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
    "vistasYT": 119960,
    "duracionSeg": 5561
   },
@@ -109,8 +609,7 @@
      "yt": "o0hJ0OEV5Tw"
     }
    ],
-   "foco": 50,
-   "nueva": true
+   "foco": 50
   },
   {
    "id": "terror-turno-nocturno-fantasmas",
@@ -130,8 +629,7 @@
      "yt": "f1Mq0bcdhAs"
     }
    ],
-   "foco": 50,
-   "nueva": true
+   "foco": 50
   },
   {
    "id": "terror-mandy-muneca-maldita",
@@ -151,8 +649,7 @@
      "yt": "urV5m3cLLro"
     }
    ],
-   "foco": 50,
-   "nueva": true
+   "foco": 50
   },
   {
    "id": "amor-casada-hermana-millonario-arruinado",
@@ -172,8 +669,7 @@
      "yt": "LfuHR1ZswN0"
     }
    ],
-   "foco": 50,
-   "nueva": true
+   "foco": 50
   },
   {
    "id": "amor-marea-prohibida-empresario",
@@ -194,8 +690,7 @@
      "yt": "cpfPmG2ICWs"
     }
    ],
-   "foco": 50,
-   "nueva": true
+   "foco": 50
   },
   {
    "id": "venganza-volvi-rico-casa-echo-pobre",
@@ -215,8 +710,7 @@
      "yt": "CldtHnG3DqA"
     }
    ],
-   "foco": 50,
-   "nueva": true
+   "foco": 50
   },
   {
    "id": "venganza-exesposa-nego-tratamiento-hijo",
@@ -236,8 +730,7 @@
      "yt": "pHbSzA48exc"
     }
    ],
-   "foco": 50,
-   "nueva": true
+   "foco": 50
   },
   {
    "id": "venganza-noche-bodas-ex-aliada-enemigo",
@@ -258,8 +751,7 @@
      "yt": "aDCJzdpYnH0"
     }
    ],
-   "foco": 50,
-   "nueva": true
+   "foco": 50
   },
   {
    "id": "millonario-abuelo-fingio-pobre-dueno-empresa",
@@ -280,8 +772,7 @@
      "yt": "rxu1ZSE8FOU"
     }
    ],
-   "foco": 50,
-   "nueva": true
+   "foco": 50
   },
   {
    "id": "millonario-novio-pobre-dueno-empresa",
@@ -301,8 +792,7 @@
      "yt": "DjIb0I4DVb0"
     }
    ],
-   "foco": 50,
-   "nueva": true
+   "foco": 50
   },
   {
    "id": "suegra-humillo-boda-llave-dorada",
@@ -323,8 +813,7 @@
      "yt": "5iUyRGEe50g"
     }
    ],
-   "foco": 50,
-   "nueva": true
+   "foco": 50
   },
   {
    "id": "suegra-trapear-entrevista-fabrica-juguetes",
@@ -345,8 +834,7 @@
      "yt": "PlmGT8jZWGg"
     }
    ],
-   "foco": 50,
-   "nueva": true
+   "foco": 50
   },
   {
    "id": "suegra-nuera-ensalada-restaurante-lujo",
@@ -367,8 +855,7 @@
      "yt": "C13OJ5HFK2Y"
     }
    ],
-   "foco": 50,
-   "nueva": true
+   "foco": 50
   },
   {
    "id": "madre-remodelo-casita-hija-camion",
@@ -390,8 +877,7 @@
      "yt": "kDDVVgAOCos"
     }
    ],
-   "foco": 50,
-   "nueva": true
+   "foco": 50
   },
   {
    "id": "madre-hija-oculto-padre-abuela",
@@ -412,8 +898,7 @@
      "yt": "jv7ujVyzWeg"
     }
    ],
-   "foco": 50,
-   "nueva": true
+   "foco": 50
   },
   {
    "id": "epoca-duque-ciego-casate-tu",
@@ -435,8 +920,7 @@
      "yt": "-QZfB0F0OxA"
     }
    ],
-   "foco": 50,
-   "nueva": true
+   "foco": 50
   },
   {
    "id": "epoca-viuda-falsa-rancho-1901",
@@ -458,8 +942,7 @@
      "yt": "Va9e_2CwP9A"
     }
    ],
-   "foco": 50,
-   "nueva": true
+   "foco": 50
   },
   {
    "id": "anime-failure-frame-completo",
@@ -479,8 +962,7 @@
      "yt": "UP6Ulqg6xMU"
     }
    ],
-   "foco": 50,
-   "nueva": true
+   "foco": 50
   },
   {
    "id": "donghua-genio-imperio-sistema-demoniaco",
@@ -501,8 +983,7 @@
      "yt": "0R1J_nIyS1g"
     }
    ],
-   "foco": 50,
-   "nueva": true
+   "foco": 50
   },
   {
    "id": "munequitos-reino-para-todos-nosotros",
@@ -524,7 +1005,6 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
    "vistasYT": 75187,
    "duracionSeg": 5183
   },
