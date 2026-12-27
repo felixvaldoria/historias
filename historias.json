@@ -1,6 +1,467 @@
 {
- "actualizado": "2026-12-27T05:24:33.855324-04:00",
+ "actualizado": "2026-12-27",
  "historias": [
+  {
+   "id": "crimen-cartel-linea",
+   "titulo": "El Cartel de la Línea: deportado y atrapado por el crimen organizado",
+   "resumen": "Ernesto es deportado a Tijuana y, sin opciones, entra al mundo del cartel mientras su familia lo busca. Película completa de crimen.",
+   "tags": [
+    "crimen",
+    "mafia",
+    "cartel"
+   ],
+   "claves": "crimen mafia cartel narcos sicario policia pelicula",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "fmaZAWVmEBY"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "vistasYT": 3482944,
+   "duracionSeg": 7510
+  },
+  {
+   "id": "crimen-yo-soy-la-patrona",
+   "titulo": "Yo soy la Patrona: la cabeza del cartel",
+   "resumen": "Regina, viuda del capo más buscado, toma el mando de los negocios de su marido y venga a su familia. Película completa.",
+   "tags": [
+    "crimen",
+    "mafia",
+    "venganza"
+   ],
+   "claves": "crimen mafia cartel patrona narcos venganza",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "EIbO3KeL7Bg"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "vistasYT": 10059870,
+   "duracionSeg": 6530
+  },
+  {
+   "id": "crimen-reina-del-cartel",
+   "titulo": "La Reina del Cartel: asume el mando tras la traición",
+   "resumen": "Su marido es asesinado por enemigos y un traidor de confianza; ella asume el mando del cartel. Película completa de narcos.",
+   "tags": [
+    "crimen",
+    "mafia",
+    "venganza"
+   ],
+   "claves": "crimen mafia cartel reina narcos traicion",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "GR3s9sZ8l3s"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "vistasYT": 1220612,
+   "duracionSeg": 4486
+  },
+  {
+   "id": "comedia-se-lo-dije-lucecita",
+   "titulo": "Se lo dije, Lucecita: comedia completa",
+   "resumen": "Comedia mexicana completa para reír en familia.",
+   "tags": [
+    "comedia",
+    "familia"
+   ],
+   "claves": "comedia risa humor familia pelicula",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "O3k8aIvQbIU"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "vistasYT": 13665,
+   "duracionSeg": 5105
+  },
+  {
+   "id": "comedia-todos-cambian-cuerpo",
+   "titulo": "Todos cambian de cuerpo: la familia despierta en cuerpos equivocados",
+   "resumen": "Un deseo de cumpleaños hace que cada miembro de la familia despierte en el cuerpo de otro. Comedia familiar completa.",
+   "tags": [
+    "comedia",
+    "familia",
+    "fantasia"
+   ],
+   "claves": "comedia risa humor familia cambio cuerpo",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "60KsZJtK79U"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "vistasYT": 12062,
+   "duracionSeg": 5733
+  },
+  {
+   "id": "comedia-atletico-san-pancho",
+   "titulo": "Atlético San Pancho: el pueblo recupera la pasión por el fútbol",
+   "resumen": "Un conserje y un grupo de niños forman un equipo para devolverle el orgullo a San Pancho. Comedia familiar completa.",
+   "tags": [
+    "comedia",
+    "familia",
+    "deporte"
+   ],
+   "claves": "comedia risa humor futbol pueblo familia",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "JkG1oiKSvxI"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "vistasYT": 1212241,
+   "duracionSeg": 6147
+  },
+  {
+   "id": "mendigo-almuerzo-millonario",
+   "titulo": "Le dio su almuerzo a un mendigo… y volvió como millonario",
+   "resumen": "Un gesto de bondad con un mendigo cambia su destino al día siguiente. Historia completa.",
+   "tags": [
+    "mendigo",
+    "millonario",
+    "bondad"
+   ],
+   "claves": "mendigo millonario almuerzo bondad pobre",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "f0RT93J2GXI"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "vistasYT": 531,
+   "duracionSeg": 512
+  },
+  {
+   "id": "mendigo-enamoro-millonario",
+   "titulo": "Se enamoró de un mendigo y él resultó ser millonario",
+   "resumen": "Ella lo amó sin saber quién era; el mendigo escondía una fortuna. Película completa en español latino.",
+   "tags": [
+    "mendigo",
+    "millonario",
+    "amor"
+   ],
+   "claves": "mendigo millonario amor disfrazado pobre",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "JEVptzyaRbg"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "vistasYT": 4034320,
+   "duracionSeg": 5587
+  },
+  {
+   "id": "mendigo-casarse-millonario-disfrazado",
+   "titulo": "Su madrastra la obligó a casarse con un mendigo, sin saber que era millonario disfrazado",
+   "resumen": "Lucía es echada de casa y obligada a casarse con el mendigo de la puerta, que llevaba semanas observándolo todo.",
+   "tags": [
+    "mendigo",
+    "millonario",
+    "madrastra"
+   ],
+   "claves": "mendigo millonario disfrazado madrastra casarse",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "xEr8R_iMSCc"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "vistasYT": 35577,
+   "duracionSeg": 923
+  },
+  {
+   "id": "anime-demon-slayer-hinokami-2",
+   "titulo": "Demon Slayer: Las Crónicas de Hinokami 2, película completa en español",
+   "resumen": "Toda la historia en una película: Distrito del Entretenimiento, Aldea de los Herreros y Entrenamiento de los Pilares.",
+   "tags": [
+    "anime",
+    "fantasia",
+    "accion"
+   ],
+   "claves": "anime demon slayer tanjiro nezuko pelicula",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "xTPRovF8xZo"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "vistasYT": 74,
+   "duracionSeg": 5726
+  },
+  {
+   "id": "anime-meta-runner-completo",
+   "titulo": "Meta Runner: juego completo, película en español latino",
+   "resumen": "Tari despierta con amnesia en un mundo donde los videojuegos lo son todo. Las tres temporadas en una película.",
+   "tags": [
+    "anime",
+    "ficcion",
+    "juegos"
+   ],
+   "claves": "anime meta runner tari videojuegos pelicula",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "IfVtVjIXmtI"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "vistasYT": 1636,
+   "duracionSeg": 22947
+  },
+  {
+   "id": "anime-goku-habitacion-tiempo",
+   "titulo": "Goku encerrado en la Habitación del Tiempo: película completa",
+   "resumen": "Goku queda atrapado junto al Gran Sacerdote Daishinkan en una historia alternativa completa en español latino.",
+   "tags": [
+    "anime",
+    "accion",
+    "fantasia"
+   ],
+   "claves": "anime goku dragon ball habitacion tiempo pelicula",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "10e6KOixlkA"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "vistasYT": 923,
+   "duracionSeg": 4305
+  },
+  {
+   "id": "donghua-reencarne-hormiga",
+   "titulo": "¡Reencarné en una hormiga! Sistema de devoración para evolucionar al infinito",
+   "resumen": "Chu Feng renace como una hormiga y devora para evolucionar sin límite. Temporada completa.",
+   "tags": [
+    "donghua",
+    "fantasia",
+    "reencarnacion"
+   ],
+   "claves": "donghua hormiga reencarnacion sistema evolucion",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "ob56fc3Wq98"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "vistasYT": 62826,
+   "duracionSeg": 8992
+  },
+  {
+   "id": "donghua-tribulacion-multiplicador",
+   "titulo": "Falló la tribulación pero despertó el multiplicador máximo: el cultivador de 1.000 años",
+   "resumen": "Tras 1.000 años cultivando, Xu Xiao activa un sistema que multiplica todo lo que regala. Maratón completo.",
+   "tags": [
+    "donghua",
+    "cultivo",
+    "sistema"
+   ],
+   "claves": "donghua cultivo sistema multiplicador cultivador",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "fGidcZ7JH0A"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "vistasYT": 54546,
+   "duracionSeg": 12263
+  },
+  {
+   "id": "donghua-emperatriz-nina",
+   "titulo": "La emperatriz reencarnó como una niña y hasta el emperador del inframundo le teme",
+   "resumen": "Con 3 años y el alma de una cultivadora legendaria, Shen Zijin protege a su familia. Historia completa.",
+   "tags": [
+    "donghua",
+    "reencarnacion",
+    "cultivo"
+   ],
+   "claves": "donghua emperatriz reencarnacion nina cultivo",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "vkcQsB9qilU"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "vistasYT": 10226,
+   "duracionSeg": 53826
+  },
+  {
+   "id": "munequitos-larva-chico-duro",
+   "titulo": "Larva: Chico duro, película completa",
+   "resumen": "Las larvas Red y Yellow en una película completa para niños, en español.",
+   "tags": [
+    "munequitos",
+    "comedia",
+    "infantil"
+   ],
+   "claves": "munequitos larva dibujos ninos pelicula",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "NJId2cG077Y"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "vistasYT": 15305801,
+   "duracionSeg": 2691
+  },
+  {
+   "id": "munequitos-juguetes-olvidados",
+   "titulo": "Los juguetes olvidados: un cuento de Navidad",
+   "resumen": "Cuento navideño animado completo en español latino para toda la familia.",
+   "tags": [
+    "munequitos",
+    "navidad",
+    "familia"
+   ],
+   "claves": "munequitos juguetes navidad cuento ninos",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "PQ_7U9O3jGE"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "vistasYT": 13823,
+   "duracionSeg": 1501
+  },
+  {
+   "id": "munequitos-amelia-cura",
+   "titulo": "Amelia en busca de la cura: película animada completa",
+   "resumen": "Amelia emprende una aventura para encontrar la cura. Película animada completa en español.",
+   "tags": [
+    "munequitos",
+    "aventura",
+    "familia"
+   ],
+   "claves": "munequitos amelia cura aventura animada",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "Rmfk8jO9sEU"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "vistasYT": 29,
+   "duracionSeg": 2017
+  },
+  {
+   "id": "secreto-prometida-humillo-heredero",
+   "titulo": "Su prometida lo humilló por pobre, sin saber que era el heredero billonario",
+   "resumen": "Robin regresa a cumplir su promesa y lo rechazan por pobre; nadie conoce su verdadera identidad. Completa.",
+   "tags": [
+    "secreto",
+    "millonario",
+    "humillacion"
+   ],
+   "claves": "secreto heredero billonario humillado identidad oculta",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "8MdEwxq2rIo"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "vistasYT": 528661,
+   "duracionSeg": 11426
+  },
+  {
+   "id": "secreto-chofer-ceo-millonario",
+   "titulo": "Su novio la dejó… y terminó casada con un chofer que era CEO millonario",
+   "resumen": "Damian finge ser un simple chofer, pero es el heredero multimillonario que su ex admiraba. Drama completo.",
+   "tags": [
+    "secreto",
+    "millonario",
+    "amor"
+   ],
+   "claves": "secreto chofer ceo millonario identidad oculta amor",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "Jl4PVeRY0ac"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "vistasYT": 27335,
+   "duracionSeg": 7595
+  },
+  {
+   "id": "secreto-millonario-amor-pasado-esposa",
+   "titulo": "El millonario buscaba a su amor del pasado… ¡y era su propia esposa!",
+   "resumen": "Matrimonio por contrato, identidad secreta y la mujer que le salvó la vida. Drama completo doblado.",
+   "tags": [
+    "secreto",
+    "millonario",
+    "amor"
+   ],
+   "claves": "secreto millonario esposa amor pasado identidad",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "4fDXqpLnPMk"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "vistasYT": 169038,
+   "duracionSeg": 8842
+  },
   {
    "id": "eroticas-danza-amor",
    "titulo": "Danza de amor: fuego y pasión con el español que no podía olvidar",
@@ -22,7 +483,6 @@
    "foco": 40,
    "vistasYT": 3776,
    "duracionSeg": 7416,
-   "nueva": true,
    "adulto": true
   },
   {
@@ -46,7 +506,6 @@
    "foco": 65,
    "vistasYT": 52956,
    "duracionSeg": 7808,
-   "nueva": true,
    "adulto": true
   },
   {
@@ -70,7 +529,6 @@
    "foco": 50,
    "vistasYT": 22262,
    "duracionSeg": 479,
-   "nueva": true,
    "adulto": true
   },
   {
@@ -94,7 +552,6 @@
    "foco": 35,
    "vistasYT": 11686,
    "duracionSeg": 13071,
-   "nueva": true,
    "adulto": true
   },
   {
@@ -118,7 +575,6 @@
    "foco": 35,
    "vistasYT": 33141,
    "duracionSeg": 12216,
-   "nueva": true,
    "adulto": true
   },
   {
@@ -142,7 +598,6 @@
    "foco": 65,
    "vistasYT": 1481,
    "duracionSeg": 7006,
-   "nueva": true,
    "adulto": true
   },
   {
@@ -166,7 +621,6 @@
    "foco": 45,
    "vistasYT": 7300,
    "duracionSeg": 5884,
-   "nueva": true,
    "adulto": true
   },
   {
@@ -190,7 +644,6 @@
    "foco": 65,
    "vistasYT": 50885,
    "duracionSeg": 13595,
-   "nueva": true,
    "adulto": true
   },
   {
@@ -214,7 +667,6 @@
    "foco": 75,
    "vistasYT": 34147,
    "duracionSeg": 14066,
-   "nueva": true,
    "adulto": true
   },
   {
@@ -238,7 +690,6 @@
    "foco": 50,
    "vistasYT": 4604,
    "duracionSeg": 5118,
-   "nueva": true,
    "adulto": true
   },
   {
@@ -262,7 +713,6 @@
    "foco": 55,
    "vistasYT": 1360,
    "duracionSeg": 6930,
-   "nueva": true,
    "adulto": true
   },
   {
@@ -286,7 +736,6 @@
    "foco": 25,
    "vistasYT": 7646,
    "duracionSeg": 11841,
-   "nueva": true,
    "adulto": true
   },
   {
@@ -310,7 +759,6 @@
    "foco": 35,
    "vistasYT": 3766,
    "duracionSeg": 3381,
-   "nueva": true,
    "adulto": true
   },
   {
@@ -334,7 +782,6 @@
    "foco": 60,
    "vistasYT": 8855,
    "duracionSeg": 8703,
-   "nueva": true,
    "adulto": true
   },
   {
@@ -358,7 +805,6 @@
    "foco": 75,
    "vistasYT": 17055,
    "duracionSeg": 9957,
-   "nueva": true,
    "adulto": true
   },
   {
@@ -382,7 +828,6 @@
    "foco": 70,
    "vistasYT": 38757,
    "duracionSeg": 7687,
-   "nueva": true,
    "adulto": true
   },
   {
@@ -406,7 +851,6 @@
    "foco": 60,
    "vistasYT": 24235,
    "duracionSeg": 8852,
-   "nueva": true,
    "adulto": true
   },
   {
@@ -430,7 +874,6 @@
    "foco": 45,
    "vistasYT": 534806,
    "duracionSeg": 6142,
-   "nueva": true,
    "adulto": true
   },
   {
@@ -454,7 +897,6 @@
    "foco": 35,
    "vistasYT": 35212,
    "duracionSeg": 4056,
-   "nueva": true,
    "adulto": true
   },
   {
@@ -478,7 +920,6 @@
    "foco": 35,
    "vistasYT": 118823,
    "duracionSeg": 6842,
-   "nueva": true,
    "adulto": true
   },
   {
@@ -502,7 +943,6 @@
    "foco": 70,
    "vistasYT": 143,
    "duracionSeg": 2792,
-   "nueva": true,
    "adulto": true
   },
   {
@@ -526,7 +966,6 @@
    "foco": 55,
    "vistasYT": 106316,
    "duracionSeg": 7021,
-   "nueva": true,
    "adulto": true
   },
   {
@@ -550,7 +989,6 @@
    "foco": 70,
    "vistasYT": 701,
    "duracionSeg": 3883,
-   "nueva": true,
    "adulto": true
   },
   {
@@ -574,7 +1012,6 @@
    "foco": 30,
    "vistasYT": 12629,
    "duracionSeg": 11305,
-   "nueva": true,
    "adulto": true
   },
   {
@@ -598,7 +1035,6 @@
    "foco": 40,
    "vistasYT": 24730,
    "duracionSeg": 13779,
-   "nueva": true,
    "adulto": true
   },
   {
@@ -622,7 +1058,6 @@
    "foco": 75,
    "vistasYT": 21584,
    "duracionSeg": 1834,
-   "nueva": true,
    "adulto": true
   },
   {
@@ -646,7 +1081,6 @@
    "foco": 35,
    "vistasYT": 2227,
    "duracionSeg": 8233,
-   "nueva": true,
    "adulto": true
   },
   {
