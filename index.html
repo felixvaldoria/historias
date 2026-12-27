@@ -557,6 +557,41 @@ body.claro .youtubeNota{color:#666}
 .redesNota{color:#aaa;font-size:12.5px;line-height:1.5;margin:8px 2px 0;text-align:center}
 body.claro .redesNota{color:#666}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+/* PC / pantallas anchas (muchas visitas entran desde computadora):
+   el reel no se estira a todo el monitor —eso recortaba y borroneaba
+   la portada vertical—. Va en una columna central tipo teléfono,
+   como TikTok/Reels en web, con fondo oscuro a los lados.
+   Categorías y cuadritos sí aprovechan el ancho. El móvil no cambia. */
+@media (min-width:900px){
+  :root{--col:min(560px,56.25dvh)}
+  body{background:radial-gradient(90% 90% at 50% 0%,#3a1f28 0%,#141416 55%,#000 100%)}
+  #feed{width:var(--col);margin:0 auto;box-shadow:0 0 70px rgba(0,0,0,.75)}
+  .barra{left:50%;right:auto;width:var(--col);transform:translateX(-50%)}
+  body.interfaz-oculta .barra{transform:translateX(-50%) translateY(-14px)}
+  .reel .video-fondo iframe{width:max(var(--col),177.78dvh)}
+  .reel .video-fondo.vertical iframe{width:max(var(--col),56.25dvh);height:max(100dvh,177.78vw)}
+  #avisoPedido{left:50%!important;right:auto!important;width:min(520px,92vw);transform:translateX(-50%)}
+  /* Categorías / Mi lista: ancho de PC, tarjetas 4 por fila */
+  #panelBuscar .hoja{max-width:1020px;margin:0 auto;width:100%}
+  .tarjetasCat{grid-template-columns:repeat(4,1fr)}
+  #cuadricula{grid-auto-rows:calc((min(100vw,1020px) - 116px)/6*1.5)}
+  .barraInferior{left:50%;right:auto;width:min(1020px,100%);transform:translateX(-50%)}
+  /* Paneles (perfil, pedir, compartir): hoja centrada, no de borde a borde */
+  .panel .hoja{left:50%;right:auto;width:min(560px,100%);transform:translateX(-50%)}
+  #panelBuscar .hoja{left:0;right:0;transform:none}
+  .pestanas button:hover,.lateral button:hover{filter:brightness(1.18)}
+}
+/* Marca y ayuda a los lados del reel solo si sobra pantalla */
+@media (min-width:1180px){
+  body::before{content:"NovelaYa\A Historias completas\A gratis · sin monedas";
+    white-space:pre-line;position:fixed;left:48px;top:50%;transform:translateY(-50%);
+    z-index:1;pointer-events:none;font-size:34px;font-weight:850;line-height:1.3;color:#fff;
+    text-shadow:0 2px 18px rgba(0,0,0,.6)}
+  body::after{content:"Desliza con la rueda\A o usa las flechas ↓ ↑";
+    white-space:pre-line;position:fixed;right:48px;top:50%;transform:translateY(-50%);
+    z-index:1;pointer-events:none;text-align:right;font-size:16px;font-weight:650;
+    line-height:1.6;color:rgba(255,255,255,.75)}
+}
 </style>
 </head>
 <body>
@@ -2093,6 +2128,20 @@ fetch('historias.json?v=15',{cache:'no-cache'}).then(r=>r.json()).then(d=>{
   /* La historia compartida ya quedó primera con todo el catálogo detrás:
      el feed arranca arriba, sin scrollIntoView que descuadre la página */
   $('#feed').scrollTop=0;
+});
+</script>
+<script>
+/* PC: flechas ↓ ↑ (y AvPág/RePág) cambian de historia, como deslizar.
+   No actúa escribiendo ni con un panel/reproductor abierto. */
+document.addEventListener('keydown',e=>{
+  if(!['ArrowDown','ArrowUp','PageDown','PageUp'].includes(e.key))return;
+  const t=e.target;
+  if(t&&(t.tagName==='INPUT'||t.tagName==='TEXTAREA'||t.tagName==='SELECT'||t.isContentEditable))return;
+  if(document.querySelector('.panel.abierto,.reproductor.abierto'))return;
+  const feed=document.querySelector('#feed');if(!feed)return;
+  e.preventDefault();
+  const dir=(e.key==='ArrowDown'||e.key==='PageDown')?1:-1;
+  feed.scrollBy({top:dir*feed.clientHeight,behavior:'smooth'});
 });
 </script>
 <script>
