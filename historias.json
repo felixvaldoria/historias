@@ -2,6 +2,534 @@
  "actualizado": "2026-12-28",
  "historias": [
   {
+   "id": "fantasia-el-ultimo-dragon-desperto-tras-miles-de-anos-para-s",
+   "titulo": "El último dragón despertó tras miles de años para salvar el reino de Elden",
+   "resumen": "En el reino de Elden, los Garrak destruyen pueblos; el joven Edrik descubre en una caverna a Tharok, un dragón ancestral dormido durante miles de años. Historia completa.",
+   "tags": [
+    "fantasia",
+    "dragon",
+    "reino",
+    "magia"
+   ],
+   "claves": "dragon ultimo dragon tharok reino elden caballero medieval magia bestia ancestral despertar",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "CDlxamDJGbs"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "duracionSeg": 1355
+  },
+  {
+   "id": "fantasia-creian-que-todos-los-dragones-habian-muerto-hasta-q",
+   "titulo": "Creían que todos los dragones habían muerto… hasta que un caballero buscó al último",
+   "resumen": "Años después de perderse la guerra, un caballero solitario forma un ejército contra el señor demonio Abaddon; una visión revela que un dragón aún vive y parte a buscarlo con su escudero. Historia completa.",
+   "tags": [
+    "fantasia",
+    "dragon",
+    "caballero",
+    "reino"
+   ],
+   "claves": "dragon knight caballero ultimo dragon demonio abaddon reino medieval magia escudero",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "px39RARnxMQ"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "duracionSeg": 5901
+  },
+  {
+   "id": "ficcion-un-cazador-alienigena-invadio-su-nave-y-la-caceria-e",
+   "titulo": "Un cazador alienígena invadió su nave y la cacería empezó sin oxígeno",
+   "resumen": "Una nave en misión espacial es invadida por un cazador alienígena con armadura y tentáculos; los supervivientes deben detenerlo antes de quedarse sin oxígeno. Historia completa doblada.",
+   "tags": [
+    "ficcion",
+    "espacio",
+    "alienigena",
+    "supervivencia"
+   ],
+   "claves": "alienigena extraterrestre nave espacial cazador espacio invasion supervivencia futuro",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "I4iW7s_wuII"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "duracionSeg": 5117
+  },
+  {
+   "id": "ficcion-encontraron-una-nave-antigua-en-la-luna-y-despertaro",
+   "titulo": "Encontraron una nave antigua en la Luna… y despertaron máquinas que no debían tocar",
+   "resumen": "Una joven científica llega a la Luna y descubre vestigios de una civilización y criaturas robóticas ocultas en una nave antigua. Historia completa.",
+   "tags": [
+    "ficcion",
+    "espacio",
+    "robots",
+    "futuro"
+   ],
+   "claves": "nave espacial luna robot criaturas roboticas cientifica extraterrestre futuro humanidad",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "nXasyHLceIg"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "duracionSeg": 5123
+  },
+  {
+   "id": "terror-hicieron-un-ritual-en-la-casa-y-algo-empezo-a-poseerl",
+   "titulo": "Hicieron un ritual en la casa… y algo empezó a poseerlos",
+   "resumen": "Tras un misterioso ritual en una casa ocurren hechos inexplicables ligados a un espíritu que posee y perturba a los habitantes. Historia completa.",
+   "tags": [
+    "terror",
+    "casa-embrujada",
+    "posesion",
+    "suspenso"
+   ],
+   "claves": "invocacion ritual casa embrujada posesion espiritu ocultismo miedo suspenso fantasma",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "ZduOBQF74VU"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "duracionSeg": 5952
+  },
+  {
+   "id": "terror-vieron-un-ritual-que-no-debian-ver-y-pasaron-de-presa",
+   "titulo": "Vieron un ritual que no debían ver… y pasaron de presas a cazadoras",
+   "resumen": "Dos universitarias de viaje en Italia tropiezan con un antiguo ritual; marcadas como víctimas, tendrán que aprender a cazar antes de que la oscuridad las reclame. Historia completa.",
+   "tags": [
+    "terror",
+    "ritual",
+    "demonio",
+    "suspenso"
+   ],
+   "claves": "diablo ritual sacrificio posesion italia universitarias miedo sobrenatural demonio",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "Xqk7FtNAVGM"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "duracionSeg": 4770
+  },
+  {
+   "id": "amor-la-casaron-como-burla-con-un-peon-pero-en-la-noche-de-b",
+   "titulo": "La casaron como burla con un peón, pero en la noche de bodas ella habló primero",
+   "resumen": "En una hacienda casan por burla a un peón con la prima que llevaba doce años sin hablar; él le promete respeto y ella, esa misma noche, le revela un secreto. Historia completa.",
+   "tags": [
+    "amor",
+    "matrimonio-contrato",
+    "hacienda",
+    "secreto"
+   ],
+   "claves": "amor novia muda matrimonio arreglado boda hacienda peon heredera secreto noche de bodas romance",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "0ymnQcDcHjk"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "duracionSeg": 2812
+  },
+  {
+   "id": "amor-el-duque-juro-no-tocar-a-su-esposa-mendiga-durante-100",
+   "titulo": "El duque juró no tocar a su esposa mendiga durante 100 noches y acabó rendido",
+   "resumen": "Segovia, 1858: abandonado en el altar, el duque Leandro se casa con Violeta, humilde costurera, con el acuerdo de 100 noches sin tocarse. El matrimonio de conveniencia se vuelve amor. Historia completa.",
+   "tags": [
+    "amor",
+    "epoca",
+    "matrimonio-contrato",
+    "duque"
+   ],
+   "claves": "amor duque mendiga costurera matrimonio conveniencia cien noches epoca nobleza herencia romance",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "P_f-NmjMKbI"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "duracionSeg": 1830
+  },
+  {
+   "id": "venganza-su-esposa-tenia-un-telefono-escondido-y-su-venganza",
+   "titulo": "Su esposa tenía un teléfono escondido y su venganza llegó el día de su cumpleaños",
+   "resumen": "Daniel encuentra en la guantera un teléfono escondido con un solo contacto, contrata un investigador y prepara su respuesta para el cumpleaños de ella, frente a toda la familia. Historia completa.",
+   "tags": [
+    "venganza",
+    "traicion",
+    "esposo",
+    "justicia"
+   ],
+   "claves": "venganza esposa infiel telefono escondido guantera investigador cumpleanos traicion justicia",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "07xryBeDSlE"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "duracionSeg": 2665
+  },
+  {
+   "id": "venganza-la-maestra-humillo-al-nino-por-decir-que-su-papa-er",
+   "titulo": "La maestra humilló al niño por decir que su papá era general, hasta que él llegó de uniforme",
+   "resumen": "Una profesora humilla a Micah frente a la clase por decir que su padre es general, sin imaginar que el padre está a punto de entrar por la puerta. Historia completa.",
+   "tags": [
+    "venganza",
+    "humillacion",
+    "justicia",
+    "familia"
+   ],
+   "claves": "venganza humillacion maestra nino padre general uniforme escuela justicia dignidad",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "IDRWbZTfhX4"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "duracionSeg": 1488
+  },
+  {
+   "id": "millonario-todos-despreciaban-al-hijo-de-la-sirvienta-pero-e",
+   "titulo": "Todos despreciaban al hijo de la sirvienta, pero era el único heredero del multimillonario",
+   "resumen": "María Elena y su hijo Daniel viven a la sombra de una familia multimillonaria que los desprecia; al morir el patriarca, el testamento destapa un secreto de diecinueve años. Historia completa.",
+   "tags": [
+    "millonario",
+    "herencia",
+    "secreto",
+    "humillacion"
+   ],
+   "claves": "millonario hijo sirvienta empleada heredero testamento secreto identidad familia justicia",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "UttvfAtifxA"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "duracionSeg": 1800
+  },
+  {
+   "id": "millonario-lo-humillo-en-el-altar-por-repartidor-sin-saber-q",
+   "titulo": "Lo humilló en el altar por repartidor sin saber que era el dueño del hotel de lujo",
+   "resumen": "Ella se niega a casarse con un simple repartidor y lo humilla en el altar, sin imaginar que Mateo es el verdadero dueño del hotel de lujo. Historia completa.",
+   "tags": [
+    "millonario",
+    "identidad-secreta",
+    "humillacion",
+    "amor"
+   ],
+   "claves": "millonario repartidor dueno hotel identidad secreta humillacion altar boda orgullo karma",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "_qpQiqHakpk"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "duracionSeg": 2806
+  },
+  {
+   "id": "suegra-su-nuera-la-presento-como-la-criada-en-su-propia-casa",
+   "titulo": "Su nuera la presentó como la criada en su propia casa y esa noche los echó",
+   "resumen": "Elena acoge a su hijo y su nuera, que se quedan casi un año tratándola como sirvienta; en una cena la presentan como «la señora que nos ayuda» y Elena pone límites. Historia completa.",
+   "tags": [
+    "suegra",
+    "humillacion",
+    "familia",
+    "justicia"
+   ],
+   "claves": "suegra nuera criada sirvienta empleada hijo casa delantal cena jefa respeto dignidad",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "FT3Olq6DPzw"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "duracionSeg": 1588
+  },
+  {
+   "id": "suegra-a-los-74-su-nuera-le-dejo-la-lista-de-tareas-y-este-a",
+   "titulo": "A los 74 su nuera le dejó la lista de tareas y este Año Nuevo no cocinó para nadie",
+   "resumen": "Esperanza, de 74 años, encuentra una lista de tareas que no escribió y su nuera le dice «para eso estás»; por primera vez dice que no y pone reglas nuevas. Historia completa.",
+   "tags": [
+    "suegra",
+    "familia",
+    "humillacion",
+    "justicia"
+   ],
+   "claves": "suegra nuera abuela ano nuevo cocinar nietos lista tareas dignidad limites familia",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "nWJBXWEm74k"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "duracionSeg": 1848
+  },
+  {
+   "id": "madre-volvio-tras-nueve-anos-con-la-casa-pagada-y-su-madre-d",
+   "titulo": "Volvió tras nueve años con la casa pagada y su madre dormía en la terminal",
+   "resumen": "Celia regresa tras nueve años trabajando fuera con las llaves de la casa que pagó para su madre, y la encuentra vendiendo chicles y durmiendo en la terminal. Historia completa.",
+   "tags": [
+    "madre",
+    "familia",
+    "secreto",
+    "justicia"
+   ],
+   "claves": "madre hija regreso nueve anos casa pagada terminal abandono reencuentro familia sacrificio",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "PPVL6maNMfw"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "duracionSeg": 3053
+  },
+  {
+   "id": "madre-sus-hijos-la-abandonaron-en-un-asilo-y-heredo-20-millo",
+   "titulo": "Sus hijos la abandonaron en un asilo y heredó 20 millones sin que lo supieran",
+   "resumen": "Doña Aurora es abandonada en un asilo por sus hijos, que la consideran una carga; recibe una herencia inesperada de 20 millones y descubre sus verdaderas intenciones. Historia completa.",
+   "tags": [
+    "madre",
+    "herencia",
+    "familia",
+    "justicia"
+   ],
+   "claves": "madre hijos ingratos asilo abandono herencia millones abuela familia perdon justicia",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "Hj595cFab7g"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "duracionSeg": 792
+  },
+  {
+   "id": "epoca-el-duque-huyo-de-su-cena-de-compromiso-sin-saber-que-s",
+   "titulo": "El duque huyó de su cena de compromiso sin saber que su futura esposa estaba detrás",
+   "resumen": "El duque Ambrose, arruinado en secreto, se refugia en una posada y escucha que su futura esposa Cecily tampoco tiene una moneda; dos mentiras se convierten en amor. Historia completa de época.",
+   "tags": [
+    "epoca",
+    "amor",
+    "secreto",
+    "familia"
+   ],
+   "claves": "epoca duque duquesa compromiso posada arruinado novia pobre romance historico amor",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "mwwJGjBcQ6w"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "duracionSeg": 3983
+  },
+  {
+   "id": "epoca-su-esposo-el-duque-la-desprecio-8-anos-hasta-verla-fel",
+   "titulo": "Su esposo el duque la despreció 8 años hasta verla feliz sin él",
+   "resumen": "Rosamond, ignorada ocho años por el duque Thaddeus en la Inglaterra de la Regencia, deja de rogar amor y abandona la mansión para rehacer su vida. Historia completa de época.",
+   "tags": [
+    "epoca",
+    "amor",
+    "venganza",
+    "familia"
+   ],
+   "claves": "epoca duquesa duque regencia inglaterra desprecio abandono dignidad amor historico",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "mJ40Nk6AkvQ"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "duracionSeg": 2143
+  },
+  {
+   "id": "anime-street-fighter-alpha-pelicula-completa-doblada",
+   "titulo": "Street Fighter Alpha: película completa doblada",
+   "resumen": "Ryu es poseído por el Satsui no Hado y Ken y Chun-Li intentan rescatarlo mientras Shadaloo lo busca. Película anime completa doblada al español.",
+   "tags": [
+    "anime",
+    "accion",
+    "artes-marciales",
+    "pelicula"
+   ],
+   "claves": "street fighter ryu ken chun-li pelea lucha artes marciales torneo shadaloo",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "IqFTxMiyYkI"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "duracionSeg": 5607
+  },
+  {
+   "id": "donghua-reencarno-en-una-bicicleta-y-termino-siendo-un-tanqu",
+   "titulo": "Reencarnó en una bicicleta y terminó siendo un tanque",
+   "resumen": "Li Caiyi despierta convertido en bicicleta en un apocalipsis zombi, vinculado a una superviviente letal; evoluciona hasta vehículo de guerra. Donghua completo en español.",
+   "tags": [
+    "donghua",
+    "reencarnacion",
+    "sistema",
+    "apocalipsis"
+   ],
+   "claves": "bicicleta tanque zombis apocalipsis evolucion sistema reencarno vehiculo supervivencia",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "TmZfngyWZo8"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "duracionSeg": 9190
+  },
+  {
+   "id": "munequitos-el-grinch-2018-pelicula-completa-en-espanol-latin",
+   "titulo": "El Grinch (2018): película completa en español latino",
+   "resumen": "El Grinch gruñón intenta robar la Navidad de Villa Quién y descubre el valor de la amistad y la generosidad. Película animada completa en español latino.",
+   "tags": [
+    "munequitos",
+    "navidad",
+    "comedia",
+    "familia"
+   ],
+   "claves": "grinch navidad villa quien santa regalos verde pelicula infantil dibujos",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "SUmI7PCZV_A"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "duracionSeg": 6321
+  },
+  {
+   "id": "familia-su-hermanastro-seco-el-vinedo-y-la-culpo-de-sus-deud",
+   "titulo": "Su hermanastro secó el viñedo y la culpó de sus deudas… hasta que abrió la torre de la campana",
+   "resumen": "En La Rioja, Álvaro culpa a su hermanastra Nuria de deudas ajenas y desvía el agua del viñedo familiar; una nota de su madre la lleva a la escritura escondida. Historia completa.",
+   "tags": [
+    "familia",
+    "herencia",
+    "traicion",
+    "justicia"
+   ],
+   "claves": "vinedo hermanastro deudas campana escritura agua herencia traicion maestra",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "fce3vlri7vI"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "duracionSeg": 1509
+  },
+  {
+   "id": "pueblo-el-ranchero-pago-la-compra-de-la-viuda-y-era-el-dueno",
+   "titulo": "El ranchero pagó la compra de la viuda… y era el dueño de la finca",
+   "resumen": "En un pueblo de Teruel, Isidro paga la compra navideña de doña Milagros, despedida injustamente de la finca; él es el dueño verdadero e investiga el abuso del capataz. Historia completa.",
+   "tags": [
+    "pueblo",
+    "viuda",
+    "justicia",
+    "navidad"
+   ],
+   "claves": "ranchero viuda anciana pueblo finca capataz injusticia navidad comida",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "XXgj4lOjOSI"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "duracionSeg": 2014
+  },
+  {
+   "id": "justicia-le-daban-las-sobras-y-descubrio-que-era-duena-de-la",
+   "titulo": "Le daban las sobras y descubrió que era dueña de la hacienda",
+   "resumen": "Marisol, cocinera humillada en la hacienda San Gabriel, descubre un documento oculto que le da derecho a casa, 12 hectáreas y parte de las ganancias. Historia completa.",
+   "tags": [
+    "justicia",
+    "herencia",
+    "hacienda",
+    "secreto"
+   ],
+   "claves": "sobras cocinera hacienda duena herencia documento secreto humillacion justicia",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "0fAqSRopok0"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "duracionSeg": 5837
+  },
+  {
    "id": "suegra-su-nuera-la-humillo-en-su-propia-casa-sin-saber-quie",
    "titulo": "Su nuera la humilló en su propia casa sin saber quién tenía el control",
    "resumen": "Esperanza acoge a su hijo Eduardo y a su nuera Luciana, que la humilla y la manda a comer con los perros, sin saber que la viuda había protegido legalmente su casa mediante una fundación. Historia completa.",
@@ -20,7 +548,7 @@
     }
    ],
    "foco": 30,
-   "nueva": true,
+   "nueva": false,
    "duracionSeg": 5384,
    "vistasYT": 73332
   },
@@ -43,7 +571,7 @@
     }
    ],
    "foco": 68,
-   "nueva": true,
+   "nueva": false,
    "duracionSeg": 7200,
    "vistasYT": 170043
   },
@@ -66,7 +594,7 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
+   "nueva": false,
    "duracionSeg": 4347,
    "vistasYT": 2467769
   },
@@ -89,7 +617,7 @@
     }
    ],
    "foco": 55,
-   "nueva": true,
+   "nueva": false,
    "duracionSeg": 5188,
    "vistasYT": 585376
   },
@@ -112,7 +640,7 @@
     }
    ],
    "foco": 72,
-   "nueva": true,
+   "nueva": false,
    "duracionSeg": 4803,
    "vistasYT": 554594
   },
@@ -135,7 +663,7 @@
     }
    ],
    "foco": 72,
-   "nueva": true,
+   "nueva": false,
    "duracionSeg": 4087,
    "vistasYT": 14449
   },
@@ -158,7 +686,7 @@
     }
    ],
    "foco": 45,
-   "nueva": true,
+   "nueva": false,
    "duracionSeg": 1943,
    "vistasYT": 100890
   },
@@ -181,7 +709,7 @@
     }
    ],
    "foco": 48,
-   "nueva": true,
+   "nueva": false,
    "duracionSeg": 2493,
    "vistasYT": 88213
   },
@@ -204,7 +732,7 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
+   "nueva": false,
    "duracionSeg": 4620,
    "vistasYT": 23361
   },
@@ -227,7 +755,7 @@
     }
    ],
    "foco": 34,
-   "nueva": true,
+   "nueva": false,
    "duracionSeg": 7527,
    "vistasYT": 13027
   },
@@ -250,7 +778,7 @@
     }
    ],
    "foco": 30,
-   "nueva": true,
+   "nueva": false,
    "duracionSeg": 6096,
    "vistasYT": 654482
   },
@@ -273,7 +801,7 @@
     }
    ],
    "foco": 22,
-   "nueva": true,
+   "nueva": false,
    "duracionSeg": 6686,
    "vistasYT": 12633
   },
@@ -296,7 +824,7 @@
     }
    ],
    "foco": 58,
-   "nueva": true,
+   "nueva": false,
    "duracionSeg": 4698,
    "vistasYT": 3568531
   },
@@ -319,7 +847,7 @@
     }
    ],
    "foco": 28,
-   "nueva": true,
+   "nueva": false,
    "duracionSeg": 6231,
    "vistasYT": 430402
   },
@@ -342,7 +870,7 @@
     }
    ],
    "foco": 55,
-   "nueva": true,
+   "nueva": false,
    "duracionSeg": 5409,
    "vistasYT": 858758
   },
@@ -365,7 +893,7 @@
     }
    ],
    "foco": 55,
-   "nueva": true,
+   "nueva": false,
    "duracionSeg": 3906,
    "vistasYT": 11484
   },
@@ -388,7 +916,7 @@
     }
    ],
    "foco": 42,
-   "nueva": true,
+   "nueva": false,
    "duracionSeg": 2614,
    "vistasYT": 290969
   },
@@ -411,7 +939,7 @@
     }
    ],
    "foco": 38,
-   "nueva": true,
+   "nueva": false,
    "duracionSeg": 3909,
    "vistasYT": 18604
   },
@@ -434,7 +962,7 @@
     }
    ],
    "foco": 84,
-   "nueva": true,
+   "nueva": false,
    "duracionSeg": 4193,
    "vistasYT": 6468
   },
@@ -457,7 +985,7 @@
     }
    ],
    "foco": 32,
-   "nueva": true,
+   "nueva": false,
    "duracionSeg": 7340,
    "vistasYT": 1598
   },
@@ -480,7 +1008,7 @@
     }
    ],
    "foco": 24,
-   "nueva": true,
+   "nueva": false,
    "duracionSeg": 4218,
    "vistasYT": 23014
   },
@@ -503,7 +1031,7 @@
     }
    ],
    "foco": 92,
-   "nueva": true,
+   "nueva": false,
    "duracionSeg": 2663,
    "vistasYT": 1109
   },
@@ -526,7 +1054,7 @@
     }
    ],
    "foco": 78,
-   "nueva": true,
+   "nueva": false,
    "duracionSeg": 5142,
    "vistasYT": 573196
   },
@@ -548,7 +1076,7 @@
     }
    ],
    "foco": 72,
-   "nueva": true,
+   "nueva": false,
    "duracionSeg": 5118,
    "vistasYT": 6963204
   },
