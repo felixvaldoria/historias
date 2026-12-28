@@ -3714,4 +3714,34 @@
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://felixvaldoria.github.io/historias/?leer=leer-herencia-cura-testamento</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://felixvaldoria.github.io/historias/?leer=leer-familia-plato-vacio</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://felixvaldoria.github.io/historias/?leer=leer-amor-carta-tren</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://felixvaldoria.github.io/historias/?leer=leer-venganza-divorcio-riendo</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://felixvaldoria.github.io/historias/?leer=leer-fantasia-luna-alfa</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://felixvaldoria.github.io/historias/?leer=leer-terror-casa-espejos</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
 </urlset>

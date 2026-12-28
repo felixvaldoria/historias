@@ -24,6 +24,12 @@ historias = datos["historias"]
 actualizado = str(datos.get("actualizado", ""))[:10]
 publicas = [h for h in historias
             if not h.get("adulto") and (h.get("tags") or [""])[0] != "eroticas"]
+# Para leer: lecturas originales públicas (las eróticas 18+ quedan fuera)
+try:
+    lecturas = [l for l in json.loads((RAIZ / "lecturas.json").read_text(encoding="utf-8"))["lecturas"]
+                if not l.get("adulto") and l.get("categoria") != "eroticas"]
+except Exception:
+    lecturas = []
 
 # --- robots.txt -------------------------------------------------------
 (RAIZ / "robots.txt").write_text(
@@ -50,6 +56,11 @@ for h in publicas:
     if actualizado:
         lineas.append(f"    <lastmod>{actualizado}</lastmod>")
     lineas += ["    <changefreq>weekly</changefreq>",
+               "    <priority>0.7</priority>", "  </url>"]
+for l in lecturas:
+    loc = html.escape(f"{BASE}?leer={quote(l['id'])}", quote=True)
+    lineas += ["  <url>", f"    <loc>{loc}</loc>",
+               "    <changefreq>weekly</changefreq>",
                "    <priority>0.7</priority>", "  </url>"]
 lineas.append("</urlset>")
 (RAIZ / "sitemap.xml").write_text("\n".join(lineas) + "\n", encoding="utf-8")
@@ -88,6 +99,9 @@ bloque_datos = ('<script type="application/ld+json">\n'
 items = "\n".join(
     f'<li><a href="?ver={quote(h["id"])}">{html.escape(h["titulo"])}</a></li>'
     for h in publicas)
+items += "\n" + "\n".join(
+    f'<li><a href="?leer={quote(l["id"])}">{html.escape(l["titulo"])} (para leer)</a></li>'
+    for l in lecturas)
 bloque_catalogo = f"""<noscript>
 <section>
 <h1>NovelaYa — Historias completas en español, gratis y sin monedas</h1>
