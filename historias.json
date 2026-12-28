@@ -1,6 +1,559 @@
 {
- "actualizado": "2026-12-27",
+ "actualizado": "2026-12-28",
  "historias": [
+  {
+   "id": "suegra-tiro-a-la-basura-el-sueter-que-tejio-su-suegra-sin-s",
+   "titulo": "Tiró a la basura el suéter que tejió su suegra sin saber qué escondía",
+   "resumen": "En Nochebuena, Lorena tira el suéter que le tejió su suegra Consuelo, sin saber que en un bolsillo escondía la salvación frente a la deuda de la hipoteca.",
+   "tags": [
+    "suegra",
+    "nuera",
+    "navidad",
+    "familia"
+   ],
+   "claves": "suegra nuera sueter tejido nochebuena navidad hipoteca deuda secreto familia perdon",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "prkETPMP_Dk"
+    }
+   ],
+   "foco": 18,
+   "nueva": true,
+   "duracionSeg": 8325,
+   "vistasYT": 29213
+  },
+  {
+   "id": "madre-la-madre-soltera-no-podia-comprar-la-muneca-y-un-des",
+   "titulo": "La madre soltera no podía comprar la muñeca y un desconocido la oyó",
+   "resumen": "Araceli, panadera y madre soltera, mira la muñeca que su hija desea en el aparador sabiendo que no puede pagarla, hasta que un desconocido escucha su susurro y entra en sus vidas.",
+   "tags": [
+    "madre",
+    "hija",
+    "familia",
+    "navidad"
+   ],
+   "claves": "madre soltera hija muneca panadera desconocido familia navidad amor",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "NsT8gqSfhlI"
+    }
+   ],
+   "foco": 55,
+   "nueva": true,
+   "duracionSeg": 2803,
+   "vistasYT": 319911
+  },
+  {
+   "id": "terror-libero-a-un-demonio-del-amuleto-y-empezo-a-poseer-a",
+   "titulo": "Liberó a un demonio del amuleto y empezó a poseer a los suyos",
+   "resumen": "Una joven libera un espíritu demoníaco atrapado en un amuleto y, cuando empieza a poseer a quienes la rodean, debe encontrar la manera de encerrarlo de nuevo.",
+   "tags": [
+    "terror",
+    "demonio",
+    "posesion",
+    "suspenso"
+   ],
+   "claves": "terror demonio amuleto posesion espiritu miedo suspenso pelicula",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "snkwpJzH2Lk"
+    }
+   ],
+   "foco": 48,
+   "nueva": true,
+   "duracionSeg": 5416,
+   "vistasYT": 2309
+  },
+  {
+   "id": "fantasia-el-rey-de-los-mil-muertos-volvio-con-un-dragon-esque",
+   "titulo": "El rey de los mil muertos volvió con un dragón esquelético",
+   "resumen": "Draeven, comandante traicionado y condenado por el emperador, obtiene una corona ancestral capaz de despertar guerreros muertos y regresa con un dragón esquelético a recuperar a la mujer que ama.",
+   "tags": [
+    "fantasia",
+    "dragon",
+    "rey",
+    "reino",
+    "magia"
+   ],
+   "claves": "fantasia dragon esqueleto rey corona muertos reino magia venganza emperador",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "fTrw-tB62tE"
+    }
+   ],
+   "foco": 42,
+   "nueva": true,
+   "duracionSeg": 989,
+   "vistasYT": 5291
+  },
+  {
+   "id": "ficcion-la-invasion-ya-empezo-y-solo-ellos-lo-saben",
+   "titulo": "La invasión ya empezó y solo ellos lo saben",
+   "resumen": "Tres campistas ven descender una nave nodriza que transforma a los habitantes del pueblo y huyen por el bosque guiados por un extraño solitario que conoce la verdad.",
+   "tags": [
+    "ficcion",
+    "invasion",
+    "alienigenas",
+    "espacio"
+   ],
+   "claves": "ficcion invasion alienigenas nave nodriza extraterrestres pueblo ciencia ficcion futuro",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "TeyTxvxYQ5A"
+    }
+   ],
+   "foco": 22,
+   "nueva": true,
+   "duracionSeg": 6294,
+   "vistasYT": 48942
+  },
+  {
+   "id": "amor-se-caso-por-contrato-con-un-piloto-rico-sin-amor-le",
+   "titulo": "Se casó por contrato con un piloto rico: sin amor, le dijo",
+   "resumen": "Song Yao, explotada por su familia, acepta un matrimonio por contrato «sin amor» con el piloto Gu Chen; rompen la regla y ella recupera su dinero, su libertad y su arte.",
+   "tags": [
+    "amor",
+    "matrimonio-contrato",
+    "romance",
+    "piloto"
+   ],
+   "claves": "amor matrimonio por contrato piloto rico sin amor romance boda conveniencia libertad",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "JxXLsEeIxWw"
+    }
+   ],
+   "foco": 55,
+   "nueva": true,
+   "duracionSeg": 4906,
+   "vistasYT": 5563
+  },
+  {
+   "id": "venganza-le-dio-su-amor-su-casa-y-su-dinero-y-el-se-caso-con",
+   "titulo": "Le dio su amor, su casa y su dinero, y él se casó con otra",
+   "resumen": "Gu Qingtang sale de prisión y encuentra a su marido casándose con otra mujer; decide recuperar todo lo que le entregó y hacerle pagar la traición.",
+   "tags": [
+    "venganza",
+    "traicion",
+    "justicia",
+    "humillacion"
+   ],
+   "claves": "venganza traicion marido otra mujer prision justicia humillacion karma arrepentimiento",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "sWNzxbdKGNU"
+    }
+   ],
+   "foco": 45,
+   "nueva": true,
+   "duracionSeg": 9113,
+   "vistasYT": 2465
+  },
+  {
+   "id": "millonario-se-vistio-de-peon-para-buscar-esposa-y-solo-una-le-d",
+   "titulo": "Se vistió de peón para buscar esposa y solo una le dio agua",
+   "resumen": "Diego Montalvo, heredero de una hacienda de agave, se disfraza de peón para encontrar una esposa que lo quiera sin su apellido; solo Camila, una vendedora pobre, le da su última agua.",
+   "tags": [
+    "millonario",
+    "identidad-secreta",
+    "hacienda",
+    "herencia"
+   ],
+   "claves": "millonario peon disfrazado identidad secreta heredero hacienda agave esposa pobre agua",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "0t9s8jf8QU8"
+    }
+   ],
+   "foco": 40,
+   "nueva": true,
+   "duracionSeg": 1559,
+   "vistasYT": 509448
+  },
+  {
+   "id": "epoca-la-llamaron-la-seca-y-la-cambiaron-por-doce-mulas",
+   "titulo": "La llamaron «La Seca» y la cambiaron por doce mulas",
+   "resumen": "San Lorenzo del Polvo, 1884: el hacendado Aurelio cambia a su esposa Clara por doce mulas; ella despierta un manantial oculto y su regreso al pueblo desata un secreto de 28 años.",
+   "tags": [
+    "epoca",
+    "pueblo",
+    "hacienda",
+    "secreto"
+   ],
+   "claves": "epoca 1884 pueblo hacendado mulas esposa manantial secreto historica",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "_O3n8U4qfUI"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "duracionSeg": 2378,
+   "vistasYT": 4729
+  },
+  {
+   "id": "anime-naruto-shippuden-la-sacerdotisa-de-la-nacion-del-ogr",
+   "titulo": "Naruto Shippuden: la sacerdotisa de la nación del ogro",
+   "resumen": "Película de Naruto Shippuden centrada en la sacerdotisa de la nación del ogro, en español latino y completa en un solo video.",
+   "tags": [
+    "anime",
+    "naruto",
+    "pelicula",
+    "ninja"
+   ],
+   "claves": "anime naruto shippuden pelicula sacerdotisa ogro ninja espanol latino",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "n6D_Tl2lQTU"
+    }
+   ],
+   "foco": 40,
+   "nueva": true,
+   "duracionSeg": 5457,
+   "vistasYT": 2
+  },
+  {
+   "id": "suegra-la-nuera-cambio-las-cerraduras-para-echar-a-la-abuel",
+   "titulo": "La nuera cambió las cerraduras para echar a la abuela de su casa",
+   "resumen": "Camila y su suegra Ofelia echan a doña Dolores cambiando las cerraduras, sin saber que las escrituras están a nombre de Dolores; Javier regresa con un notario.",
+   "tags": [
+    "suegra",
+    "nuera",
+    "abuela",
+    "justicia"
+   ],
+   "claves": "suegra nuera cerraduras abuela escrituras casa notario justicia familia",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "uI7ZFi6O1VM"
+    }
+   ],
+   "foco": 65,
+   "nueva": true,
+   "duracionSeg": 6741,
+   "vistasYT": 190595
+  },
+  {
+   "id": "madre-la-nina-llamo-mama-a-la-millonaria-y-traia-su-muneca",
+   "titulo": "La niña llamó «mamá» a la millonaria y traía su muñeca enterrada",
+   "resumen": "Una niña de cuatro años llama «mamá» a la millonaria Isabela y trae la muñeca de trapo que ella misma había enterrado: un secreto de familia entre madre e hija.",
+   "tags": [
+    "madre",
+    "hija",
+    "secreto",
+    "familia"
+   ],
+   "claves": "madre hija muneca millonaria secreto familia nina perdida reencuentro",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "JmdoghS9w20"
+    }
+   ],
+   "foco": 32,
+   "nueva": true,
+   "duracionSeg": 1417,
+   "vistasYT": 4970
+  },
+  {
+   "id": "terror-no-mires-su-doble-la-esperaba-en-el-espejo",
+   "titulo": "No mires: su doble la esperaba en el espejo",
+   "resumen": "Una adolescente solitaria es atormentada por una presencia ligada a los espejos: su doble maligno, que la empuja a mirar donde no debe.",
+   "tags": [
+    "terror",
+    "espejo",
+    "suspenso",
+    "fantasma"
+   ],
+   "claves": "terror espejo doble maligno adolescente suspenso fantasma miedo pelicula",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "SnPi04fp5Pk"
+    }
+   ],
+   "foco": 88,
+   "nueva": true,
+   "duracionSeg": 5851,
+   "vistasYT": 210355
+  },
+  {
+   "id": "fantasia-el-cazador-lo-perdio-todo-por-esconder-una-cria-de-d",
+   "titulo": "El cazador lo perdió todo por esconder una cría de dragón",
+   "resumen": "Íñigo, cazador, esconde una cría de dragón negra en vez de entregarla y gasta todo lo que tiene en alimentarla; cuando el capitán lo descubre, debe elegir entre su pueblo y el dragón.",
+   "tags": [
+    "fantasia",
+    "dragon",
+    "cazador",
+    "magia"
+   ],
+   "claves": "fantasia dragon cria cazador pueblo magia criatura medieval aventura",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "NBbk5bvk_QE"
+    }
+   ],
+   "foco": 25,
+   "nueva": true,
+   "duracionSeg": 1177,
+   "vistasYT": 55620
+  },
+  {
+   "id": "ficcion-depredador-alienigena-los-cazaban-en-la-tierra",
+   "titulo": "Depredador alienígena: los cazaban en la Tierra",
+   "resumen": "Un equipo encubierto investiga el accidente de una aeronave no identificada y descubre que una expedición alienígena los está cazando en la Tierra.",
+   "tags": [
+    "ficcion",
+    "alienigenas",
+    "accion",
+    "espacio"
+   ],
+   "claves": "ficcion alienigenas depredador nave accidente accion ciencia ficcion espacio",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "NtaL8CouELw"
+    }
+   ],
+   "foco": 55,
+   "nueva": true,
+   "duracionSeg": 5273,
+   "vistasYT": 8006
+  },
+  {
+   "id": "amor-el-ceo-frio-la-cuidaba-y-la-celaba-hasta-pedirle-mat",
+   "titulo": "El CEO frío la cuidaba y la celaba hasta pedirle matrimonio",
+   "resumen": "Renata, embarazada tras una noche con el CEO Valentín, acepta un matrimonio por contrato de dos años; él pasa de frío a cuidarla, celarla y defenderla ante su familia.",
+   "tags": [
+    "amor",
+    "matrimonio-contrato",
+    "ceo",
+    "romance"
+   ],
+   "claves": "amor ceo frio matrimonio por contrato embarazada romance celos boda",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "T8mu1gxSoNA"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "duracionSeg": 8055,
+   "vistasYT": 55843
+  },
+  {
+   "id": "venganza-su-esposa-lo-humillo-en-la-gala-y-el-corto-millones",
+   "titulo": "Su esposa lo humilló en la gala y él cortó millones",
+   "resumen": "El genio financiero que sostenía en secreto el imperio de su esposa CEO es humillado en plena gala; retira su apoyo, corta millones y recupera lo suyo.",
+   "tags": [
+    "venganza",
+    "humillacion",
+    "justicia",
+    "ceo"
+   ],
+   "claves": "venganza humillacion gala esposa ceo millones ruina justicia identidad secreta",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "yUNG8VYvXOI"
+    }
+   ],
+   "foco": 45,
+   "nueva": true,
+   "duracionSeg": 5434,
+   "vistasYT": 13970
+  },
+  {
+   "id": "millonario-la-empleada-salvo-a-su-jefe-del-incendio-y-otra-se-l",
+   "titulo": "La empleada salvó a su jefe del incendio y otra se llevó el crédito",
+   "resumen": "Helena, empleada de limpieza, rescata a su jefe del fuego; Verónica se lleva el crédito y el anillo, mientras Helena busca la verdad sobre su padre, acusado de ladrón.",
+   "tags": [
+    "millonario",
+    "jefa",
+    "empleada",
+    "justicia"
+   ],
+   "claves": "millonario empleada limpieza jefe incendio credito anillo justicia padre acusado",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "MEA4p9epMdA"
+    }
+   ],
+   "foco": 15,
+   "nueva": true,
+   "duracionSeg": 1153,
+   "vistasYT": 9733
+  },
+  {
+   "id": "epoca-la-casaron-con-el-sepulturero-sin-saber-que-el-ya-ha",
+   "titulo": "La casaron con el sepulturero sin saber que él ya había visto su rostro",
+   "resumen": "Michoacán, 1892: Candelaria, con velo negro desde hace diez años, es ofrecida en burla a quien quiera casarse con ella; solo el sepulturero Nazario acepta.",
+   "tags": [
+    "epoca",
+    "pueblo",
+    "matrimonio",
+    "secreto"
+   ],
+   "claves": "epoca 1892 michoacan velo sepulturero matrimonio pueblo historica secreto",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "nkO5vibrUew"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "duracionSeg": 1940,
+   "vistasYT": 535815
+  },
+  {
+   "id": "donghua-todos-entrenan-sin-descanso-y-el-avanza-durmiendo",
+   "titulo": "Todos entrenan sin descanso y él avanza durmiendo",
+   "resumen": "Martín Sombra llega a un mundo de cultivadores con un sistema misterioso: tras diez años de mala suerte, consigue mejorar su cultivo mientras duerme, al triple de velocidad.",
+   "tags": [
+    "donghua",
+    "cultivacion",
+    "sistema",
+    "artes-marciales"
+   ],
+   "claves": "donghua cultivacion sistema dormir velocidad secta artes marciales animacion china",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "ZesR8WuEbSM"
+    }
+   ],
+   "foco": 22,
+   "nueva": true,
+   "duracionSeg": 8633,
+   "vistasYT": 71839
+  },
+  {
+   "id": "suegra-compro-una-casita-para-descansar-y-su-nuera-la-mando",
+   "titulo": "Compró una casita para descansar y su nuera la mandó al patio",
+   "resumen": "La nuera Patricia invade con toda su familia la casita de doña Amelia y la manda a dormir al patio; Amelia acude a un abogado y la verdad sale en pleno brindis.",
+   "tags": [
+    "suegra",
+    "nuera",
+    "familia",
+    "justicia"
+   ],
+   "claves": "suegra nuera casita patio familia abogado justicia abuela casa",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "UIZ7S-Casqc"
+    }
+   ],
+   "foco": 30,
+   "nueva": true,
+   "duracionSeg": 6916,
+   "vistasYT": 52957
+  },
+  {
+   "id": "madre-cada-nochebuena-ponia-una-silla-vacia-esperando-a-su",
+   "titulo": "Cada Nochebuena ponía una silla vacía esperando a su hija",
+   "resumen": "Doña Carmen pone cada Nochebuena un plato y una silla vacía esperando a su hija Patricia; un angelito de madera partido guarda la pista de por qué nunca respondió.",
+   "tags": [
+    "madre",
+    "hija",
+    "secreto",
+    "navidad"
+   ],
+   "claves": "madre hija nochebuena silla vacia secreto familia navidad abuela espera",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "-WKHLgMKucA"
+    }
+   ],
+   "foco": 25,
+   "nueva": true,
+   "duracionSeg": 1290,
+   "vistasYT": 1656
+  },
+  {
+   "id": "terror-su-propio-reflejo-le-ordeno-matar-a-quienes-mas-amab",
+   "titulo": "Su propio reflejo le ordenó matar a quienes más amaba",
+   "resumen": "Un joven solitario entabla amistad con su reflejo en un espejo antiguo, y esa entidad demoníaca empieza a empujarlo contra las personas que más quiere.",
+   "tags": [
+    "terror",
+    "espejo",
+    "demonio",
+    "suspenso"
+   ],
+   "claves": "terror espejo reflejo demonio antiguo suspenso miedo pelicula posesion",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "mgA3zqAzPDE"
+    }
+   ],
+   "foco": 45,
+   "nueva": true,
+   "duracionSeg": 5920,
+   "vistasYT": 2447
+  },
+  {
+   "id": "munequitos-nicky-y-el-hechizo-del-dragon",
+   "titulo": "Nicky y el hechizo del dragón",
+   "resumen": "Mykyta, hijo del héroe que derrotó a un dragón, vive a la sombra de la fama de su padre y sueña con demostrar su propio valor. Película animada familiar completa.",
+   "tags": [
+    "munequitos",
+    "dragon",
+    "familia",
+    "aventura"
+   ],
+   "claves": "munequitos nicky dragon pelicula animada familia aventura infantil completa",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "teyhj-RPEcw"
+    }
+   ],
+   "foco": 72,
+   "nueva": true,
+   "duracionSeg": 5177,
+   "vistasYT": 1149448
+  },
   {
    "id": "fantasia-crio-a-un-dragon-en-secreto-y-el-pueblo",
    "titulo": "Crió a un dragón en secreto y el pueblo la llamó bruja",
@@ -21,7 +574,6 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
    "duracionSeg": 1470,
    "vistasYT": 739800
   },
@@ -45,7 +597,6 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
    "duracionSeg": 5042,
    "vistasYT": 1295
   },
@@ -69,7 +620,6 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
    "duracionSeg": 490,
    "vistasYT": 4269
   },
@@ -92,7 +642,6 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
    "duracionSeg": 5426,
    "vistasYT": 1637
   },
@@ -115,7 +664,6 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
    "duracionSeg": 654,
    "vistasYT": 11
   },
@@ -138,7 +686,6 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
    "duracionSeg": 850,
    "vistasYT": 21844
   },
@@ -161,7 +708,6 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
    "duracionSeg": 7912,
    "vistasYT": 29039
   },
@@ -185,7 +731,6 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
    "duracionSeg": 8466,
    "vistasYT": 20493
   },
@@ -208,7 +753,6 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
    "duracionSeg": 3625,
    "vistasYT": 9711
   },
@@ -231,7 +775,6 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
    "duracionSeg": 4536,
    "vistasYT": 6746
   },
@@ -254,7 +797,6 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
    "duracionSeg": 2097,
    "vistasYT": 71773
   },
@@ -277,7 +819,6 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
    "duracionSeg": 5362,
    "vistasYT": 54989
   },
@@ -300,7 +841,6 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
    "duracionSeg": 5106,
    "vistasYT": 8818
   },
@@ -323,7 +863,6 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
    "duracionSeg": 4934,
    "vistasYT": 169601
   },
@@ -346,7 +885,6 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
    "duracionSeg": 6602,
    "vistasYT": 500
   },
@@ -369,7 +907,6 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
    "duracionSeg": 2080,
    "vistasYT": 3779
   },
@@ -392,7 +929,6 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
    "duracionSeg": 1953,
    "vistasYT": 24961
   },
@@ -415,7 +951,6 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
    "duracionSeg": 2242,
    "vistasYT": 4215
   },
@@ -438,7 +973,6 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
    "duracionSeg": 4731,
    "vistasYT": 166512
   },
@@ -461,7 +995,6 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
    "duracionSeg": 1544,
    "vistasYT": 27918
   },
@@ -484,7 +1017,6 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
    "duracionSeg": 2508,
    "vistasYT": 1173740
   },
@@ -507,7 +1039,6 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
    "duracionSeg": 1549,
    "vistasYT": 189
   },
@@ -530,7 +1061,6 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
    "duracionSeg": 7225,
    "vistasYT": 189840
   },
@@ -553,7 +1083,6 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
    "duracionSeg": 5059,
    "vistasYT": 11774
   },
@@ -577,7 +1106,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "duracionSeg": 2066,
    "vistasYT": 322
   },
@@ -601,7 +1129,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "duracionSeg": 1423
   },
   {
@@ -624,7 +1151,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "duracionSeg": 5584
   },
   {
@@ -646,7 +1172,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "duracionSeg": 4991,
    "vistasYT": 49598
   },
@@ -670,7 +1195,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "duracionSeg": 5219
   },
   {
@@ -692,7 +1216,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "duracionSeg": 5436
   },
   {
@@ -714,7 +1237,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "duracionSeg": 736
   },
   {
@@ -736,7 +1258,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "duracionSeg": 2439
   },
   {
@@ -758,7 +1279,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "duracionSeg": 7224
   },
   {
@@ -780,7 +1300,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "duracionSeg": 1916
   },
   {
@@ -802,7 +1321,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "duracionSeg": 8458
   },
   {
@@ -824,7 +1342,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "duracionSeg": 2489
   },
   {
@@ -847,7 +1364,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "duracionSeg": 906
   },
   {
@@ -870,7 +1386,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "duracionSeg": 1127,
    "vistasYT": 183
   },
@@ -894,7 +1409,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "vistasYT": 9576,
    "duracionSeg": 1422
   },
@@ -918,7 +1432,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "duracionSeg": 4902
   },
   {
@@ -941,7 +1454,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "duracionSeg": 2496
   },
   {
@@ -964,7 +1476,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "duracionSeg": 6009
   },
   {
@@ -985,7 +1496,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "duracionSeg": 2722
   },
   {
@@ -1006,7 +1516,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "duracionSeg": 15721
   },
   {
@@ -1027,7 +1536,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "duracionSeg": 1734
   },
   {
@@ -1048,7 +1556,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "vistasYT": 1316011,
    "duracionSeg": 5627
   },
@@ -1070,7 +1577,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "vistasYT": 489841,
    "duracionSeg": 6981
   },
@@ -1093,7 +1599,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "vistasYT": 269473,
    "duracionSeg": 1194
   },
@@ -1116,7 +1621,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "vistasYT": 967,
    "duracionSeg": 2142
   },
@@ -1138,7 +1642,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "vistasYT": 26061,
    "duracionSeg": 10764
   },
@@ -1161,7 +1664,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "vistasYT": 93803,
    "duracionSeg": 3314
   },
@@ -1183,7 +1685,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "vistasYT": 29058,
    "duracionSeg": 2804
   },
@@ -1205,7 +1706,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "vistasYT": 1367391,
    "duracionSeg": 5067
   },
@@ -1228,7 +1728,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "vistasYT": 46872,
    "duracionSeg": 4750
   },
@@ -1251,7 +1750,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "vistasYT": 694,
    "duracionSeg": 4859
   },
@@ -1273,7 +1771,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "vistasYT": 197807,
    "duracionSeg": 7149
   },
@@ -1295,7 +1792,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "vistasYT": 98678,
    "duracionSeg": 5747
   },
@@ -1318,7 +1814,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "vistasYT": 288156,
    "duracionSeg": 2037
   },
@@ -1341,7 +1836,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "vistasYT": 7376,
    "duracionSeg": 1936
   },
@@ -1364,7 +1858,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "vistasYT": 50626,
    "duracionSeg": 5728
   },
@@ -1386,7 +1879,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "vistasYT": 371905,
    "duracionSeg": 5751
   },
@@ -1409,7 +1901,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "vistasYT": 211262,
    "duracionSeg": 1958
   },
@@ -1432,7 +1923,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "vistasYT": 3421,
    "duracionSeg": 5733
   },
@@ -1454,7 +1944,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "vistasYT": 84892,
    "duracionSeg": 36052
   },
@@ -1477,7 +1966,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "vistasYT": 9334,
    "duracionSeg": 300
   },
@@ -1499,7 +1987,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "vistasYT": 1323841,
    "duracionSeg": 7388
   },
@@ -1521,7 +2008,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "vistasYT": 102835,
    "duracionSeg": 7399
   },
@@ -1543,7 +2029,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "vistasYT": 1133,
    "duracionSeg": 3435
   },
@@ -1566,7 +2051,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "vistasYT": 601249,
    "duracionSeg": 11473
   },
@@ -1588,7 +2072,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "vistasYT": 143045,
    "duracionSeg": 4328
   },
@@ -1611,7 +2094,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "vistasYT": 1172,
    "duracionSeg": 963
   },
@@ -1633,7 +2115,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "vistasYT": 2087,
    "duracionSeg": 5373
   },
@@ -1655,7 +2136,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "vistasYT": 782436,
    "duracionSeg": 5958
   },
@@ -1677,7 +2157,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "vistasYT": 24637,
    "duracionSeg": 40090
   },
@@ -1699,7 +2178,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "vistasYT": 10744377,
    "duracionSeg": 4871
   },
@@ -1721,7 +2199,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "vistasYT": 16245,
    "duracionSeg": 4854
   },
@@ -1743,7 +2220,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "vistasYT": 308606,
    "duracionSeg": 5810
   },
@@ -1765,7 +2241,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "vistasYT": 21275,
    "duracionSeg": 1627
   },
@@ -1788,7 +2263,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "vistasYT": 287171,
    "duracionSeg": 6582
   },
@@ -1811,7 +2285,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "vistasYT": 14108,
    "duracionSeg": 7586
   },
@@ -1833,7 +2306,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "vistasYT": 325513,
    "duracionSeg": 9511
   },
@@ -1856,7 +2328,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "vistasYT": 320694,
    "duracionSeg": 5108
   },
@@ -1878,7 +2349,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "vistasYT": 35296,
    "duracionSeg": 8697
   },
@@ -1901,7 +2371,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "vistasYT": 205784,
    "duracionSeg": 5078
   },
@@ -1923,7 +2392,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "vistasYT": 28521,
    "duracionSeg": 5367
   },
@@ -1945,7 +2413,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "vistasYT": 3077,
    "duracionSeg": 4026
   },
@@ -1968,7 +2435,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "vistasYT": 932924,
    "duracionSeg": 6612
   },
@@ -1991,7 +2457,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "vistasYT": 1087,
    "duracionSeg": 653
   },
@@ -2014,7 +2479,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "vistasYT": 17546,
    "duracionSeg": 2827
   },
@@ -2036,7 +2500,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "vistasYT": 13,
    "duracionSeg": 1264
   },
@@ -2058,7 +2521,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "vistasYT": 126322,
    "duracionSeg": 6014
   },
@@ -2081,7 +2543,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "vistasYT": 11736,
    "duracionSeg": 7963
   },
@@ -2103,7 +2564,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "vistasYT": 919815,
    "duracionSeg": 5387
   },
@@ -2125,7 +2585,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "vistasYT": 9579,
    "duracionSeg": 5446
   },
@@ -2147,7 +2606,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "vistasYT": 7107,
    "duracionSeg": 7674
   },
@@ -2170,7 +2628,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "vistasYT": 15,
    "duracionSeg": 636
   },
@@ -2193,7 +2650,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "vistasYT": 8195,
    "duracionSeg": 1711
   },
@@ -2216,7 +2672,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "vistasYT": 2806339,
    "duracionSeg": 6086
   },
@@ -2238,7 +2693,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "vistasYT": 1012592,
    "duracionSeg": 5627
   },
@@ -2260,7 +2714,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "vistasYT": 57646,
    "duracionSeg": 5747
   },
@@ -2283,7 +2736,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "vistasYT": 7093,
    "duracionSeg": 416
   },
@@ -2306,7 +2758,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "vistasYT": 36808,
    "duracionSeg": 1579
   },
@@ -2328,7 +2779,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "vistasYT": 80958,
    "duracionSeg": 5383
   },
@@ -2350,7 +2800,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "vistasYT": 134122,
    "duracionSeg": 5811
   },
@@ -2373,7 +2822,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "vistasYT": 4882,
    "duracionSeg": 583
   },
@@ -2396,7 +2844,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "vistasYT": 179909,
    "duracionSeg": 3610
   },
@@ -2418,7 +2865,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "vistasYT": 12238,
    "duracionSeg": 5840
   },
@@ -2440,7 +2886,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "vistasYT": 4209,
    "duracionSeg": 5069
   },
@@ -2463,7 +2908,6 @@
     }
    ],
    "foco": 65,
-   "nueva": false,
    "vistasYT": 356,
    "duracionSeg": 3479
   },
@@ -2486,7 +2930,6 @@
     }
    ],
    "foco": 45,
-   "nueva": false,
    "vistasYT": 527,
    "duracionSeg": 5292
   },
@@ -2509,7 +2952,6 @@
     }
    ],
    "foco": 55,
-   "nueva": false,
    "vistasYT": 569641,
    "duracionSeg": 6152
   },
@@ -2532,7 +2974,6 @@
     }
    ],
    "foco": 30,
-   "nueva": false,
    "vistasYT": 87209,
    "duracionSeg": 5878
   },
@@ -2555,7 +2996,6 @@
     }
    ],
    "foco": 25,
-   "nueva": false,
    "vistasYT": 38065,
    "duracionSeg": 5124
   },
@@ -2578,7 +3018,6 @@
     }
    ],
    "foco": 40,
-   "nueva": false,
    "vistasYT": 4798,
    "duracionSeg": 4424
   },
@@ -2601,7 +3040,6 @@
     }
    ],
    "foco": 55,
-   "nueva": false,
    "vistasYT": 3588,
    "duracionSeg": 1046
   },
@@ -2624,7 +3062,6 @@
     }
    ],
    "foco": 60,
-   "nueva": false,
    "vistasYT": 6101,
    "duracionSeg": 16008
   },
@@ -2647,7 +3084,6 @@
     }
    ],
    "foco": 30,
-   "nueva": false,
    "vistasYT": 88800,
    "duracionSeg": 2609
   },
@@ -2670,7 +3106,6 @@
     }
    ],
    "foco": 45,
-   "nueva": false,
    "vistasYT": 14282,
    "duracionSeg": 8203
   },
@@ -2693,7 +3128,6 @@
     }
    ],
    "foco": 70,
-   "nueva": false,
    "vistasYT": 151570,
    "duracionSeg": 8224
   },
@@ -2716,7 +3150,6 @@
     }
    ],
    "foco": 75,
-   "nueva": false,
    "vistasYT": 84554,
    "duracionSeg": 3978
   },
@@ -2739,7 +3172,6 @@
     }
    ],
    "foco": 62,
-   "nueva": false,
    "vistasYT": 32139,
    "duracionSeg": 1249
   },
@@ -2762,7 +3194,6 @@
     }
    ],
    "foco": 28,
-   "nueva": false,
    "vistasYT": 1598,
    "duracionSeg": 1650
   },
@@ -2785,7 +3216,6 @@
     }
    ],
    "foco": 55,
-   "nueva": false,
    "vistasYT": 1866,
    "duracionSeg": 2322
   },
@@ -2808,7 +3238,6 @@
     }
    ],
    "foco": 55,
-   "nueva": false,
    "vistasYT": 18600,
    "duracionSeg": 2958
   },
@@ -2831,7 +3260,6 @@
     }
    ],
    "foco": 18,
-   "nueva": false,
    "vistasYT": 55676,
    "duracionSeg": 3362
   },
@@ -2854,7 +3282,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "vistasYT": 1565,
    "duracionSeg": 2139
   },
@@ -2877,7 +3304,6 @@
     }
    ],
    "foco": 22,
-   "nueva": false,
    "vistasYT": 3445,
    "duracionSeg": 1897
   },
@@ -2900,7 +3326,6 @@
     }
    ],
    "foco": 75,
-   "nueva": false,
    "vistasYT": 31384,
    "duracionSeg": 4091
   },
@@ -2923,7 +3348,6 @@
     }
    ],
    "foco": 65,
-   "nueva": false,
    "vistasYT": 129573,
    "duracionSeg": 7916
   },
@@ -2946,7 +3370,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "vistasYT": 6867,
    "duracionSeg": 5533
   },
@@ -2969,7 +3392,6 @@
     }
    ],
    "foco": 55,
-   "nueva": false,
    "vistasYT": 64749,
    "duracionSeg": 2385
   },
@@ -2992,7 +3414,6 @@
     }
    ],
    "foco": 55,
-   "nueva": false,
    "vistasYT": 17053,
    "duracionSeg": 1806
   },
@@ -3015,7 +3436,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "vistasYT": 76897,
    "duracionSeg": 11276
   },
@@ -3039,8 +3459,7 @@
    ],
    "foco": 50,
    "vistasYT": 1613710,
-   "duracionSeg": 5941,
-   "nueva": false
+   "duracionSeg": 5941
   },
   {
    "id": "ficcion-transformers-autobots-decepticons",
@@ -3062,8 +3481,7 @@
    ],
    "foco": 50,
    "vistasYT": 14893,
-   "duracionSeg": 6981,
-   "nueva": false
+   "duracionSeg": 6981
   },
   {
    "id": "ficcion-biggles-viajero-tiempo",
@@ -3085,8 +3503,7 @@
    ],
    "foco": 50,
    "vistasYT": 121035,
-   "duracionSeg": 5561,
-   "nueva": false
+   "duracionSeg": 5561
   },
   {
    "id": "terror-cabana-del-abuelo",
@@ -3107,7 +3524,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "vistasYT": 288890,
    "duracionSeg": 4980
   },
@@ -3130,7 +3546,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "vistasYT": 4899,
    "duracionSeg": 4625
   },
@@ -3153,7 +3568,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "vistasYT": 1113,
    "duracionSeg": 4652
   },
@@ -3176,7 +3590,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "vistasYT": 20347,
    "duracionSeg": 6087
   },
@@ -3200,7 +3613,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "vistasYT": 21737,
    "duracionSeg": 6595
   },
@@ -3223,7 +3635,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "vistasYT": 9,
    "duracionSeg": 2061
   },
@@ -3246,7 +3657,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "vistasYT": 4556,
    "duracionSeg": 7420
   },
@@ -3270,7 +3680,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "vistasYT": 224,
    "duracionSeg": 3984
   },
@@ -3294,7 +3703,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "vistasYT": 96455,
    "duracionSeg": 2977
   },
@@ -3317,7 +3725,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "vistasYT": 90671,
    "duracionSeg": 8382
   },
@@ -3341,7 +3748,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "vistasYT": 1847,
    "duracionSeg": 678
   },
@@ -3365,7 +3771,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "vistasYT": 415,
    "duracionSeg": 4541
   },
@@ -3389,7 +3794,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "vistasYT": 3923,
    "duracionSeg": 668
   },
@@ -3414,7 +3818,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "vistasYT": 99709,
    "duracionSeg": 2144
   },
@@ -3438,7 +3841,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "vistasYT": 10591,
    "duracionSeg": 1389
   },
@@ -3463,7 +3865,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "vistasYT": 4600,
    "duracionSeg": 2329
   },
@@ -3488,7 +3889,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "vistasYT": 2393,
    "duracionSeg": 2384
   },
@@ -3511,7 +3911,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "vistasYT": 802,
    "duracionSeg": 2411
   },
@@ -3535,7 +3934,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "vistasYT": 4276,
    "duracionSeg": 84359
   },
@@ -3560,8 +3958,7 @@
    ],
    "foco": 50,
    "vistasYT": 76293,
-   "duracionSeg": 5183,
-   "nueva": false
+   "duracionSeg": 5183
   },
   {
    "id": "crimen-cartel-linea",
@@ -3582,8 +3979,7 @@
    ],
    "foco": 50,
    "vistasYT": 3482977,
-   "duracionSeg": 7510,
-   "nueva": false
+   "duracionSeg": 7510
   },
   {
    "id": "crimen-yo-soy-la-patrona",
@@ -3604,8 +4000,7 @@
    ],
    "foco": 50,
    "vistasYT": 10060444,
-   "duracionSeg": 6530,
-   "nueva": false
+   "duracionSeg": 6530
   },
   {
    "id": "crimen-reina-del-cartel",
@@ -3626,8 +4021,7 @@
    ],
    "foco": 50,
    "vistasYT": 1220643,
-   "duracionSeg": 4486,
-   "nueva": false
+   "duracionSeg": 4486
   },
   {
    "id": "comedia-se-lo-dije-lucecita",
@@ -3647,8 +4041,7 @@
    ],
    "foco": 50,
    "vistasYT": 13679,
-   "duracionSeg": 5105,
-   "nueva": false
+   "duracionSeg": 5105
   },
   {
    "id": "comedia-todos-cambian-cuerpo",
@@ -3669,8 +4062,7 @@
    ],
    "foco": 50,
    "vistasYT": 12099,
-   "duracionSeg": 5733,
-   "nueva": false
+   "duracionSeg": 5733
   },
   {
    "id": "comedia-atletico-san-pancho",
@@ -3691,8 +4083,7 @@
    ],
    "foco": 50,
    "vistasYT": 1212450,
-   "duracionSeg": 6147,
-   "nueva": false
+   "duracionSeg": 6147
   },
   {
    "id": "mendigo-almuerzo-millonario",
@@ -3713,8 +4104,7 @@
    ],
    "foco": 50,
    "vistasYT": 531,
-   "duracionSeg": 512,
-   "nueva": false
+   "duracionSeg": 512
   },
   {
    "id": "mendigo-enamoro-millonario",
@@ -3735,8 +4125,7 @@
    ],
    "foco": 50,
    "vistasYT": 4034473,
-   "duracionSeg": 5587,
-   "nueva": false
+   "duracionSeg": 5587
   },
   {
    "id": "mendigo-casarse-millonario-disfrazado",
@@ -3757,8 +4146,7 @@
    ],
    "foco": 50,
    "vistasYT": 39482,
-   "duracionSeg": 923,
-   "nueva": false
+   "duracionSeg": 923
   },
   {
    "id": "anime-demon-slayer-hinokami-2",
@@ -3779,8 +4167,7 @@
    ],
    "foco": 50,
    "vistasYT": 74,
-   "duracionSeg": 5726,
-   "nueva": false
+   "duracionSeg": 5726
   },
   {
    "id": "anime-meta-runner-completo",
@@ -3801,8 +4188,7 @@
    ],
    "foco": 50,
    "vistasYT": 1640,
-   "duracionSeg": 22947,
-   "nueva": false
+   "duracionSeg": 22947
   },
   {
    "id": "anime-goku-habitacion-tiempo",
@@ -3823,8 +4209,7 @@
    ],
    "foco": 50,
    "vistasYT": 923,
-   "duracionSeg": 4305,
-   "nueva": false
+   "duracionSeg": 4305
   },
   {
    "id": "donghua-reencarne-hormiga",
@@ -3845,8 +4230,7 @@
    ],
    "foco": 50,
    "vistasYT": 62833,
-   "duracionSeg": 8992,
-   "nueva": false
+   "duracionSeg": 8992
   },
   {
    "id": "donghua-tribulacion-multiplicador",
@@ -3867,8 +4251,7 @@
    ],
    "foco": 50,
    "vistasYT": 54551,
-   "duracionSeg": 12263,
-   "nueva": false
+   "duracionSeg": 12263
   },
   {
    "id": "donghua-emperatriz-nina",
@@ -3889,8 +4272,7 @@
    ],
    "foco": 50,
    "vistasYT": 10259,
-   "duracionSeg": 53826,
-   "nueva": false
+   "duracionSeg": 53826
   },
   {
    "id": "munequitos-larva-chico-duro",
@@ -3911,8 +4293,7 @@
    ],
    "foco": 50,
    "vistasYT": 15306092,
-   "duracionSeg": 2691,
-   "nueva": false
+   "duracionSeg": 2691
   },
   {
    "id": "munequitos-juguetes-olvidados",
@@ -3933,8 +4314,7 @@
    ],
    "foco": 50,
    "vistasYT": 13824,
-   "duracionSeg": 1501,
-   "nueva": false
+   "duracionSeg": 1501
   },
   {
    "id": "munequitos-amelia-cura",
@@ -3955,8 +4335,7 @@
    ],
    "foco": 50,
    "vistasYT": 29,
-   "duracionSeg": 2017,
-   "nueva": false
+   "duracionSeg": 2017
   },
   {
    "id": "secreto-prometida-humillo-heredero",
@@ -3977,8 +4356,7 @@
    ],
    "foco": 50,
    "vistasYT": 529840,
-   "duracionSeg": 11426,
-   "nueva": false
+   "duracionSeg": 11426
   },
   {
    "id": "secreto-chofer-ceo-millonario",
@@ -3999,8 +4377,7 @@
    ],
    "foco": 50,
    "vistasYT": 27338,
-   "duracionSeg": 7595,
-   "nueva": false
+   "duracionSeg": 7595
   },
   {
    "id": "secreto-millonario-amor-pasado-esposa",
@@ -4021,8 +4398,7 @@
    ],
    "foco": 50,
    "vistasYT": 169090,
-   "duracionSeg": 8842,
-   "nueva": false
+   "duracionSeg": 8842
   },
   {
    "id": "eroticas-danza-amor",
@@ -4045,8 +4421,7 @@
    "foco": 40,
    "vistasYT": 3776,
    "duracionSeg": 7416,
-   "adulto": true,
-   "nueva": false
+   "adulto": true
   },
   {
    "id": "eroticas-cafe-amor",
@@ -4069,8 +4444,7 @@
    "foco": 65,
    "vistasYT": 52962,
    "duracionSeg": 7808,
-   "adulto": true,
-   "nueva": false
+   "adulto": true
   },
   {
    "id": "eroticas-pasion-prohibida-acapulco",
@@ -4093,8 +4467,7 @@
    "foco": 50,
    "vistasYT": 22683,
    "duracionSeg": 479,
-   "adulto": true,
-   "nueva": false
+   "adulto": true
   },
   {
    "id": "eroticas-noche-placer",
@@ -4117,8 +4490,7 @@
    "foco": 35,
    "vistasYT": 11702,
    "duracionSeg": 13071,
-   "adulto": true,
-   "nueva": false
+   "adulto": true
   },
   {
    "id": "eroticas-pasion-fatal",
@@ -4141,8 +4513,7 @@
    "foco": 35,
    "vistasYT": 33330,
    "duracionSeg": 12216,
-   "adulto": true,
-   "nueva": false
+   "adulto": true
   },
   {
    "id": "eroticas-juego-sombras",
@@ -4165,8 +4536,7 @@
    "foco": 65,
    "vistasYT": 1482,
    "duracionSeg": 7006,
-   "adulto": true,
-   "nueva": false
+   "adulto": true
   },
   {
    "id": "eroticas-beso-multimillonario",
@@ -4189,8 +4559,7 @@
    "foco": 45,
    "vistasYT": 7301,
    "duracionSeg": 5884,
-   "adulto": true,
-   "nueva": false
+   "adulto": true
   },
   {
    "id": "eroticas-embarazada-jefe",
@@ -4213,8 +4582,7 @@
    "foco": 65,
    "vistasYT": 52961,
    "duracionSeg": 13595,
-   "adulto": true,
-   "nueva": false
+   "adulto": true
   },
   {
    "id": "eroticas-jefe-ama-secretaria",
@@ -4237,8 +4605,7 @@
    "foco": 75,
    "vistasYT": 34181,
    "duracionSeg": 14066,
-   "adulto": true,
-   "nueva": false
+   "adulto": true
   },
   {
    "id": "eroticas-nuestra-pasion",
@@ -4261,8 +4628,7 @@
    "foco": 50,
    "vistasYT": 4605,
    "duracionSeg": 5118,
-   "adulto": true,
-   "nueva": false
+   "adulto": true
   },
   {
    "id": "eroticas-tango-prohibido",
@@ -4285,8 +4651,7 @@
    "foco": 55,
    "vistasYT": 1360,
    "duracionSeg": 6930,
-   "adulto": true,
-   "nueva": false
+   "adulto": true
   },
   {
    "id": "eroticas-amante-jefe",
@@ -4309,8 +4674,7 @@
    "foco": 25,
    "vistasYT": 7649,
    "duracionSeg": 11841,
-   "adulto": true,
-   "nueva": false
+   "adulto": true
   },
   {
    "id": "eroticas-ceo-secretaria-amor",
@@ -4333,8 +4697,7 @@
    "foco": 35,
    "vistasYT": 3767,
    "duracionSeg": 3381,
-   "adulto": true,
-   "nueva": false
+   "adulto": true
   },
   {
    "id": "eroticas-novia-ceo-noche",
@@ -4357,8 +4720,7 @@
    "foco": 60,
    "vistasYT": 8942,
    "duracionSeg": 8703,
-   "adulto": true,
-   "nueva": false
+   "adulto": true
   },
   {
    "id": "eroticas-ceo-diez-anos",
@@ -4381,8 +4743,7 @@
    "foco": 75,
    "vistasYT": 17056,
    "duracionSeg": 9957,
-   "adulto": true,
-   "nueva": false
+   "adulto": true
   },
   {
    "id": "eroticas-amante-ceo",
@@ -4405,8 +4766,7 @@
    "foco": 70,
    "vistasYT": 38758,
    "duracionSeg": 7687,
-   "adulto": true,
-   "nueva": false
+   "adulto": true
   },
   {
    "id": "eroticas-esposa-contrato-ceo",
@@ -4429,8 +4789,7 @@
    "foco": 60,
    "vistasYT": 24235,
    "duracionSeg": 8852,
-   "adulto": true,
-   "nueva": false
+   "adulto": true
   },
   {
    "id": "eroticas-ultimas-tardes-teresa",
@@ -4453,8 +4812,7 @@
    "foco": 45,
    "vistasYT": 535916,
    "duracionSeg": 6142,
-   "adulto": true,
-   "nueva": false
+   "adulto": true
   },
   {
    "id": "eroticas-miel-mujer",
@@ -4477,8 +4835,7 @@
    "foco": 35,
    "vistasYT": 35214,
    "duracionSeg": 4056,
-   "adulto": true,
-   "nueva": false
+   "adulto": true
   },
   {
    "id": "eroticas-lugar-caribe",
@@ -4501,8 +4858,7 @@
    "foco": 35,
    "vistasYT": 118833,
    "duracionSeg": 6842,
-   "adulto": true,
-   "nueva": false
+   "adulto": true
   },
   {
    "id": "eroticas-magnate-secretaria",
@@ -4525,8 +4881,7 @@
    "foco": 70,
    "vistasYT": 143,
    "duracionSeg": 2792,
-   "adulto": true,
-   "nueva": false
+   "adulto": true
   },
   {
    "id": "eroticas-esposa-secretaria-ceo",
@@ -4549,8 +4904,7 @@
    "foco": 55,
    "vistasYT": 109884,
    "duracionSeg": 7021,
-   "adulto": true,
-   "nueva": false
+   "adulto": true
   },
   {
    "id": "eroticas-don-siciliano-secretaria",
@@ -4573,8 +4927,7 @@
    "foco": 70,
    "vistasYT": 701,
    "duracionSeg": 3883,
-   "adulto": true,
-   "nueva": false
+   "adulto": true
   },
   {
    "id": "eroticas-secreto-jefe",
@@ -4597,8 +4950,7 @@
    "foco": 30,
    "vistasYT": 12634,
    "duracionSeg": 11305,
-   "adulto": true,
-   "nueva": false
+   "adulto": true
   },
   {
    "id": "eroticas-divorciada-embarazada-ceo",
@@ -4621,8 +4973,7 @@
    "foco": 40,
    "vistasYT": 24733,
    "duracionSeg": 13779,
-   "adulto": true,
-   "nueva": false
+   "adulto": true
   },
   {
    "id": "eroticas-jefe-mafia-celos",
@@ -4645,8 +4996,7 @@
    "foco": 75,
    "vistasYT": 21649,
    "duracionSeg": 1834,
-   "adulto": true,
-   "nueva": false
+   "adulto": true
   },
   {
    "id": "eroticas-mejor-apuesta",
@@ -4669,8 +5019,7 @@
    "foco": 35,
    "vistasYT": 2227,
    "duracionSeg": 8233,
-   "adulto": true,
-   "nueva": false
+   "adulto": true
   },
   {
    "id": "fantasia-alfa-invierno-tres-hombres",
@@ -4695,8 +5044,7 @@
    ],
    "foco": 50,
    "vistasYT": 31706,
-   "duracionSeg": 2632,
-   "nueva": false
+   "duracionSeg": 2632
   },
   {
    "id": "fantasia-rey-lobo-hacha-vampiros",
@@ -4721,8 +5069,7 @@
    ],
    "foco": 50,
    "vistasYT": 213925,
-   "duracionSeg": 3822,
-   "nueva": false
+   "duracionSeg": 3822
   },
   {
    "id": "fantasia-loba-madre-cazador",
@@ -4747,8 +5094,7 @@
    ],
    "foco": 50,
    "vistasYT": 141877,
-   "duracionSeg": 1315,
-   "nueva": false
+   "duracionSeg": 1315
   },
   {
    "id": "fantasia-marcada-heredero-vampiro",
@@ -4772,8 +5118,7 @@
    ],
    "foco": 50,
    "vistasYT": 3436,
-   "duracionSeg": 6233,
-   "nueva": false
+   "duracionSeg": 6233
   },
   {
    "id": "fantasia-vampiros-cementerio-luna-sangre",
@@ -4797,8 +5142,7 @@
    ],
    "foco": 50,
    "vistasYT": 135170,
-   "duracionSeg": 5144,
-   "nueva": false
+   "duracionSeg": 5144
   },
   {
    "id": "fantasia-el-vampiro-clasico",
@@ -4822,8 +5166,7 @@
    ],
    "foco": 50,
    "vistasYT": 6715568,
-   "duracionSeg": 4908,
-   "nueva": false
+   "duracionSeg": 4908
   },
   {
    "id": "fantasia-excalibur-kid-arturo",
@@ -4848,8 +5191,7 @@
    ],
    "foco": 50,
    "vistasYT": 56349,
-   "duracionSeg": 5430,
-   "nueva": false
+   "duracionSeg": 5430
   },
   {
    "id": "fantasia-barbaro-bruja-lobos",
@@ -4873,8 +5215,7 @@
    ],
    "foco": 50,
    "vistasYT": 42060,
-   "duracionSeg": 5322,
-   "nueva": false
+   "duracionSeg": 5322
   },
   {
    "id": "fantasia-espada-olvidada",
@@ -4898,8 +5239,7 @@
    ],
    "foco": 50,
    "vistasYT": 194,
-   "duracionSeg": 1562,
-   "nueva": false
+   "duracionSeg": 1562
   },
   {
    "id": "fantasia-thor-conquistador",
@@ -4924,8 +5264,7 @@
    ],
    "foco": 50,
    "vistasYT": 4725,
-   "duracionSeg": 5056,
-   "nueva": false
+   "duracionSeg": 5056
   },
   {
    "id": "fantasia-espada-magica-clasica",
@@ -4950,8 +5289,7 @@
    ],
    "foco": 50,
    "vistasYT": 12633,
-   "duracionSeg": 4820,
-   "nueva": false
+   "duracionSeg": 4820
   },
   {
    "id": "fantasia-leyenda-rey-arturo",
@@ -4976,8 +5314,7 @@
    ],
    "foco": 50,
    "vistasYT": 110,
-   "duracionSeg": 5081,
-   "nueva": false
+   "duracionSeg": 5081
   },
   {
    "id": "original-vampiro-espero-200-anos",
@@ -5001,7 +5338,6 @@
    ],
    "duracionSeg": 64,
    "vertical": true,
-   "nueva": false,
    "vistasYT": 73
   },
   {
@@ -5027,7 +5363,6 @@
    ],
    "duracionSeg": 56,
    "vertical": true,
-   "nueva": false,
    "vistasYT": 235
   },
   {
@@ -5053,8 +5388,7 @@
    ],
    "foco": 50.2,
    "vistasYT": 798,
-   "duracionSeg": 3629,
-   "nueva": false
+   "duracionSeg": 3629
   },
   {
    "claves": "fantasia princesa rey dragon principe domadora imperio prometida abandono matrimonio",
@@ -5079,8 +5413,7 @@
    ],
    "foco": 10.8,
    "vistasYT": 136423,
-   "duracionSeg": 4188,
-   "nueva": false
+   "duracionSeg": 4188
   },
   {
    "claves": "fantasia dragon maldito gemelos hijos sirvienta reina maldicion castillo secreto",
@@ -5105,8 +5438,7 @@
    ],
    "foco": 37.9,
    "vistasYT": 175288,
-   "duracionSeg": 5428,
-   "nueva": false
+   "duracionSeg": 5428
   },
   {
    "claves": "fantasia nina princesa perdida bestias animales reino ducado magia guerra heroina",
@@ -5131,8 +5463,7 @@
    ],
    "foco": 52.3,
    "vistasYT": 27502,
-   "duracionSeg": 8531,
-   "nueva": false
+   "duracionSeg": 8531
   },
   {
    "claves": "fantasia fenix renace reencarna magia oscura hermana falsa principe venganza imperio",
@@ -5157,8 +5488,7 @@
    ],
    "foco": 50.1,
    "vistasYT": 4452,
-   "duracionSeg": 12035,
-   "nueva": false
+   "duracionSeg": 12035
   },
   {
    "claves": "fantasia hechicera bruja trol troll bosque oscuro magia perseguida medieval",
@@ -5183,8 +5513,7 @@
    ],
    "foco": 74.5,
    "vistasYT": 2506,
-   "duracionSeg": 915,
-   "nueva": false
+   "duracionSeg": 915
   },
   {
    "claves": "epoca bruja inquisicion hoguera curandera 1612 pirineo aragon capitan misterio",
@@ -5209,8 +5538,7 @@
    ],
    "foco": 37.1,
    "vistasYT": 217221,
-   "duracionSeg": 3822,
-   "nueva": false
+   "duracionSeg": 3822
   },
   {
    "claves": "epoca duque ama de llaves sirvienta mansion navidad 1885 mayordomo justicia",
@@ -5235,8 +5563,7 @@
    ],
    "foco": 47.6,
    "vistasYT": 6029,
-   "duracionSeg": 1000,
-   "nueva": false
+   "duracionSeg": 1000
   },
   {
    "claves": "epoca duque nina fugitiva hija magistrado carruaje navidad 1885 castillo adoptada",
@@ -5261,8 +5588,7 @@
    ],
    "foco": 65.9,
    "vistasYT": 1016999,
-   "duracionSeg": 2518,
-   "nueva": false
+   "duracionSeg": 2518
   },
   {
    "claves": "epoca duque madrastra costurera modista vestido novia sevilla 1884 robo herencia",
@@ -5287,8 +5613,7 @@
    ],
    "foco": 80.1,
    "vistasYT": 30551,
-   "duracionSeg": 1893,
-   "nueva": false
+   "duracionSeg": 1893
   },
   {
    "claves": "epoca duque institutriz maestra ninera sobrinos huerfanos mansion navidad burgos",
@@ -5313,8 +5638,7 @@
    ],
    "foco": 54.4,
    "vistasYT": 18935,
-   "duracionSeg": 2300,
-   "nueva": false
+   "duracionSeg": 2300
   },
   {
    "claves": "epoca duque hija bella hermana colmenas abejas miel madrastra novia leon romance",
@@ -5339,8 +5663,7 @@
    ],
    "foco": 43.3,
    "vistasYT": 87128,
-   "duracionSeg": 2542,
-   "nueva": false
+   "duracionSeg": 2542
   },
   {
    "claves": "millonario rico fingio pobre humilde identidad oculta secreto prueba amor verdadero",
@@ -5364,8 +5687,7 @@
    ],
    "foco": 24.0,
    "vistasYT": 395103,
-   "duracionSeg": 859,
-   "nueva": false
+   "duracionSeg": 859
   },
   {
    "claves": "millonario rico humillado tienda lujo boutique vestido esposa apariencia pobre karma",
@@ -5389,8 +5711,7 @@
    ],
    "foco": 50.0,
    "vistasYT": 357852,
-   "duracionSeg": 646,
-   "nueva": false
+   "duracionSeg": 646
   },
   {
    "claves": "millonario heredero sirvienta empleada domestica amor prohibido familia rica secreto",
@@ -5414,8 +5735,7 @@
    ],
    "foco": 59.0,
    "vistasYT": 54194,
-   "duracionSeg": 1102,
-   "nueva": false
+   "duracionSeg": 1102
   },
   {
    "claves": "millonario regreso norte estados unidos migrante deportado familia ingrata madre dolares",
@@ -5439,8 +5759,7 @@
    ],
    "foco": 64.8,
    "vistasYT": 893179,
-   "duracionSeg": 1014,
-   "nueva": false
+   "duracionSeg": 1014
   },
   {
    "claves": "venganza regreso abandonada embarazada invierno nieve esposo suegra millonaria empresaria",
@@ -5464,8 +5783,7 @@
    ],
    "foco": 49.7,
    "vistasYT": 311133,
-   "duracionSeg": 1954,
-   "nueva": false
+   "duracionSeg": 1954
   },
   {
    "claves": "venganza amante embarazada aniversario esposo infiel esposa duena herencia testamento",
@@ -5489,8 +5807,7 @@
    ],
    "foco": 48.4,
    "vistasYT": 59908,
-   "duracionSeg": 628,
-   "nueva": false
+   "duracionSeg": 628
   },
   {
    "claves": "venganza plantado altar boda pobre regreso millonario hacienda novia pasado karma",
@@ -5514,8 +5831,7 @@
    ],
    "foco": 16.0,
    "vistasYT": 260341,
-   "duracionSeg": 908,
-   "nueva": false
+   "duracionSeg": 908
   },
   {
    "claves": "venganza amante cena empresa esposo infiel esposa duena jefa herencia secreta",
@@ -5539,8 +5855,7 @@
    ],
    "foco": 100,
    "vistasYT": 133803,
-   "duracionSeg": 3043,
-   "nueva": false
+   "duracionSeg": 3043
   },
   {
    "claves": "secreto identidad oculta matrimonio contrato jefa presidenta ceo desconocido avion gala",
@@ -5564,8 +5879,7 @@
    ],
    "foco": 37.1,
    "vistasYT": 3637334,
-   "duracionSeg": 3795,
-   "nueva": false
+   "duracionSeg": 3795
   },
   {
    "claves": "secreto identidad oculta dueno hotel millonario pobre humillado regreso venganza robo",
@@ -5589,8 +5903,7 @@
    ],
    "foco": 34.2,
    "vistasYT": 1257167,
-   "duracionSeg": 1983,
-   "nueva": false
+   "duracionSeg": 1983
   },
   {
    "claves": "secreto identidad oculta heredero millonario empresa banco jefe despidio empleado fortuna",
@@ -5614,8 +5927,7 @@
    ],
    "foco": 28.8,
    "vistasYT": 32908,
-   "duracionSeg": 1977,
-   "nueva": false
+   "duracionSeg": 1977
   },
   {
    "claves": "secreto identidad oculta duena empresa nochebuena navidad suegra divorcio pobre deuda",
@@ -5639,8 +5951,7 @@
    ],
    "foco": 22.1,
    "vistasYT": 13863,
-   "duracionSeg": 908,
-   "nueva": false
+   "duracionSeg": 908
   },
   {
    "claves": "suegra nuera nochebuena navidad fabrica duena humillacion echaron casa justicia familia",
@@ -5665,8 +5976,7 @@
    ],
    "foco": 73.1,
    "vistasYT": 1049083,
-   "duracionSeg": 1044,
-   "nueva": false
+   "duracionSeg": 1044
   },
   {
    "claves": "suegra nuera pobre heredera multimillonaria humillacion herencia finca firmas justicia",
@@ -5691,8 +6001,7 @@
    ],
    "foco": 39.5,
    "vistasYT": 64,
-   "duracionSeg": 2016,
-   "nueva": false
+   "duracionSeg": 2016
   },
   {
    "claves": "herencia testamento segundo sobre hijo madre rancho hacienda agave fortuna justicia",
@@ -5717,8 +6026,7 @@
    ],
    "foco": 18.6,
    "vistasYT": 2391,
-   "duracionSeg": 2882,
-   "nueva": false
+   "duracionSeg": 2882
   },
   {
    "claves": "herencia hermanos casa madre testamento cura sacristia migrante phoenix justicia",
@@ -5743,8 +6051,7 @@
    ],
    "foco": 88.9,
    "vistasYT": 163,
-   "duracionSeg": 1820,
-   "nueva": false
+   "duracionSeg": 1820
   },
   {
    "claves": "viuda cunados rancho herencia testamento pueblo comadre partera humillacion justicia",
@@ -5769,8 +6076,7 @@
    ],
    "foco": 48.9,
    "vistasYT": 5441,
-   "duracionSeg": 2072,
-   "nueva": false
+   "duracionSeg": 2072
   },
   {
    "claves": "pueblo abuela hijos ingratos maquina coser cajon secreto escritura cooperativa cafe",
@@ -5795,8 +6101,7 @@
    ],
    "foco": 36.9,
    "vistasYT": 5037,
-   "duracionSeg": 1806,
-   "nueva": false
+   "duracionSeg": 1806
   },
   {
    "claves": "pueblo padre novia boda humillaron hotel tortillas deuda dignidad familia justicia",
@@ -5821,8 +6126,7 @@
    ],
    "foco": 17.8,
    "vistasYT": 82476,
-   "duracionSeg": 767,
-   "nueva": false
+   "duracionSeg": 767
   },
   {
    "claves": "pueblo marranita cerda granja humillacion pago abuela amor superacion justicia",
@@ -5847,8 +6151,7 @@
    ],
    "foco": 27.3,
    "vistasYT": 1085,
-   "duracionSeg": 831,
-   "nueva": false
+   "duracionSeg": 831
   },
   {
    "claves": "madre hija boda vestido humilde salon pago terreno costurera humillacion perdon",
@@ -5873,8 +6176,7 @@
    ],
    "foco": 21.9,
    "vistasYT": 170482,
-   "duracionSeg": 6747,
-   "nueva": false
+   "duracionSeg": 6747
   },
   {
    "claves": "madre hija embarazada abandonada humillada olivar ruinas pueblo superacion hogar",
@@ -5899,8 +6201,7 @@
    ],
    "foco": 50,
    "vistasYT": 11788,
-   "duracionSeg": 6097,
-   "nueva": false
+   "duracionSeg": 6097
   },
   {
    "claves": "amor matrimonio forzado pobre poderoso pueblo madrastra herencia hoteles humillacion",
@@ -5925,8 +6226,7 @@
    ],
    "foco": 69.2,
    "vistasYT": 476156,
-   "duracionSeg": 985,
-   "nueva": false
+   "duracionSeg": 985
   },
   {
    "claves": "amor hacendado viudo maestra pueblo panaderia hijos escuela romance segunda oportunidad",
@@ -5951,8 +6251,7 @@
    ],
    "foco": 18.0,
    "vistasYT": 13794,
-   "duracionSeg": 1839,
-   "nueva": false
+   "duracionSeg": 1839
   },
   {
    "id": "fantasia-estrella-navidad",
@@ -5975,8 +6274,7 @@
    ],
    "foco": 16.5,
    "vistasYT": 254971,
-   "duracionSeg": 5487,
-   "nueva": false
+   "duracionSeg": 5487
   },
   {
    "id": "fantasia-gemelas-brujita",
@@ -5999,8 +6297,7 @@
    ],
    "foco": 37.6,
    "vistasYT": 30815,
-   "duracionSeg": 5423,
-   "nueva": false
+   "duracionSeg": 5423
   },
   {
    "id": "fantasia-esclava-haren-princesa",
@@ -6023,8 +6320,7 @@
    ],
    "foco": 25.7,
    "vistasYT": 38988,
-   "duracionSeg": 1214,
-   "nueva": false
+   "duracionSeg": 1214
   },
   {
    "id": "fantasia-tres-princesas-lenador",
@@ -6047,8 +6343,7 @@
    ],
    "foco": 53.0,
    "vistasYT": 99651,
-   "duracionSeg": 1692,
-   "nueva": false
+   "duracionSeg": 1692
   },
   {
    "id": "fantasia-corona-dragon-arrodillo",
@@ -6071,8 +6366,7 @@
    ],
    "foco": 26.4,
    "vistasYT": 21175,
-   "duracionSeg": 4429,
-   "nueva": false
+   "duracionSeg": 4429
   },
   {
    "id": "fantasia-rey-demonio-maestra-bruja",
@@ -6095,8 +6389,7 @@
    ],
    "foco": 49.4,
    "vistasYT": 34076,
-   "duracionSeg": 4892,
-   "nueva": false
+   "duracionSeg": 4892
   },
   {
    "id": "fantasia-bruja-300-anos",
@@ -6119,8 +6412,7 @@
    ],
    "foco": 78.3,
    "vistasYT": 22536,
-   "duracionSeg": 4764,
-   "nueva": false
+   "duracionSeg": 4764
   },
   {
    "id": "fantasia-renaci-rey-dragon",
@@ -6143,8 +6435,7 @@
    ],
    "foco": 48.9,
    "vistasYT": 303461,
-   "duracionSeg": 4976,
-   "nueva": false
+   "duracionSeg": 4976
   },
   {
    "id": "fantasia-novia-dragon",
@@ -6167,8 +6458,7 @@
    ],
    "foco": 47.3,
    "vistasYT": 33243,
-   "duracionSeg": 1406,
-   "nueva": false
+   "duracionSeg": 1406
   },
   {
    "id": "amor-veinte-anos-mentiras",
@@ -6191,8 +6481,7 @@
    ],
    "foco": 81.8,
    "vistasYT": 888,
-   "duracionSeg": 1178,
-   "nueva": false
+   "duracionSeg": 1178
   },
   {
    "id": "matrimonio-contrato-dinero-madre",
@@ -6215,8 +6504,7 @@
    ],
    "foco": 11.7,
    "vistasYT": 4295,
-   "duracionSeg": 1385,
-   "nueva": false
+   "duracionSeg": 1385
   },
   {
    "id": "regreso-declarada-muerta",
@@ -6239,8 +6527,7 @@
    ],
    "foco": 100,
    "vistasYT": 27,
-   "duracionSeg": 501,
-   "nueva": false
+   "duracionSeg": 501
   },
   {
    "id": "venganza-vendida-feria-hacienda",
@@ -6263,8 +6550,7 @@
    ],
    "foco": 26.2,
    "vistasYT": 15334,
-   "duracionSeg": 3507,
-   "nueva": false
+   "duracionSeg": 3507
   },
   {
    "id": "secreto-adoptada-sangre-hija",
@@ -6287,8 +6573,7 @@
    ],
    "foco": 72.5,
    "vistasYT": 24,
-   "duracionSeg": 2158,
-   "nueva": false
+   "duracionSeg": 2158
   },
   {
    "id": "jefa-ceo-exnovia-15-anos",
@@ -6311,8 +6596,7 @@
    ],
    "foco": 79.6,
    "vistasYT": 53409,
-   "duracionSeg": 1501,
-   "nueva": false
+   "duracionSeg": 1501
   },
   {
    "id": "madre-hija-enferma-triunfar",
@@ -6335,8 +6619,7 @@
    ],
    "foco": 18.2,
    "vistasYT": 9393,
-   "duracionSeg": 4003,
-   "nueva": false
+   "duracionSeg": 4003
   },
   {
    "id": "pueblo-pistolero-cabana-novia",
@@ -6359,8 +6642,7 @@
    ],
    "foco": 35.0,
    "vistasYT": 264026,
-   "duracionSeg": 2680,
-   "nueva": false
+   "duracionSeg": 2680
   },
   {
    "id": "herencia-maquina-coser-escritura",
@@ -6383,8 +6665,7 @@
    ],
    "foco": 72.9,
    "vistasYT": 101,
-   "duracionSeg": 822,
-   "nueva": false
+   "duracionSeg": 822
   },
   {
    "id": "amor-prohibido-tierra-saldana",
@@ -6407,8 +6688,7 @@
    ],
    "foco": 25.9,
    "vistasYT": 376108,
-   "duracionSeg": 2396,
-   "nueva": false
+   "duracionSeg": 2396
   },
   {
    "id": "contrato-dos-anos-amor",
@@ -6430,8 +6710,7 @@
    ],
    "foco": 100,
    "vistasYT": 31345,
-   "duracionSeg": 7899,
-   "nueva": false
+   "duracionSeg": 7899
   },
   {
    "id": "patrona-enamoro-trabajador",
@@ -6453,8 +6732,7 @@
    ],
    "foco": 35.9,
    "vistasYT": 90974,
-   "duracionSeg": 721,
-   "nueva": false
+   "duracionSeg": 721
   },
   {
    "id": "volvio-houston-vivero-madre",
@@ -6477,8 +6755,7 @@
    ],
    "foco": 50.6,
    "vistasYT": 1049,
-   "duracionSeg": 1802,
-   "nueva": false
+   "duracionSeg": 1802
   },
   {
    "id": "regreso-jefa-exmarido",
@@ -6501,8 +6778,7 @@
    ],
    "foco": 30.7,
    "vistasYT": 13637,
-   "duracionSeg": 4788,
-   "nueva": false
+   "duracionSeg": 4788
   },
   {
    "id": "herencia-hacienda-caballo",
@@ -6525,8 +6801,7 @@
    ],
    "foco": 67.0,
    "vistasYT": 31558,
-   "duracionSeg": 1198,
-   "nueva": false
+   "duracionSeg": 1198
   },
   {
    "id": "cajetera-patron-peon",
@@ -6548,8 +6823,7 @@
    ],
    "foco": 19.0,
    "vistasYT": 32788,
-   "duracionSeg": 1910,
-   "nueva": false
+   "duracionSeg": 1910
   },
   {
    "id": "venganza-capadocia",
@@ -6571,8 +6845,7 @@
    ],
    "foco": 49.9,
    "vistasYT": 67368,
-   "duracionSeg": 500,
-   "nueva": false
+   "duracionSeg": 500
   },
   {
    "id": "suegra-cocina-duena-empresa",
@@ -6595,8 +6868,7 @@
    ],
    "foco": 80.3,
    "vistasYT": 17634,
-   "duracionSeg": 550,
-   "nueva": false
+   "duracionSeg": 550
   },
   {
    "id": "matrimonio-contrato-ceo-perfumes",
@@ -6617,8 +6889,7 @@
    ],
    "foco": 87.7,
    "vistasYT": 130777,
-   "duracionSeg": 1675,
-   "nueva": false
+   "duracionSeg": 1675
   },
   {
    "id": "regreso-novia-jueza",
@@ -6640,8 +6911,7 @@
    ],
    "foco": 80.3,
    "vistasYT": 365935,
-   "duracionSeg": 2742,
-   "nueva": false
+   "duracionSeg": 2742
   },
   {
    "id": "venganza-renaci-boda",
@@ -6662,8 +6932,7 @@
    ],
    "foco": 8.4,
    "vistasYT": 11547,
-   "duracionSeg": 1508,
-   "nueva": false
+   "duracionSeg": 1508
   },
   {
    "id": "venganza-baby-shower-empresa",
@@ -6684,8 +6953,7 @@
    ],
    "foco": 74.4,
    "vistasYT": 9385,
-   "duracionSeg": 1645,
-   "nueva": false
+   "duracionSeg": 1645
   },
   {
    "id": "gemelas-intercambio-esposos",
@@ -6707,8 +6975,7 @@
    ],
    "foco": 95.1,
    "vistasYT": 47933,
-   "duracionSeg": 9064,
-   "nueva": false
+   "duracionSeg": 9064
   },
   {
    "id": "jefa-humillo-peon",
@@ -6730,8 +6997,7 @@
    ],
    "foco": 18.5,
    "vistasYT": 405360,
-   "duracionSeg": 1963,
-   "nueva": false
+   "duracionSeg": 1963
   },
   {
    "id": "empleada-habla-aleman",
@@ -6753,8 +7019,7 @@
    ],
    "foco": 15.1,
    "vistasYT": 49812,
-   "duracionSeg": 6135,
-   "nueva": false
+   "duracionSeg": 6135
   },
   {
    "id": "madre-hija-era-sal",
@@ -6777,8 +7042,7 @@
    ],
    "foco": 22.7,
    "vistasYT": 7,
-   "duracionSeg": 3518,
-   "nueva": false
+   "duracionSeg": 3518
   },
   {
    "id": "pueblo-viejo-chivo-subasta",
@@ -6799,8 +7063,7 @@
    ],
    "foco": 78.4,
    "vistasYT": 329502,
-   "duracionSeg": 2738,
-   "nueva": false
+   "duracionSeg": 2738
   },
   {
    "id": "secreto-abuelo-tierras",
@@ -6822,8 +7085,7 @@
    ],
    "foco": 21.9,
    "vistasYT": 49423,
-   "duracionSeg": 5038,
-   "nueva": false
+   "duracionSeg": 5038
   },
   {
    "id": "mendigo-hotel-dueno",
@@ -6846,8 +7108,7 @@
    ],
    "foco": 18.8,
    "vistasYT": 1833,
-   "duracionSeg": 483,
-   "nueva": false
+   "duracionSeg": 483
   },
   {
    "id": "suegra-golpeo-nuera-empresa",
@@ -6870,8 +7131,7 @@
    ],
    "foco": 79.5,
    "vistasYT": 102154,
-   "duracionSeg": 8612,
-   "nueva": false
+   "duracionSeg": 8612
   },
   {
    "id": "sirvienta-heredera-cafetal",
@@ -6894,8 +7154,7 @@
    ],
    "foco": 62.4,
    "vistasYT": 1965,
-   "duracionSeg": 686,
-   "nueva": false
+   "duracionSeg": 686
   },
   {
    "id": "millonaria-sirvienta-hija",
@@ -6917,8 +7176,7 @@
    ],
    "foco": 69.4,
    "vistasYT": 13111,
-   "duracionSeg": 888,
-   "nueva": false
+   "duracionSeg": 888
   },
   {
    "id": "empleada-hermana-anillo",
@@ -6940,8 +7198,7 @@
    ],
    "foco": 93.9,
    "vistasYT": 13934,
-   "duracionSeg": 1154,
-   "nueva": false
+   "duracionSeg": 1154
   },
   {
    "id": "novia-limpiadora-madre",
@@ -6963,8 +7220,7 @@
    ],
    "foco": 87.5,
    "vistasYT": 46265,
-   "duracionSeg": 951,
-   "nueva": false
+   "duracionSeg": 951
   },
   {
    "id": "divorcio-juez-mantenida",
@@ -6987,8 +7243,7 @@
    ],
    "foco": 21.8,
    "vistasYT": 398124,
-   "duracionSeg": 3404,
-   "nueva": false
+   "duracionSeg": 3404
   },
   {
    "id": "empleada-testamento-pagina",
@@ -7011,8 +7266,7 @@
    ],
    "foco": 5.3,
    "vistasYT": 524328,
-   "duracionSeg": 6101,
-   "nueva": false
+   "duracionSeg": 6101
   },
   {
    "id": "abuela-patio-navidad",
@@ -7034,8 +7288,7 @@
    ],
    "foco": 30.2,
    "vistasYT": 12910,
-   "duracionSeg": 1901,
-   "nueva": false
+   "duracionSeg": 1901
   },
   {
    "id": "divorcio-esposo-heredero",
@@ -7058,8 +7311,7 @@
    ],
    "foco": 78.8,
    "vistasYT": 2508,
-   "duracionSeg": 1390,
-   "nueva": false
+   "duracionSeg": 1390
   },
   {
    "id": "suegra-albanil-rico",
@@ -7082,8 +7334,7 @@
    ],
    "foco": 14.6,
    "vistasYT": 39140,
-   "duracionSeg": 1581,
-   "nueva": false
+   "duracionSeg": 1581
   },
   {
    "id": "mesera-heredo-restaurante",
@@ -7106,8 +7357,7 @@
    ],
    "foco": 32.7,
    "vistasYT": 1932,
-   "duracionSeg": 1158,
-   "nueva": false
+   "duracionSeg": 1158
   },
   {
    "id": "arroz-frio-suelo",
@@ -7130,8 +7380,7 @@
    ],
    "foco": 40.9,
    "vistasYT": 72999,
-   "duracionSeg": 2109,
-   "nueva": false
+   "duracionSeg": 2109
   },
   {
    "id": "nuera-humillo-suegra",
@@ -7153,8 +7402,7 @@
    ],
    "foco": 15.8,
    "vistasYT": 118421,
-   "duracionSeg": 1407,
-   "nueva": false
+   "duracionSeg": 1407
   },
   {
    "id": "suegra-pase-hospital",
@@ -7177,8 +7425,7 @@
    ],
    "foco": 92.5,
    "vistasYT": 20184,
-   "duracionSeg": 951,
-   "nueva": false
+   "duracionSeg": 951
   },
   {
    "id": "suegra-inversionistas-cafe",
@@ -7201,8 +7448,7 @@
    ],
    "foco": 17.4,
    "vistasYT": 91806,
-   "duracionSeg": 5689,
-   "nueva": false
+   "duracionSeg": 5689
   },
   {
    "id": "prometida-camaras-madre",
@@ -7225,8 +7471,7 @@
    ],
    "foco": 77.4,
    "vistasYT": 60859,
-   "duracionSeg": 1012,
-   "nueva": false
+   "duracionSeg": 1012
   },
   {
    "id": "suegra-echo-calle-casa",
@@ -7248,8 +7493,7 @@
    ],
    "foco": 30.6,
    "vistasYT": 5042,
-   "duracionSeg": 1356,
-   "nueva": false
+   "duracionSeg": 1356
   },
   {
    "id": "jardinera-colegio",
@@ -7272,8 +7516,7 @@
    ],
    "foco": 22.8,
    "vistasYT": 31087,
-   "duracionSeg": 3851,
-   "nueva": false
+   "duracionSeg": 3851
   },
   {
    "id": "suegra-boda-salon",
@@ -7296,8 +7539,7 @@
    ],
    "foco": 24.2,
    "vistasYT": 19434,
-   "duracionSeg": 1717,
-   "nueva": false
+   "duracionSeg": 1717
   },
   {
    "id": "esposa-300-pesos",
@@ -7320,8 +7562,7 @@
    ],
    "foco": 19.7,
    "vistasYT": 72172,
-   "duracionSeg": 1899,
-   "nueva": false
+   "duracionSeg": 1899
   },
   {
    "id": "jardinero-ingeniero",
@@ -7344,8 +7585,7 @@
    ],
    "foco": 75.7,
    "vistasYT": 1249,
-   "duracionSeg": 630,
-   "nueva": false
+   "duracionSeg": 630
   },
   {
    "id": "abuelo-botas",
@@ -7368,8 +7608,7 @@
    ],
    "foco": 23.2,
    "vistasYT": 84855,
-   "duracionSeg": 1045,
-   "nueva": false
+   "duracionSeg": 1045
   },
   {
    "id": "elotero-dueno",
@@ -7392,8 +7631,7 @@
    ],
    "foco": 75.5,
    "vistasYT": 8090,
-   "duracionSeg": 1799,
-   "nueva": false
+   "duracionSeg": 1799
   },
   {
    "id": "mendigo-limpiadora",
@@ -7416,8 +7654,7 @@
    ],
    "foco": 47.6,
    "vistasYT": 721141,
-   "duracionSeg": 1118,
-   "nueva": false
+   "duracionSeg": 1118
   },
   {
    "id": "mendigo-almazara",
@@ -7440,8 +7677,7 @@
    ],
    "foco": 68.1,
    "vistasYT": 10554,
-   "duracionSeg": 2591,
-   "nueva": false
+   "duracionSeg": 2591
   },
   {
    "id": "suegra-escrituras",
@@ -7464,8 +7700,7 @@
    ],
    "foco": 69.7,
    "vistasYT": 105097,
-   "duracionSeg": 3912,
-   "nueva": false
+   "duracionSeg": 3912
   },
   {
    "id": "suegra-testamento",
@@ -7488,8 +7723,7 @@
    ],
    "foco": 22.0,
    "vistasYT": 118054,
-   "duracionSeg": 890,
-   "nueva": false
+   "duracionSeg": 890
   },
   {
    "id": "hija-hacendado",
@@ -7512,8 +7746,7 @@
    ],
    "foco": 51.0,
    "vistasYT": 93453,
-   "duracionSeg": 1704,
-   "nueva": false
+   "duracionSeg": 1704
   },
   {
    "id": "esposa-fiesta-amante",
@@ -7536,8 +7769,7 @@
    ],
    "foco": 80.8,
    "vistasYT": 10849,
-   "duracionSeg": 1758,
-   "nueva": false
+   "duracionSeg": 1758
   },
   {
    "id": "jornalero-pobre",
@@ -7559,8 +7791,7 @@
    ],
    "foco": 30.3,
    "vistasYT": 152226,
-   "duracionSeg": 723,
-   "nueva": false
+   "duracionSeg": 723
   },
   {
    "id": "abandonada-altar",
@@ -7582,8 +7813,7 @@
    ],
    "foco": 50.3,
    "vistasYT": 1577183,
-   "duracionSeg": 2832,
-   "nueva": false
+   "duracionSeg": 2832
   },
   {
    "id": "dueno-esquina",
@@ -7605,8 +7835,7 @@
    ],
    "foco": 70.7,
    "vistasYT": 22110,
-   "duracionSeg": 4971,
-   "nueva": false
+   "duracionSeg": 4971
   },
   {
    "id": "quiebra-familia",
@@ -7628,8 +7857,7 @@
    ],
    "foco": 29.8,
    "vistasYT": 123979,
-   "duracionSeg": 313,
-   "nueva": false
+   "duracionSeg": 313
   },
   {
    "id": "mecanico-flota",
@@ -7651,8 +7879,7 @@
    ],
    "foco": 21.7,
    "vistasYT": 431660,
-   "duracionSeg": 1611,
-   "nueva": false
+   "duracionSeg": 1611
   },
   {
    "id": "dueno-invisible",
@@ -7674,8 +7901,7 @@
    ],
    "foco": 87.7,
    "vistasYT": 343314,
-   "duracionSeg": 5379,
-   "nueva": false
+   "duracionSeg": 5379
   },
   {
    "id": "partera-rios",
@@ -7697,8 +7923,7 @@
    ],
    "foco": 92.1,
    "vistasYT": 187,
-   "duracionSeg": 894,
-   "nueva": false
+   "duracionSeg": 894
   },
   {
    "id": "limosnero-rancho",
@@ -7720,8 +7945,7 @@
    ],
    "foco": 95.9,
    "vistasYT": 30180,
-   "duracionSeg": 1555,
-   "nueva": false
+   "duracionSeg": 1555
   },
   {
    "id": "pintor-dueno",
@@ -7743,8 +7967,7 @@
    ],
    "foco": 12.0,
    "vistasYT": 628255,
-   "duracionSeg": 1106,
-   "nueva": false
+   "duracionSeg": 1106
   },
   {
    "id": "peon-rancho",
@@ -7766,8 +7989,7 @@
    ],
    "foco": 66.8,
    "vistasYT": 166205,
-   "duracionSeg": 588,
-   "nueva": false
+   "duracionSeg": 588
   },
   {
    "id": "cabana-abuelos",
@@ -7789,8 +8011,7 @@
    ],
    "foco": 85.8,
    "vistasYT": 15566,
-   "duracionSeg": 1565,
-   "nueva": false
+   "duracionSeg": 1565
   },
   {
    "id": "plato-perro",
@@ -7812,8 +8033,7 @@
    ],
    "foco": 30.0,
    "vistasYT": 53771,
-   "duracionSeg": 1607,
-   "nueva": false
+   "duracionSeg": 1607
   },
   {
    "id": "suegra-banco",
@@ -7835,8 +8055,7 @@
    ],
    "foco": 88.4,
    "vistasYT": 47452,
-   "duracionSeg": 2135,
-   "nueva": false
+   "duracionSeg": 2135
   },
   {
    "id": "carta-hermanos",
@@ -7858,8 +8077,7 @@
    ],
    "foco": 18.5,
    "vistasYT": 190,
-   "duracionSeg": 604,
-   "nueva": false
+   "duracionSeg": 604
   },
   {
    "id": "hermana-gemelos",
@@ -7881,8 +8099,7 @@
    ],
    "foco": 54.9,
    "vistasYT": 18542,
-   "duracionSeg": 4358,
-   "nueva": false
+   "duracionSeg": 4358
   },
   {
    "id": "duque-arruinado",
@@ -7904,8 +8121,7 @@
    ],
    "foco": 30.3,
    "vistasYT": 217916,
-   "duracionSeg": 2315,
-   "nueva": false
+   "duracionSeg": 2315
   },
   {
    "id": "duque-ciego",
@@ -7927,8 +8143,7 @@
    ],
    "foco": 47.8,
    "vistasYT": 196393,
-   "duracionSeg": 1964,
-   "nueva": false
+   "duracionSeg": 1964
   },
   {
    "id": "duque-esposa",
@@ -7950,8 +8165,7 @@
    ],
    "foco": 30.6,
    "vistasYT": 8864,
-   "duracionSeg": 3268,
-   "nueva": false
+   "duracionSeg": 3268
   },
   {
    "id": "duque-mendigo",
@@ -7973,8 +8187,7 @@
    ],
    "foco": 56.3,
    "vistasYT": 110689,
-   "duracionSeg": 1724,
-   "nueva": false
+   "duracionSeg": 1724
   },
   {
    "id": "novia-duque",
@@ -7996,8 +8209,7 @@
    ],
    "foco": 41.9,
    "vistasYT": 15995,
-   "duracionSeg": 1985,
-   "nueva": false
+   "duracionSeg": 1985
   },
   {
    "id": "duque-no-fingia",
@@ -8019,8 +8231,7 @@
    ],
    "foco": 39.7,
    "vistasYT": 38510,
-   "duracionSeg": 3812,
-   "nueva": false
+   "duracionSeg": 3812
   },
   {
    "id": "amante-casa",
@@ -8042,8 +8253,7 @@
    ],
    "foco": 46.5,
    "vistasYT": 13056,
-   "duracionSeg": 827,
-   "nueva": false
+   "duracionSeg": 827
   },
   {
    "id": "siete-dias",
@@ -8064,8 +8274,7 @@
    ],
    "foco": 30.5,
    "vistasYT": 27213,
-   "duracionSeg": 1497,
-   "nueva": false
+   "duracionSeg": 1497
   },
   {
    "id": "papeles-firmados",
@@ -8087,8 +8296,7 @@
    ],
    "foco": 83.4,
    "vistasYT": 166706,
-   "duracionSeg": 1334,
-   "nueva": false
+   "duracionSeg": 1334
   },
   {
    "id": "culpa-deseo",
@@ -8113,8 +8321,7 @@
    "foco": 76.0,
    "vistasYT": 28158,
    "duracionSeg": 1612,
-   "adulto": true,
-   "nueva": false
+   "adulto": true
   },
   {
    "id": "esposa-prision",
@@ -8136,8 +8343,7 @@
    ],
    "foco": 12.2,
    "vistasYT": 1138918,
-   "duracionSeg": 5280,
-   "nueva": false
+   "duracionSeg": 5280
   },
   {
    "id": "mendigo-bancos",
@@ -8174,8 +8380,7 @@
    ],
    "foco": 81.6,
    "vistasYT": 100920,
-   "duracionSeg": 2228,
-   "nueva": false
+   "duracionSeg": 2228
   },
   {
    "id": "casarse-mendigo",
@@ -8197,8 +8402,7 @@
    ],
    "foco": 82.0,
    "vistasYT": 65339,
-   "duracionSeg": 1933,
-   "nueva": false
+   "duracionSeg": 1933
   },
   {
    "id": "mendigo-panaderia",
@@ -8255,8 +8459,7 @@
    ],
    "foco": 83.0,
    "vistasYT": 78439,
-   "duracionSeg": 2148,
-   "nueva": false
+   "duracionSeg": 2148
   },
   {
    "id": "mendigo-hotel",
@@ -8298,8 +8501,7 @@
    ],
    "foco": 23.7,
    "vistasYT": 1746,
-   "duracionSeg": 713,
-   "nueva": false
+   "duracionSeg": 713
   },
   {
    "id": "sopa-mendigo",
@@ -8321,8 +8523,7 @@
    ],
    "foco": 39.6,
    "vistasYT": 101463,
-   "duracionSeg": 814,
-   "nueva": false
+   "duracionSeg": 814
   },
   {
    "id": "vagabundo-nochebuena",
@@ -8345,8 +8546,7 @@
    ],
    "foco": 61.9,
    "vistasYT": 207937,
-   "duracionSeg": 4292,
-   "nueva": false
+   "duracionSeg": 4292
   },
   {
    "id": "promesa",
@@ -8414,8 +8614,7 @@
    "titulo": "La promesa que nadie conocía",
    "foco": 21.2,
    "vistasYT": 2655,
-   "duracionSeg": 382,
-   "nueva": false
+   "duracionSeg": 382
   },
   {
    "id": "tia-carta",
@@ -8437,8 +8636,7 @@
    "titulo": "La tía que la crió le robó todo… pero su padre dejó una carta secreta",
    "foco": 85.4,
    "vistasYT": 142382,
-   "duracionSeg": 4145,
-   "nueva": false
+   "duracionSeg": 4145
   },
   {
    "id": "memoria-esposo",
@@ -8459,8 +8657,7 @@
    "titulo": "Fingió perder la memoria y descubrió el oscuro secreto de su esposo",
    "foco": 12.5,
    "vistasYT": 699161,
-   "duracionSeg": 962,
-   "nueva": false
+   "duracionSeg": 962
   },
   {
    "id": "viuda-esposo",
@@ -8481,8 +8678,7 @@
    "titulo": "«Diga que es mi esposo», rogó la viuda al forastero",
    "foco": 74.8,
    "vistasYT": 62428,
-   "duracionSeg": 665,
-   "nueva": false
+   "duracionSeg": 665
   },
   {
    "id": "duque-dama",
@@ -8503,8 +8699,7 @@
    "titulo": "El duque eligió a la joven olvidada",
    "foco": 38.7,
    "vistasYT": 20596,
-   "duracionSeg": 2519,
-   "nueva": false
+   "duracionSeg": 2519
   },
   {
    "id": "hijos-isla",
@@ -8525,8 +8720,7 @@
    "titulo": "Sus hijos ricos le cerraron la puerta en Navidad… sin saber que tenía una isla",
    "foco": 30.0,
    "vistasYT": 939638,
-   "duracionSeg": 3414,
-   "nueva": false
+   "duracionSeg": 3414
   },
   {
    "id": "huerfana-padre",
@@ -8547,8 +8741,7 @@
    "titulo": "Una huérfana llegó buscando a su padre y su madrastra la dejó afuera",
    "foco": 95.0,
    "vistasYT": 1056,
-   "duracionSeg": 1800,
-   "nueva": false
+   "duracionSeg": 1800
   },
   {
    "id": "millonaria-obrera",
@@ -8569,8 +8762,7 @@
    "titulo": "La millonaria humilló a la obrera por un diamante… sin saber que era la verdadera heredera",
    "foco": 88.2,
    "vistasYT": 48792,
-   "duracionSeg": 1068,
-   "nueva": false
+   "duracionSeg": 1068
   },
   {
    "id": "hermanastra-mansion",
@@ -8591,8 +8783,7 @@
    "titulo": "Mi hermanastra se quedó con la mansión de papá. Yo, con su vieja caravana oxidada",
    "foco": 88.6,
    "vistasYT": 237918,
-   "duracionSeg": 921,
-   "nueva": false
+   "duracionSeg": 921
   },
   {
    "id": "conserje-dueno",
@@ -8624,8 +8815,7 @@
    "titulo": "Le tiraron vino al conserje en la fiesta… era el dueño de la empresa",
    "foco": 11.4,
    "vistasYT": 59438,
-   "duracionSeg": 1998,
-   "nueva": false
+   "duracionSeg": 1998
   },
   {
    "id": "copa-millonario",
@@ -8646,8 +8836,7 @@
    "titulo": "Rompió la copa del millonario y la despidieron… pero le salvó la vida",
    "foco": 13.9,
    "vistasYT": 1609,
-   "duracionSeg": 392,
-   "nueva": false
+   "duracionSeg": 392
   },
   {
    "id": "duque-moribundo",
@@ -8668,8 +8857,7 @@
    "titulo": "Obligada a casarse con un duque moribundo en Navidad",
    "foco": 26.8,
    "vistasYT": 1180758,
-   "duracionSeg": 2533,
-   "nueva": false
+   "duracionSeg": 2533
   },
   {
    "id": "cinco-hijas",
@@ -8690,8 +8878,7 @@
    "titulo": "Encerró a sus 5 hijas 8 años de luto… hasta que hallaron la carta de su padre",
    "foco": 86.0,
    "vistasYT": 30426,
-   "duracionSeg": 2299,
-   "nueva": false
+   "duracionSeg": 2299
   },
   {
    "id": "hijo-primera",
@@ -8713,8 +8900,7 @@
    "titulo": "Mi hijo voló en primera clase con su suegra. A mí me dejó en un hostal",
    "foco": 39.9,
    "vistasYT": 24171,
-   "duracionSeg": 8832,
-   "nueva": false
+   "duracionSeg": 8832
   },
   {
    "id": "esposo-garaje",
@@ -8735,8 +8921,7 @@
    "titulo": "Mi esposo quiso mandar a mi padre al garaje. Mi respuesta fue vender la casa",
    "foco": 15.1,
    "vistasYT": 18520,
-   "duracionSeg": 7594,
-   "nueva": false
+   "duracionSeg": 7594
   },
   {
    "id": "cumpleanos-ex",
@@ -8757,8 +8942,7 @@
    "titulo": "En mi cumpleaños, mi esposo me dejó plantada por su ex. Le pedí el divorcio",
    "foco": 26.9,
    "vistasYT": 25327,
-   "duracionSeg": 7476,
-   "nueva": false
+   "duracionSeg": 7476
   },
   {
    "id": "sirvienta-empresa",
@@ -8779,8 +8963,7 @@
    "titulo": "Mi esposo me trató como sirvienta. ¿Quién financiaba su empresa en secreto?",
    "foco": 33.0,
    "vistasYT": 143169,
-   "duracionSeg": 7350,
-   "nueva": false
+   "duracionSeg": 7350
   },
   {
    "id": "divorcio-herencia",
@@ -8801,8 +8984,7 @@
    "titulo": "Pedí el divorcio antes de recibir mi herencia millonaria",
    "foco": 35.0,
    "vistasYT": 30987,
-   "duracionSeg": 7676,
-   "nueva": false
+   "duracionSeg": 7676
   },
   {
    "claves": "jefa patrona empleada sirvienta prometida madrastra hija silla ruedas millonario clinica secreto",
@@ -8829,8 +9011,7 @@
     }
    ],
    "vistasYT": 11395,
-   "duracionSeg": 565,
-   "nueva": false
+   "duracionSeg": 565
   },
   {
    "claves": "jefa patrona empleada sirvienta camara oculta prometida millonario humillacion lealtad justicia",
@@ -8857,8 +9038,7 @@
     }
    ],
    "vistasYT": 55029,
-   "duracionSeg": 476,
-   "nueva": false
+   "duracionSeg": 476
   },
   {
    "claves": "jefa nuera empleada sirvienta madre suegra hijo casa delantal asilo humillacion regreso",
@@ -8885,8 +9065,7 @@
     }
    ],
    "vistasYT": 98,
-   "duracionSeg": 1077,
-   "nueva": false
+   "duracionSeg": 1077
   },
   {
    "claves": "regreso volvio ex exmarido millonario hija oculta secreto embarazo cirujana reencuentro",
@@ -8913,8 +9092,7 @@
     }
    ],
    "vistasYT": 5573,
-   "duracionSeg": 7201,
-   "nueva": false
+   "duracionSeg": 7201
   },
   {
    "claves": "regreso volvio abandono madre esposa esposo hija millonario lujos suplicando karma perdon",
@@ -8941,8 +9119,7 @@
     }
    ],
    "vistasYT": 483716,
-   "duracionSeg": 1596,
-   "nueva": false
+   "duracionSeg": 1596
   },
   {
    "claves": "regreso volvio ex exmarido jefe oficina hija oculta secreto embarazo reencuentro divorcio",
@@ -8969,8 +9146,7 @@
     }
    ],
    "vistasYT": 37177,
-   "duracionSeg": 4982,
-   "nueva": false
+   "duracionSeg": 4982
   },
   {
    "claves": "regreso volvio estados unidos emigrante esposa infiel traicion loteria millonario secreto",
@@ -8997,8 +9173,7 @@
     }
    ],
    "vistasYT": 87,
-   "duracionSeg": 1800,
-   "nueva": false
+   "duracionSeg": 1800
   },
   {
    "claves": "justicia humillacion gerente banco anciana abuela duena oculta prestamo limpiadora karma",
@@ -9025,8 +9200,7 @@
     }
    ],
    "vistasYT": 821289,
-   "duracionSeg": 3428,
-   "nueva": false
+   "duracionSeg": 3428
   },
   {
    "claves": "justicia humillacion policia comisaria jefa cachetada primer dia identidad oculta camara",
@@ -9053,8 +9227,7 @@
     }
    ],
    "vistasYT": 222198,
-   "duracionSeg": 2690,
-   "nueva": false
+   "duracionSeg": 2690
   },
   {
    "claves": "justicia humillacion vino copa gala ex silla honor donante anonimo millonario oculto",
@@ -9081,8 +9254,7 @@
     }
    ],
    "vistasYT": 65430,
-   "duracionSeg": 1159,
-   "nueva": false
+   "duracionSeg": 1159
   },
   {
    "claves": "justicia humillacion suegra amante esposo infiel coches lujo sorpresa venganza secreto karma",
@@ -9109,8 +9281,7 @@
     }
    ],
    "vistasYT": 16927,
-   "duracionSeg": 8514,
-   "nueva": false
+   "duracionSeg": 8514
   },
   {
    "claves": "amor prohibido hija enemigo hacienda rancho vaquero familias enemigas romeo julieta pueblo",
@@ -9137,8 +9308,7 @@
     }
    ],
    "vistasYT": 153619,
-   "duracionSeg": 1916,
-   "nueva": false
+   "duracionSeg": 1916
   },
   {
    "claves": "amor prohibido esposo infiel engana amante divorcio suegra vinedo hacienda operacion mama",
@@ -9165,8 +9335,7 @@
     }
    ],
    "vistasYT": 472,
-   "duracionSeg": 492,
-   "nueva": false
+   "duracionSeg": 492
   },
   {
    "claves": "amor prohibido patron sirvienta empleada embarazada hacienda esposa amante engano justicia",
@@ -9193,8 +9362,7 @@
     }
    ],
    "vistasYT": 1835,
-   "duracionSeg": 879,
-   "nueva": false
+   "duracionSeg": 879
   },
   {
    "claves": "matrimonio contrato boda falsa ceo millonario jefe cita ciega identidad oculta esposo falso",
@@ -9221,8 +9389,7 @@
     }
    ],
    "vistasYT": 12153,
-   "duracionSeg": 8988,
-   "nueva": false
+   "duracionSeg": 8988
   },
   {
    "claves": "matrimonio contrato acuerdo divorcio ceo millonario esposo celos esposa oculta amor tardio",
@@ -9249,8 +9416,7 @@
     }
    ],
    "vistasYT": 13237,
-   "duracionSeg": 7636,
-   "nueva": false
+   "duracionSeg": 7636
   },
   {
    "claves": "matrimonio contrato novia vendida deudas mafia jefe casino las vegas sirvienta arreglado",
@@ -9278,8 +9444,7 @@
     }
    ],
    "vistasYT": 6,
-   "duracionSeg": 4407,
-   "nueva": false
+   "duracionSeg": 4407
   },
   {
    "claves": "gemelas gemela identidad intercambio suplantacion misma cara arriera senorita heredera prometido",
@@ -9306,8 +9471,7 @@
     }
    ],
    "vistasYT": 1950597,
-   "duracionSeg": 5623,
-   "nueva": false
+   "duracionSeg": 5623
   },
   {
    "claves": "identidad oculta falsa heredera verdadera esposa legitima ceo junta humillacion trepadora",
@@ -9334,8 +9498,7 @@
     }
    ],
    "vistasYT": 783,
-   "duracionSeg": 6134,
-   "nueva": false
+   "duracionSeg": 6134
   },
   {
    "claves": "identidad oculta secreto reencuentro 16 anos conserje limpieza empresa presidenta hermanos",
@@ -9362,8 +9525,7 @@
     }
    ],
    "vistasYT": 292964,
-   "duracionSeg": 8089,
-   "nueva": false
+   "duracionSeg": 8089
   },
   {
    "claves": "navidad nochebuena familia madre hijo ingrato puerta cerrada casa tamales perdon emotiva",
@@ -9390,8 +9552,7 @@
     }
    ],
    "vistasYT": 387991,
-   "duracionSeg": 2325,
-   "nueva": false
+   "duracionSeg": 2325
   },
   {
    "claves": "navidad nochebuena familia madre asilo anciana hijo ingrato posada medico secreto perdon",
@@ -9418,8 +9579,7 @@
     }
    ],
    "vistasYT": 84145,
-   "duracionSeg": 2233,
-   "nueva": false
+   "duracionSeg": 2233
   },
   {
    "claves": "navidad nochebuena familia abuelo nieta nina carta hija separada orgullo perdon reencuentro",
@@ -9446,8 +9606,7 @@
     }
    ],
    "vistasYT": 12307,
-   "duracionSeg": 775,
-   "nueva": false
+   "duracionSeg": 775
   },
   {
    "claves": "fantasia princesa leon gigante plata reina traicion bosque encantado magia reino leyenda cuento",
@@ -9474,8 +9633,7 @@
     }
    ],
    "vistasYT": 48834,
-   "duracionSeg": 1133,
-   "nueva": false
+   "duracionSeg": 1133
   },
   {
    "claves": "herencia cazafortunas millonario testamento mansion karma villana amante diamantes justicia venganza",
@@ -9502,8 +9660,7 @@
     }
    ],
    "vistasYT": 5559,
-   "duracionSeg": 672,
-   "nueva": false
+   "duracionSeg": 672
   },
   {
    "claves": "amor millonario memoria fingida prometida cocinera romance secreto prueba corazon boda",
@@ -9530,8 +9687,7 @@
     }
    ],
    "vistasYT": 342920,
-   "duracionSeg": 1830,
-   "nueva": false
+   "duracionSeg": 1830
   },
   {
    "claves": "madre hijo norte chicago dinero envios mentira hermano casa ventanas azules pueblo familia",
@@ -9558,8 +9714,7 @@
     }
    ],
    "vistasYT": 5348,
-   "duracionSeg": 642,
-   "nueva": false
+   "duracionSeg": 642
   },
   {
    "claves": "regreso hija madre cuarto servicio dinero anos cunada hermano humillacion carpeta justicia familia",
@@ -9586,8 +9741,7 @@
     }
    ],
    "vistasYT": 26406,
-   "duracionSeg": 1468,
-   "nueva": false
+   "duracionSeg": 1468
   },
   {
    "claves": "jefa envolvedora regalos duena centro comercial incognito empleada guardia silla navidad justicia",
@@ -9614,8 +9768,7 @@
     }
    ],
    "vistasYT": 1570,
-   "duracionSeg": 1677,
-   "nueva": false
+   "duracionSeg": 1677
   },
   {
    "claves": "epoca duque duquesa inglaterra victoriano matrimonio esposa despreciada anillo carta romance segunda oportunidad",
@@ -9642,8 +9795,7 @@
     }
    ],
    "vistasYT": 23826,
-   "duracionSeg": 1236,
-   "nueva": false
+   "duracionSeg": 1236
   },
   {
    "claves": "secreto jardinero padre disfrazado millonario hijos testamento falso herencia mansion humillacion",
@@ -9670,8 +9822,7 @@
     }
    ],
    "vistasYT": 12719,
-   "duracionSeg": 1192,
-   "nueva": false
+   "duracionSeg": 1192
   },
   {
    "claves": "justicia mesera propinas abuelo gerente restaurante anciano humillado moneda dignidad karma",
@@ -9698,8 +9849,7 @@
     }
    ],
    "vistasYT": 2517,
-   "duracionSeg": 1156,
-   "nueva": false
+   "duracionSeg": 1156
   },
   {
    "claves": "ficcion futurista ciencia ficcion apocalipsis zombis futuro portal espacio oro exnovia pobre supervivencia",
@@ -9724,8 +9874,7 @@
    ],
    "foco": 25,
    "vistasYT": 100102,
-   "duracionSeg": 7279,
-   "nueva": false
+   "duracionSeg": 7279
   },
   {
    "claves": "ficcion futurista ciencia ficcion apocalipsis renacio renacimiento espacio dimensional suministros plaga base supervivencia futuro",
@@ -9749,8 +9898,7 @@
    ],
    "foco": 50,
    "vistasYT": 205682,
-   "duracionSeg": 7920,
-   "nueva": false
+   "duracionSeg": 7920
   },
   {
    "claves": "ficcion futurista ciencia ficcion apocalipsis universo espacio galaxia superviviente futuro pistas ocultas",
@@ -9774,8 +9922,7 @@
    ],
    "foco": 65,
    "vistasYT": 245,
-   "duracionSeg": 8259,
-   "nueva": false
+   "duracionSeg": 8259
   },
   {
    "claves": "ficcion futurista ciencia ficcion apocalipsis camion fortaleza movil ciudad flotante sistema evolucion supervivencia futuro",
@@ -9799,8 +9946,7 @@
    ],
    "foco": 25,
    "vistasYT": 5385,
-   "duracionSeg": 11809,
-   "nueva": false
+   "duracionSeg": 11809
   },
   {
    "claves": "ficcion futurista ciencia ficcion robot novia ia inteligencia artificial androide amor waifu futuro tecnologia",
@@ -9824,8 +9970,7 @@
    ],
    "foco": 65,
    "vistasYT": 152,
-   "duracionSeg": 862,
-   "nueva": false
+   "duracionSeg": 862
   },
   {
    "claves": "ficcion futurista ciencia ficcion espacio astronautas nave planeta futuro 2187 galaxia humanidad nebula",
@@ -9849,8 +9994,7 @@
    ],
    "foco": 55,
    "vistasYT": 8853,
-   "duracionSeg": 2401,
-   "nueva": false
+   "duracionSeg": 2401
   },
   {
    "claves": "ficcion futurista ciencia ficcion ia inteligencia artificial superinteligencia apocalipsis robots futuro distopia deepfake",
@@ -9874,8 +10018,7 @@
    ],
    "foco": 50,
    "vistasYT": 68547,
-   "duracionSeg": 4285,
-   "nueva": false
+   "duracionSeg": 4285
   },
   {
    "claves": "ficcion futurista ciencia ficcion espacio base espacial ia inteligencia artificial robot astronautas futuro nantianmen",
@@ -9899,8 +10042,7 @@
    ],
    "foco": 50,
    "vistasYT": 2320,
-   "duracionSeg": 3644,
-   "nueva": false
+   "duracionSeg": 3644
   },
   {
    "claves": "ficcion futurista ciencia ficcion apocalipsis guerrera reencarnacion arsenal dimension espacial armas futuro campesina",
@@ -9924,8 +10066,7 @@
    ],
    "foco": 40,
    "vistasYT": 11959,
-   "duracionSeg": 7691,
-   "nueva": false
+   "duracionSeg": 7691
   },
   {
    "id": "munequitos-catrin-mariachi",
@@ -9948,8 +10089,7 @@
    ],
    "foco": 50,
    "vistasYT": 4,
-   "duracionSeg": 134,
-   "nueva": false
+   "duracionSeg": 134
   },
   {
    "id": "munequitos-llorona",
@@ -9972,8 +10112,7 @@
    ],
    "foco": 50,
    "vistasYT": 922,
-   "duracionSeg": 374,
-   "nueva": false
+   "duracionSeg": 374
   },
   {
    "id": "munequitos-cuna-abedul",
@@ -9996,8 +10135,7 @@
    ],
    "foco": 50,
    "vistasYT": 7690,
-   "duracionSeg": 938,
-   "nueva": false
+   "duracionSeg": 938
   },
   {
    "id": "munequitos-moises",
@@ -10020,8 +10158,7 @@
    ],
    "foco": 50,
    "vistasYT": 11,
-   "duracionSeg": 1357,
-   "nueva": false
+   "duracionSeg": 1357
   },
   {
    "id": "munequitos-turno-noche",
@@ -10044,8 +10181,7 @@
    ],
    "foco": 50,
    "vistasYT": 1915,
-   "duracionSeg": 655,
-   "nueva": false
+   "duracionSeg": 655
   },
   {
    "id": "munequitos-bruno-andrea",
@@ -10068,8 +10204,7 @@
    ],
    "foco": 50,
    "vistasYT": 170,
-   "duracionSeg": 846,
-   "nueva": false
+   "duracionSeg": 846
   },
   {
    "id": "munequitos-tu-decides",
@@ -10092,8 +10227,7 @@
    ],
    "foco": 50,
    "vistasYT": 653,
-   "duracionSeg": 1247,
-   "nueva": false
+   "duracionSeg": 1247
   },
   {
    "id": "anime-maquia",
@@ -10116,8 +10250,7 @@
    ],
    "foco": 50,
    "vistasYT": 676501,
-   "duracionSeg": 6881,
-   "nueva": false
+   "duracionSeg": 6881
   },
   {
    "id": "anime-hokkaido-gals",
@@ -10140,8 +10273,7 @@
    ],
    "foco": 50,
    "vistasYT": 49817,
-   "duracionSeg": 15659,
-   "nueva": false
+   "duracionSeg": 15659
   },
   {
    "id": "anime-domador-mantis",
@@ -10163,8 +10295,7 @@
    ],
    "foco": 50,
    "vistasYT": 27325,
-   "duracionSeg": 16744,
-   "nueva": false
+   "duracionSeg": 16744
   },
   {
    "id": "anime-tinta-viva",
@@ -10187,8 +10318,7 @@
    ],
    "foco": 50,
    "vistasYT": 8,
-   "duracionSeg": 445,
-   "nueva": false
+   "duracionSeg": 445
   },
   {
    "id": "anime-shinka-no-mi",
@@ -10211,8 +10341,7 @@
    ],
    "foco": 50,
    "vistasYT": 38396,
-   "duracionSeg": 17031,
-   "nueva": false
+   "duracionSeg": 17031
   },
   {
    "id": "anime-death-march",
@@ -10235,8 +10364,7 @@
    ],
    "foco": 50,
    "vistasYT": 139241,
-   "duracionSeg": 17128,
-   "nueva": false
+   "duracionSeg": 17128
   },
   {
    "id": "anime-tigre-sagrada",
@@ -10258,8 +10386,7 @@
    ],
    "foco": 50,
    "vistasYT": 560885,
-   "duracionSeg": 6479,
-   "nueva": false
+   "duracionSeg": 6479
   },
   {
    "id": "anime-cocinero-marcial",
@@ -10281,8 +10408,7 @@
    ],
    "foco": 50,
    "vistasYT": 73579,
-   "duracionSeg": 59107,
-   "nueva": false
+   "duracionSeg": 59107
   },
   {
    "id": "donghua-espadachin-invencible",
@@ -10305,8 +10431,7 @@
    ],
    "foco": 50,
    "vistasYT": 92765,
-   "duracionSeg": 85960,
-   "nueva": false
+   "duracionSeg": 85960
   },
   {
    "id": "donghua-nueve-abismos",
@@ -10329,8 +10454,7 @@
    ],
    "foco": 50,
    "vistasYT": 69296,
-   "duracionSeg": 43042,
-   "nueva": false
+   "duracionSeg": 43042
   },
   {
    "id": "donghua-mundo-cartas",
@@ -10353,8 +10477,7 @@
    ],
    "foco": 50,
    "vistasYT": 79585,
-   "duracionSeg": 7979,
-   "nueva": false
+   "duracionSeg": 7979
   },
   {
    "claves": "fantasia dragon kairos magia reino princesa cascada destino leyenda cuento aventura bestia",
@@ -10381,8 +10504,7 @@
     }
    ],
    "vistasYT": 52587,
-   "duracionSeg": 1079,
-   "nueva": false
+   "duracionSeg": 1079
   },
   {
    "claves": "ficcion ia inteligencia artificial robot futuro 2061 apocalipsis distopia maquinas control humanidad aura",
@@ -10409,8 +10531,7 @@
     }
    ],
    "vistasYT": 295,
-   "duracionSeg": 486,
-   "nueva": false
+   "duracionSeg": 486
   },
   {
    "claves": "matrimonio contrato un ano esposo esposa millonario mansion rivales trampa amor acuerdo boda falsa",
@@ -10436,8 +10557,7 @@
     }
    ],
    "vistasYT": 38,
-   "duracionSeg": 806,
-   "nueva": false
+   "duracionSeg": 806
   },
   {
    "claves": "suegra nuera lluvia echo casa cirujana hospital arrodillada broche esposo justicia perdon",
@@ -10463,8 +10583,7 @@
     }
    ],
    "vistasYT": 6094,
-   "duracionSeg": 2404,
-   "nueva": false
+   "duracionSeg": 2404
   },
   {
    "claves": "humillacion panadera pan directora banco justicia karma desprecio pobre rica venganza",
@@ -10490,8 +10609,7 @@
     }
    ],
    "vistasYT": 1506,
-   "duracionSeg": 616,
-   "nueva": false
+   "duracionSeg": 616
   },
   {
    "claves": "amor cajera anciana perdida hijo millonario esposa suegra tienda bondad romance",
@@ -10517,8 +10635,7 @@
     }
    ],
    "vistasYT": 36526,
-   "duracionSeg": 1374,
-   "nueva": false
+   "duracionSeg": 1374
   },
   {
    "claves": "pueblo terreno barato miseria helada campo superacion anciana tierra cosecha vida",
@@ -10544,8 +10661,7 @@
     }
    ],
    "vistasYT": 26295,
-   "duracionSeg": 1675,
-   "nueva": false
+   "duracionSeg": 1675
   },
   {
    "claves": "jefa empleada limpieza duena torre incognito humillacion oficina justicia karma empresa",
@@ -10571,8 +10687,7 @@
     }
    ],
    "vistasYT": 622194,
-   "duracionSeg": 4269,
-   "nueva": false
+   "duracionSeg": 4269
   },
   {
    "claves": "madre hija pintura azul limpieza galeria cuadro obra pintora humillacion justicia dignidad",
@@ -10598,8 +10713,7 @@
     }
    ],
    "vistasYT": 41067,
-   "duracionSeg": 5657,
-   "nueva": false
+   "duracionSeg": 5657
   },
   {
    "claves": "robot novia ia androide baile escuela nerd amor futurista inteligencia artificial",
@@ -10625,8 +10739,7 @@
     }
    ],
    "vistasYT": 372689,
-   "duracionSeg": 3440,
-   "nueva": false
+   "duracionSeg": 3440
   },
   {
    "claves": "esposa robot androide ia revivir amor tecnologia cyber bride futurista",
@@ -10652,8 +10765,7 @@
     }
    ],
    "vistasYT": 900098,
-   "duracionSeg": 5441,
-   "nueva": false
+   "duracionSeg": 5441
   },
   {
    "claves": "androide policia robot ia futuro 2045 detective inteligencia artificial",
@@ -10679,8 +10791,7 @@
     }
    ],
    "vistasYT": 7148,
-   "duracionSeg": 5313,
-   "nueva": false
+   "duracionSeg": 5313
   },
   {
    "claves": "androides robots ia rebelion guerra futuro maquinas inteligencia artificial",
@@ -10706,8 +10817,7 @@
     }
    ],
    "vistasYT": 233914,
-   "duracionSeg": 5355,
-   "nueva": false
+   "duracionSeg": 5355
   },
   {
    "claves": "robot madre ia niña humanidad apocalipsis androide inteligencia artificial",
@@ -10733,8 +10843,7 @@
     }
    ],
    "vistasYT": 147858,
-   "duracionSeg": 6812,
-   "nueva": false
+   "duracionSeg": 6812
   },
   {
    "claves": "robots combate ia militar guerra empresa robotica inteligencia artificial",
@@ -10760,8 +10869,7 @@
     }
    ],
    "vistasYT": 1138156,
-   "duracionSeg": 7914,
-   "nueva": false
+   "duracionSeg": 7914
   },
   {
    "claves": "humano vs ia inteligencia artificial robots futuro maquinas",
@@ -10787,8 +10895,7 @@
     }
    ],
    "vistasYT": 124770,
-   "duracionSeg": 5643,
-   "nueva": false
+   "duracionSeg": 5643
   },
   {
    "claves": "ciborg humano artificial robot ia rebelion futuro inteligencia artificial",
@@ -10814,8 +10921,7 @@
     }
    ],
    "vistasYT": 9521,
-   "duracionSeg": 5258,
-   "nueva": false
+   "duracionSeg": 5258
   },
   {
    "claves": "androide ia espacio astronauta robot amor inteligencia artificial maquinas",
@@ -10841,8 +10947,7 @@
     }
    ],
    "vistasYT": 6959,
-   "duracionSeg": 5131,
-   "nueva": false
+   "duracionSeg": 5131
   },
   {
    "id": "fantasia-hijo-invierno-dragon",
@@ -10869,8 +10974,7 @@
     }
    ],
    "vistasYT": 76246,
-   "duracionSeg": 1721,
-   "nueva": false
+   "duracionSeg": 1721
   },
   {
    "id": "ficcion-naturaleza-rebela-humanidad",
@@ -10896,8 +11000,7 @@
     }
    ],
    "vistasYT": 20004,
-   "duracionSeg": 5351,
-   "nueva": false
+   "duracionSeg": 5351
   },
   {
    "id": "suegra-quito-trapiche-viuda",
@@ -10924,8 +11027,7 @@
     }
    ],
    "vistasYT": 1150,
-   "duracionSeg": 1859,
-   "nueva": false
+   "duracionSeg": 1859
   },
   {
    "id": "madre-pidiendo-limosna-16-anos",
@@ -10952,8 +11054,7 @@
     }
    ],
    "vistasYT": 247563,
-   "duracionSeg": 3062,
-   "nueva": false
+   "duracionSeg": 3062
   },
   {
    "id": "pueblo-esposa-vendiendo-platanos",
@@ -10980,8 +11081,7 @@
     }
    ],
    "vistasYT": 152510,
-   "duracionSeg": 1587,
-   "nueva": false
+   "duracionSeg": 1587
   },
   {
    "id": "regreso-diez-anos-norte-pordiosero",
@@ -11008,8 +11108,7 @@
     }
    ],
    "vistasYT": 39632,
-   "duracionSeg": 4040,
-   "nueva": false
+   "duracionSeg": 4040
   },
   {
    "id": "venganza-limpiadora-duena-hotel",
@@ -11036,8 +11135,7 @@
     }
    ],
    "vistasYT": 222,
-   "duracionSeg": 3589,
-   "nueva": false
+   "duracionSeg": 3589
   },
   {
    "id": "jefa-cunada-olor-cemento",
@@ -11064,8 +11162,7 @@
     }
    ],
    "vistasYT": 41400,
-   "duracionSeg": 1162,
-   "nueva": false
+   "duracionSeg": 1162
   },
   {
    "id": "epoca-duque-fingio-ruina-apicultora",
@@ -11092,8 +11189,7 @@
     }
    ],
    "vistasYT": 1918,
-   "duracionSeg": 2173,
-   "nueva": false
+   "duracionSeg": 2173
   },
   {
    "id": "terror-novia-muerta-casa",
@@ -11120,8 +11216,7 @@
     }
    ],
    "vistasYT": 2558290,
-   "duracionSeg": 4979,
-   "nueva": false
+   "duracionSeg": 4979
   },
   {
    "id": "terror-apartamento-1303",
@@ -11148,8 +11243,7 @@
     }
    ],
    "vistasYT": 974795,
-   "duracionSeg": 5116,
-   "nueva": false
+   "duracionSeg": 5116
   },
   {
    "id": "terror-100-pies-encerrada",
@@ -11176,8 +11270,7 @@
     }
    ],
    "vistasYT": 312209,
-   "duracionSeg": 5786,
-   "nueva": false
+   "duracionSeg": 5786
   },
   {
    "id": "terror-casa-silenciosa",
@@ -11203,8 +11296,7 @@
     }
    ],
    "vistasYT": 106928,
-   "duracionSeg": 5111,
-   "nueva": false
+   "duracionSeg": 5111
   },
   {
    "id": "terror-seres-de-la-sombra",
@@ -11231,8 +11323,7 @@
     }
    ],
    "vistasYT": 39050,
-   "duracionSeg": 4728,
-   "nueva": false
+   "duracionSeg": 4728
   },
   {
    "id": "terror-noche-muertos-vivientes",
@@ -11259,8 +11350,7 @@
     }
    ],
    "vistasYT": 17765,
-   "duracionSeg": 5748,
-   "nueva": false
+   "duracionSeg": 5748
   },
   {
    "id": "terror-maldicion-del-totem",
@@ -11287,8 +11377,7 @@
     }
    ],
    "vistasYT": 65574,
-   "duracionSeg": 5397,
-   "nueva": false
+   "duracionSeg": 5397
   },
   {
    "id": "terror-susurro-enfermera",
@@ -11314,8 +11403,7 @@
     }
    ],
    "vistasYT": 9415,
-   "duracionSeg": 4554,
-   "nueva": false
+   "duracionSeg": 4554
   },
   {
    "id": "terror-genio-demonio",
@@ -11342,8 +11430,7 @@
     }
    ],
    "vistasYT": 5724,
-   "duracionSeg": 5481,
-   "nueva": false
+   "duracionSeg": 5481
   },
   {
    "id": "fantasia-el-reino-cayo-pero-el-medallon",
@@ -11370,8 +11457,7 @@
     }
    ],
    "vistasYT": 12076,
-   "duracionSeg": 1957,
-   "nueva": false
+   "duracionSeg": 1957
   },
   {
    "id": "fantasia-los-dragones-arrasaron-el-reino-y",
@@ -11397,8 +11483,7 @@
     }
    ],
    "vistasYT": 290475,
-   "duracionSeg": 5514,
-   "nueva": false
+   "duracionSeg": 5514
   },
   {
    "id": "ficcion-en-2033-una-bebida-controlaba-a",
@@ -11424,8 +11509,7 @@
     }
    ],
    "vistasYT": 14475,
-   "duracionSeg": 5564,
-   "nueva": false
+   "duracionSeg": 5564
   },
   {
    "id": "ficcion-sus-suenos-veian-el-futuro-hasta",
@@ -11452,8 +11536,7 @@
     }
    ],
    "vistasYT": 42809,
-   "duracionSeg": 5521,
-   "nueva": false
+   "duracionSeg": 5521
   },
   {
    "id": "terror-su-primer-turno-de-noche-fue",
@@ -11479,8 +11562,7 @@
     }
    ],
    "vistasYT": 429641,
-   "duracionSeg": 5556,
-   "nueva": false
+   "duracionSeg": 5556
   },
   {
    "id": "terror-su-proyecto-paranormal-desperto-a-la",
@@ -11506,8 +11588,7 @@
     }
    ],
    "vistasYT": 84331,
-   "duracionSeg": 5709,
-   "nueva": false
+   "duracionSeg": 5709
   },
   {
    "id": "epoca-la-obligaron-a-casarse-con-el",
@@ -11535,8 +11616,7 @@
     }
    ],
    "vistasYT": 131225,
-   "duracionSeg": 2333,
-   "nueva": false
+   "duracionSeg": 2333
   },
   {
    "id": "epoca-le-ordenaron-abandonar-al-duque-atrapado",
@@ -11564,8 +11644,7 @@
     }
    ],
    "vistasYT": 84783,
-   "duracionSeg": 2502,
-   "nueva": false
+   "duracionSeg": 2502
   },
   {
    "id": "amor-separados-por-una-mentira-se-reencuentran",
@@ -11591,8 +11670,7 @@
     }
    ],
    "vistasYT": 1083842,
-   "duracionSeg": 5591,
-   "nueva": false
+   "duracionSeg": 5591
   },
   {
    "id": "amor-primer-amor-la-vida-te-regresa",
@@ -11618,8 +11696,7 @@
     }
    ],
    "vistasYT": 2054480,
-   "duracionSeg": 5161,
-   "nueva": false
+   "duracionSeg": 5161
   },
   {
    "id": "venganza-la-dejo-por-otra-sin-saber",
@@ -11645,8 +11722,7 @@
     }
    ],
    "vistasYT": 773459,
-   "duracionSeg": 2546,
-   "nueva": false
+   "duracionSeg": 2546
   },
   {
    "id": "venganza-de-ama-de-casa-a-reina",
@@ -11672,8 +11748,7 @@
     }
    ],
    "vistasYT": 654909,
-   "duracionSeg": 4247,
-   "nueva": false
+   "duracionSeg": 4247
   },
   {
    "id": "millonario-la-casaron-con-un-ciego-para",
@@ -11699,8 +11774,7 @@
     }
    ],
    "vistasYT": 1932756,
-   "duracionSeg": 4096,
-   "nueva": false
+   "duracionSeg": 4096
   },
   {
    "id": "millonario-el-hijo-del-millonario-se-disfrazo",
@@ -11726,8 +11800,7 @@
     }
    ],
    "vistasYT": 710049,
-   "duracionSeg": 4313,
-   "nueva": false
+   "duracionSeg": 4313
   },
   {
    "id": "suegra-su-suegra-la-echo-sin-saber",
@@ -11753,8 +11826,7 @@
     }
    ],
    "vistasYT": 1219752,
-   "duracionSeg": 7179,
-   "nueva": false
+   "duracionSeg": 7179
   },
   {
    "id": "suegra-mi-suegra-me-humillo-hasta-que",
@@ -11780,8 +11852,7 @@
     }
    ],
    "vistasYT": 2499158,
-   "duracionSeg": 4954,
-   "nueva": false
+   "duracionSeg": 4954
   },
   {
    "id": "madre-madre-millonaria-deshereda-a-su-hija",
@@ -11807,8 +11878,7 @@
     }
    ],
    "vistasYT": 799069,
-   "duracionSeg": 3004,
-   "nueva": false
+   "duracionSeg": 3004
   },
   {
    "id": "madre-echaron-a-su-nina-de-la",
@@ -11834,8 +11904,7 @@
     }
    ],
    "vistasYT": 821684,
-   "duracionSeg": 6224,
-   "nueva": false
+   "duracionSeg": 6224
   },
   {
    "id": "anime-el-mundo-secreto-de-arrietty-pelicula",
@@ -11860,8 +11929,7 @@
     }
    ],
    "vistasYT": 4819,
-   "duracionSeg": 5671,
-   "nueva": false
+   "duracionSeg": 5671
   },
   {
    "id": "anime-yu-gi-oh-temporada-1-completa",
@@ -11886,8 +11954,7 @@
     }
    ],
    "vistasYT": 188490,
-   "duracionSeg": 54309,
-   "nueva": false
+   "duracionSeg": 54309
   },
   {
    "id": "donghua-lo-encerraron-en-la-prision-celestial",
@@ -11912,8 +11979,7 @@
     }
    ],
    "vistasYT": 78868,
-   "duracionSeg": 34647,
-   "nueva": false
+   "duracionSeg": 34647
   },
   {
    "id": "donghua-renacio-como-el-villano-y-su",
@@ -11938,8 +12004,7 @@
     }
    ],
    "vistasYT": 1436,
-   "duracionSeg": 20184,
-   "nueva": false
+   "duracionSeg": 20184
   },
   {
    "id": "munequitos-barbie-en-el-cascanueces-pelicula-completa",
@@ -11964,8 +12029,7 @@
     }
    ],
    "vistasYT": 430796,
-   "duracionSeg": 4585,
-   "nueva": false
+   "duracionSeg": 4585
   },
   {
    "id": "munequitos-vampiros-en-la-habana-los-munequitos",
@@ -11990,8 +12054,7 @@
     }
    ],
    "vistasYT": 92165,
-   "duracionSeg": 4147,
-   "nueva": false
+   "duracionSeg": 4147
   },
   {
    "id": "herencia-lo-dieron-por-muerto-para-quedarse",
@@ -12018,8 +12081,7 @@
     }
    ],
    "vistasYT": 2228166,
-   "duracionSeg": 8106,
-   "nueva": false
+   "duracionSeg": 8106
   },
   {
    "id": "jefa-la-patrona-le-quito-todo-al",
@@ -12046,8 +12108,7 @@
     }
    ],
    "vistasYT": 128563,
-   "duracionSeg": 1943,
-   "nueva": false
+   "duracionSeg": 1943
   },
   {
    "id": "fantasia-princesas-gemelas-hechicera",
@@ -12073,8 +12134,7 @@
     }
    ],
    "vistasYT": 45468,
-   "duracionSeg": 5423,
-   "nueva": false
+   "duracionSeg": 5423
   },
   {
    "id": "fantasia-corona-robada-exilio",
@@ -12100,8 +12160,7 @@
     }
    ],
    "vistasYT": 996,
-   "duracionSeg": 6700,
-   "nueva": false
+   "duracionSeg": 6700
   },
   {
    "id": "ficcion-ari-amigo-robot",
@@ -12127,8 +12186,7 @@
     }
    ],
    "vistasYT": 124522,
-   "duracionSeg": 5187,
-   "nueva": false
+   "duracionSeg": 5187
   },
   {
    "id": "ficcion-supremacia-robot",
@@ -12154,8 +12212,7 @@
     }
    ],
    "vistasYT": 1954370,
-   "duracionSeg": 5344,
-   "nueva": false
+   "duracionSeg": 5344
   },
   {
    "id": "terror-casa-frente-al-mar",
@@ -12181,8 +12238,7 @@
     }
    ],
    "vistasYT": 205144,
-   "duracionSeg": 5789,
-   "nueva": false
+   "duracionSeg": 5789
   },
   {
    "id": "terror-casa-eligio-familia",
@@ -12208,8 +12264,7 @@
     }
    ],
    "vistasYT": 33693,
-   "duracionSeg": 6296,
-   "nueva": false
+   "duracionSeg": 6296
   },
   {
    "id": "epoca-ama-llaves-esposa-duque",
@@ -12235,8 +12290,7 @@
     }
    ],
    "vistasYT": 38064,
-   "duracionSeg": 1752,
-   "nueva": false
+   "duracionSeg": 1752
   },
   {
    "id": "epoca-anciana-madre-duque",
@@ -12262,8 +12316,7 @@
     }
    ],
    "vistasYT": 856,
-   "duracionSeg": 2718,
-   "nueva": false
+   "duracionSeg": 2718
   },
   {
    "id": "amor-novia-fingida-cinco-millones",
@@ -12289,8 +12342,7 @@
     }
    ],
    "vistasYT": 138127,
-   "duracionSeg": 11521,
-   "nueva": false
+   "duracionSeg": 11521
   },
   {
    "id": "amor-matrimonio-dos-meses",
@@ -12316,8 +12368,7 @@
     }
    ],
    "vistasYT": 131507,
-   "duracionSeg": 8612,
-   "nueva": false
+   "duracionSeg": 8612
   },
   {
    "id": "venganza-esposa-113-kilos",
@@ -12343,8 +12394,7 @@
     }
    ],
    "vistasYT": 873204,
-   "duracionSeg": 5574,
-   "nueva": false
+   "duracionSeg": 5574
   },
   {
    "id": "venganza-prision-heredera-boxeadora",
@@ -12370,8 +12420,7 @@
     }
    ],
    "vistasYT": 103,
-   "duracionSeg": 8038,
-   "nueva": false
+   "duracionSeg": 8038
   },
   {
    "id": "millonario-director-echo-empleado-dueno-edificio",
@@ -12397,8 +12446,7 @@
     }
    ],
    "vistasYT": 43938,
-   "duracionSeg": 2733,
-   "nueva": false
+   "duracionSeg": 2733
   },
   {
    "id": "millonario-humillaron-banco-cinco-mil-millones",
@@ -12424,8 +12472,7 @@
     }
    ],
    "vistasYT": 574532,
-   "duracionSeg": 1983,
-   "nueva": false
+   "duracionSeg": 1983
   },
   {
    "id": "suegra-novia-echo-agua-futura-suegra",
@@ -12451,8 +12498,7 @@
     }
    ],
    "vistasYT": 37982,
-   "duracionSeg": 4168,
-   "nueva": false
+   "duracionSeg": 4168
   },
   {
    "id": "suegra-nuera-patio-nochebuena-carpeta",
@@ -12478,8 +12524,7 @@
     }
    ],
    "vistasYT": 896214,
-   "duracionSeg": 6835,
-   "nueva": false
+   "duracionSeg": 6835
   },
   {
    "id": "madre-hija-quiso-pension-firmar-sin-leer",
@@ -12505,8 +12550,7 @@
     }
    ],
    "vistasYT": 33440,
-   "duracionSeg": 3765,
-   "nueva": false
+   "duracionSeg": 3765
   },
   {
    "id": "madre-echo-fiesta-quince-anos-revancha",
@@ -12532,8 +12576,7 @@
     }
    ],
    "vistasYT": 1065,
-   "duracionSeg": 3457,
-   "nueva": false
+   "duracionSeg": 3457
   },
   {
    "id": "regreso-esposo-rancho-veinte-anos-quiebra",
@@ -12559,8 +12602,7 @@
     }
    ],
    "vistasYT": 278829,
-   "duracionSeg": 3028,
-   "nueva": false
+   "duracionSeg": 3028
   },
   {
    "id": "regreso-volvio-carcel-esposa-otro",
@@ -12586,8 +12628,7 @@
     }
    ],
    "vistasYT": 64636,
-   "duracionSeg": 4596,
-   "nueva": false
+   "duracionSeg": 4596
   },
   {
    "id": "jefa-limpieza-rodillas-vino-hotel",
@@ -12613,8 +12654,7 @@
     }
    ],
    "vistasYT": 36052,
-   "duracionSeg": 5520,
-   "nueva": false
+   "duracionSeg": 5520
   },
   {
    "id": "jefa-encargada-joyeria-duena-mercado",
@@ -12640,8 +12680,7 @@
     }
    ],
    "vistasYT": 26017,
-   "duracionSeg": 2459,
-   "nueva": false
+   "duracionSeg": 2459
   },
   {
    "id": "matrimonio-contrato-jefe-secretaria-embarazo",
@@ -12667,8 +12706,7 @@
     }
    ],
    "vistasYT": 27330,
-   "duracionSeg": 7351,
-   "nueva": false
+   "duracionSeg": 7351
   },
   {
    "id": "matrimonio-contrato-ceo-prohibio-tocarlo",
@@ -12694,8 +12732,7 @@
     }
    ],
    "vistasYT": 23394,
-   "duracionSeg": 5082,
-   "nueva": false
+   "duracionSeg": 5082
   },
   {
    "id": "anime-luces-en-el-cielo-pelicula",
@@ -12721,8 +12758,7 @@
     }
    ],
    "vistasYT": 881797,
-   "duracionSeg": 5190,
-   "nueva": false
+   "duracionSeg": 5190
   },
   {
    "id": "anime-danmachi-temporada-1",
@@ -12748,8 +12784,7 @@
     }
    ],
    "vistasYT": 1404380,
-   "duracionSeg": 16413,
-   "nueva": false
+   "duracionSeg": 16413
   },
   {
    "id": "donghua-senor-demoniaco-nueve-cielos",
@@ -12775,8 +12810,7 @@
     }
    ],
    "vistasYT": 86821,
-   "duracionSeg": 42999,
-   "nueva": false
+   "duracionSeg": 42999
   },
   {
    "id": "donghua-renaci-borde-muerte-invencible",
@@ -12802,8 +12836,7 @@
     }
    ],
    "vistasYT": 2414,
-   "duracionSeg": 49327,
-   "nueva": false
+   "duracionSeg": 49327
   },
   {
    "id": "munequitos-isidoro-pelicula",
@@ -12829,8 +12862,7 @@
     }
    ],
    "vistasYT": 632095,
-   "duracionSeg": 4795,
-   "nueva": false
+   "duracionSeg": 4795
   },
   {
    "id": "munequitos-rey-burro-pelicula",
@@ -12856,8 +12888,7 @@
     }
    ],
    "vistasYT": 556033,
-   "duracionSeg": 6316,
-   "nueva": false
+   "duracionSeg": 6316
   },
   {
    "id": "justicia-mesera-900-millones",
@@ -12883,8 +12914,7 @@
     }
    ],
    "vistasYT": 171363,
-   "duracionSeg": 1198,
-   "nueva": false
+   "duracionSeg": 1198
   },
   {
    "id": "justicia-cocinera-hacienda-duena",
@@ -12910,8 +12940,7 @@
     }
    ],
    "vistasYT": 8473,
-   "duracionSeg": 965,
-   "nueva": false
+   "duracionSeg": 965
   },
   {
    "id": "secreto-heredero-dejo-por-pobre",
@@ -12937,8 +12966,7 @@
     }
    ],
    "vistasYT": 18324,
-   "duracionSeg": 4142,
-   "nueva": false
+   "duracionSeg": 4142
   },
   {
    "id": "secreto-padre-pobre-millonario",
@@ -12964,8 +12992,7 @@
     }
    ],
    "vistasYT": 35509,
-   "duracionSeg": 5707,
-   "nueva": false
+   "duracionSeg": 5707
   },
   {
    "id": "herencia-abuela-secuestrada-testamento",
@@ -12991,8 +13018,7 @@
     }
    ],
    "vistasYT": 458776,
-   "duracionSeg": 7467,
-   "nueva": false
+   "duracionSeg": 7467
   },
   {
    "id": "herencia-campesina-testamento-secreto",
@@ -13018,8 +13044,7 @@
     }
    ],
    "vistasYT": 512874,
-   "duracionSeg": 9554,
-   "nueva": false
+   "duracionSeg": 9554
   },
   {
    "id": "fantasia-nina-dragon-busco-padre",
@@ -13045,8 +13070,7 @@
     }
    ],
    "vistasYT": 19759,
-   "duracionSeg": 3994,
-   "nueva": false
+   "duracionSeg": 3994
   },
   {
    "id": "fantasia-principe-lisiado-pareja-destinada",
@@ -13072,8 +13096,7 @@
     }
    ],
    "vistasYT": 8491,
-   "duracionSeg": 5839,
-   "nueva": false
+   "duracionSeg": 5839
   },
   {
    "id": "ficcion-espectros-cielo-oscuro-robot",
@@ -13099,8 +13122,7 @@
     }
    ],
    "vistasYT": 4389,
-   "duracionSeg": 6672,
-   "nueva": false
+   "duracionSeg": 6672
   },
   {
    "id": "ficcion-titan-experimento-genetico",
@@ -13126,8 +13148,7 @@
     }
    ],
    "vistasYT": 19943,
-   "duracionSeg": 5538,
-   "nueva": false
+   "duracionSeg": 5538
   },
   {
    "id": "terror-premoniciones-vinedo",
@@ -13153,8 +13174,7 @@
     }
    ],
    "vistasYT": 185277,
-   "duracionSeg": 4941,
-   "nueva": false
+   "duracionSeg": 4941
   },
   {
    "id": "terror-debajo-agua-negra",
@@ -13180,8 +13200,7 @@
     }
    ],
    "vistasYT": 21353,
-   "duracionSeg": 3030,
-   "nueva": false
+   "duracionSeg": 3030
   },
   {
    "id": "amor-vendieron-millonario-secreto",
@@ -13207,8 +13226,7 @@
     }
    ],
    "vistasYT": 2412,
-   "duracionSeg": 8303,
-   "nueva": false
+   "duracionSeg": 8303
   },
   {
    "id": "amor-prometido-hermanastra-tio-millonario",
@@ -13234,8 +13252,7 @@
     }
    ],
    "vistasYT": 49646,
-   "duracionSeg": 5301,
-   "nueva": false
+   "duracionSeg": 5301
   },
   {
    "id": "venganza-humillaron-boda-esposo-hacienda",
@@ -13261,8 +13278,7 @@
     }
    ],
    "vistasYT": 26103,
-   "duracionSeg": 3332,
-   "nueva": false
+   "duracionSeg": 3332
   },
   {
    "id": "venganza-cheque-boleto-salida",
@@ -13288,8 +13304,7 @@
     }
    ],
    "vistasYT": 30018,
-   "duracionSeg": 2441,
-   "nueva": false
+   "duracionSeg": 2441
   },
   {
    "id": "millonario-heredera-rica-oculto-identidad",
@@ -13315,8 +13330,7 @@
     }
    ],
    "vistasYT": 71010,
-   "duracionSeg": 9763,
-   "nueva": false
+   "duracionSeg": 9763
   },
   {
    "id": "millonario-fingio-casarse-conductor",
@@ -13342,8 +13356,7 @@
     }
    ],
    "vistasYT": 5357,
-   "duracionSeg": 5597,
-   "nueva": false
+   "duracionSeg": 5597
   },
   {
    "id": "suegra-nuera-caja-vacia-nochebuena",
@@ -13369,8 +13382,7 @@
     }
    ],
    "vistasYT": 365136,
-   "duracionSeg": 7535,
-   "nueva": false
+   "duracionSeg": 7535
   },
   {
    "id": "suegra-nuera-echo-casa-navidad-caja",
@@ -13396,8 +13408,7 @@
     }
    ],
    "vistasYT": 472655,
-   "duracionSeg": 6940,
-   "nueva": false
+   "duracionSeg": 6940
   },
   {
    "id": "madre-nina-parabrisas-medalla-abuela",
@@ -13423,8 +13434,7 @@
     }
    ],
    "vistasYT": 34516,
-   "duracionSeg": 3652,
-   "nueva": false
+   "duracionSeg": 3652
   },
   {
    "id": "madre-arrebataron-hija-lucia",
@@ -13450,8 +13460,7 @@
     }
    ],
    "vistasYT": 2547,
-   "duracionSeg": 2867,
-   "nueva": false
+   "duracionSeg": 2867
   },
   {
    "id": "epoca-duque-doscientas-velas-sanadora",
@@ -13477,8 +13486,7 @@
     }
    ],
    "vistasYT": 2403,
-   "duracionSeg": 2482,
-   "nueva": false
+   "duracionSeg": 2482
   },
   {
    "id": "epoca-vestido-rojo-baile-duque",
@@ -13504,8 +13512,7 @@
     }
    ],
    "vistasYT": 17533,
-   "duracionSeg": 2266,
-   "nueva": false
+   "duracionSeg": 2266
   },
   {
    "id": "anime-ghost-shell-hombre-que-rie",
@@ -13531,8 +13538,7 @@
     }
    ],
    "vistasYT": 1279,
-   "duracionSeg": 9609,
-   "nueva": false
+   "duracionSeg": 9609
   },
   {
    "id": "donghua-yerno-del-tiempo-familia",
@@ -13558,8 +13564,7 @@
     }
    ],
    "vistasYT": 18284,
-   "duracionSeg": 20001,
-   "nueva": false
+   "duracionSeg": 20001
   },
   {
    "id": "munequitos-otra-pelicula-huevos-pollo",
@@ -13585,8 +13590,7 @@
     }
    ],
    "vistasYT": 259,
-   "duracionSeg": 6035,
-   "nueva": false
+   "duracionSeg": 6035
   },
   {
    "id": "crimen-comprada-don-mafia-subasta",
@@ -13612,8 +13616,7 @@
     }
    ],
    "vistasYT": 98,
-   "duracionSeg": 4739,
-   "nueva": false
+   "duracionSeg": 4739
   },
   {
    "id": "crimen-esposa-jefe-mafia-desaparecio",
@@ -13639,8 +13642,7 @@
     }
    ],
    "vistasYT": 10,
-   "duracionSeg": 2034,
-   "nueva": false
+   "duracionSeg": 2034
   },
   {
    "id": "crimen-tatuaje-hizo-llorar-jefe",
@@ -13666,8 +13668,7 @@
     }
    ],
    "vistasYT": 77,
-   "duracionSeg": 805,
-   "nueva": false
+   "duracionSeg": 805
   },
   {
    "id": "crimen-caso-cafe-jefe-mafia",
@@ -13693,8 +13694,7 @@
     }
    ],
    "vistasYT": 119288,
-   "duracionSeg": 2246,
-   "nueva": false
+   "duracionSeg": 2246
   },
   {
    "id": "crimen-caso-jefe-juro-destruirla",
@@ -13720,8 +13720,7 @@
     }
    ],
    "vistasYT": 5483,
-   "duracionSeg": 1822,
-   "nueva": false
+   "duracionSeg": 1822
   },
   {
    "id": "crimen-panadera-bolso-jefe-mafia",
@@ -13747,8 +13746,7 @@
     }
    ],
    "vistasYT": 21725,
-   "duracionSeg": 3221,
-   "nueva": false
+   "duracionSeg": 3221
   },
   {
    "id": "crimen-mafia-japonesa-exmarine",
@@ -13774,8 +13772,7 @@
     }
    ],
    "vistasYT": 851179,
-   "duracionSeg": 5050,
-   "nueva": false
+   "duracionSeg": 5050
   },
   {
    "id": "crimen-guerra-mafia-nueva-york",
@@ -13801,8 +13798,7 @@
     }
    ],
    "vistasYT": 2735,
-   "duracionSeg": 6024,
-   "nueva": false
+   "duracionSeg": 6024
   },
   {
    "id": "crimen-agente-novato-cartel",
@@ -13828,8 +13824,7 @@
     }
    ],
    "vistasYT": 45974,
-   "duracionSeg": 6270,
-   "nueva": false
+   "duracionSeg": 6270
   },
   {
    "id": "comedia-espero-16-anos-mercado",
@@ -13855,8 +13850,7 @@
     }
    ],
    "vistasYT": 139,
-   "duracionSeg": 2381,
-   "nueva": false
+   "duracionSeg": 2381
   },
   {
    "id": "comedia-marido-celos-otros-hombres",
@@ -13882,8 +13876,7 @@
     }
    ],
    "vistasYT": 43210,
-   "duracionSeg": 8258,
-   "nueva": false
+   "duracionSeg": 8258
   },
   {
    "id": "comedia-cita-parecia-mafioso-mente",
@@ -13909,8 +13902,7 @@
     }
    ],
    "vistasYT": 1810,
-   "duracionSeg": 4594,
-   "nueva": false
+   "duracionSeg": 4594
   },
   {
    "id": "comedia-novio-falso-navidad-prima",
@@ -13936,8 +13928,7 @@
     }
    ],
    "vistasYT": 3168,
-   "duracionSeg": 623,
-   "nueva": false
+   "duracionSeg": 623
   },
   {
    "id": "comedia-viaje-nonna",
@@ -13963,8 +13954,7 @@
     }
    ],
    "vistasYT": 41830,
-   "duracionSeg": 5608,
-   "nueva": false
+   "duracionSeg": 5608
   },
   {
    "id": "comedia-ella-es-ramona",
@@ -13990,8 +13980,7 @@
     }
    ],
    "vistasYT": 1257973,
-   "duracionSeg": 4992,
-   "nueva": false
+   "duracionSeg": 4992
   },
   {
    "id": "comedia-lo-mas-sencillo-complicarlo",
@@ -14017,8 +14006,7 @@
     }
    ],
    "vistasYT": 39681,
-   "duracionSeg": 5616,
-   "nueva": false
+   "duracionSeg": 5616
   },
   {
    "id": "comedia-novia-muy-especial",
@@ -14044,8 +14032,7 @@
     }
    ],
    "vistasYT": 17773,
-   "duracionSeg": 5329,
-   "nueva": false
+   "duracionSeg": 5329
   },
   {
    "id": "comedia-club-separacion",
@@ -14071,8 +14058,7 @@
     }
    ],
    "vistasYT": 10415,
-   "duracionSeg": 6048,
-   "nueva": false
+   "duracionSeg": 6048
   }
  ]
 }
