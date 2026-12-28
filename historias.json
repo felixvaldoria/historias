@@ -2,6 +2,562 @@
  "actualizado": "2026-12-27",
  "historias": [
   {
+   "id": "fantasia-crio-a-un-dragon-en-secreto-y-el-pueblo",
+   "titulo": "Crió a un dragón en secreto y el pueblo la llamó bruja",
+   "resumen": "Linnea, una curandera, cría en secreto al dragón Sorrel desde que nace en sus manos. Cuando el rey premia a quien le traiga un dragón obediente y un sacerdote la acusa de brujería, debe volver al acantilado donde intentaron matarla para salvarlo.",
+   "tags": [
+    "fantasia",
+    "dragon",
+    "bruja",
+    "magia",
+    "reino"
+   ],
+   "claves": "fantasia dragon bruja magia reino curandera sacerdote aventura criatura",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "MbGM81jLaWM"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "duracionSeg": 1470,
+   "vistasYT": 739800
+  },
+  {
+   "id": "fantasia-la-corona-traiciono-a-la-princesa-y-un-pony",
+   "titulo": "La corona traicionó a la princesa y un pony mágico la salvó",
+   "resumen": "En un reino donde las alianzas se rompen por poder, una joven heredera descubre que su mayor amenaza está dentro del palacio. Una amistad inesperada despierta una magia capaz de desafiar a la corona.",
+   "tags": [
+    "fantasia",
+    "princesa",
+    "magia",
+    "reino",
+    "corona"
+   ],
+   "claves": "fantasia princesa magia reino corona pony heredera traicion palacio",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "xwpvuVfFnlM"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "duracionSeg": 5042,
+   "vistasYT": 1295
+  },
+  {
+   "id": "ficcion-desperto-mil-anos-en-el-futuro",
+   "titulo": "Despertó mil años en el futuro",
+   "resumen": "Tras un experimento de criopreservación fallido, Alex despierta en el año 3027, guiado por MIRA, una robot humanoide avanzada. Recorre una civilización donde la IA convive con humanos y hay asentamientos entre las estrellas, decidiendo si empezar de nuevo.",
+   "tags": [
+    "ficcion",
+    "robot",
+    "ia",
+    "futuro",
+    "espacio"
+   ],
+   "claves": "ficcion robot ia inteligencia artificial futuro espacio criopreservacion ciencia ficcion",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "uHLDxQhw8_w"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "duracionSeg": 490,
+   "vistasYT": 4269
+  },
+  {
+   "id": "ficcion-punto-de-no-retorno-el-avion-perdido-en-el",
+   "titulo": "Punto de no retorno: el avión perdido en el tiempo",
+   "resumen": "El científico de un proyecto secreto de viajes en el tiempo huye con la tecnología a bordo de un avión de pasajeros. El avión desaparece del radar y las ondas temporales amenazan con destruir la Tierra.",
+   "tags": [
+    "ficcion",
+    "viaje-tiempo",
+    "avion",
+    "suspenso"
+   ],
+   "claves": "ficcion viaje en el tiempo avion cientifico suspenso futuro paradoja",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "Woe-NQtIwvw"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "duracionSeg": 5426,
+   "vistasYT": 1637
+  },
+  {
+   "id": "terror-la-casa-de-los-que-nunca-murieron",
+   "titulo": "La casa de los que nunca murieron",
+   "resumen": "Daniel hereda la antigua mansión de su abuela y entra con Sofía, Valeria y Miguel a descubrir sus misterios. Encuentran fantasmas, secretos familiares, una niña misteriosa y una criatura que lleva décadas esperando liberarse.",
+   "tags": [
+    "terror",
+    "casa-embrujada",
+    "fantasmas",
+    "misterio"
+   ],
+   "claves": "terror casa embrujada fantasmas mansion miedo suspenso secreto familia",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "k8sU9ZLpWa8"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "duracionSeg": 654,
+   "vistasYT": 11
+  },
+  {
+   "id": "terror-la-habitacion-de-los-espejos",
+   "titulo": "La habitación de los espejos",
+   "resumen": "En 1958, Clara hereda una mansión inglesa de una tía abuela que no conocía. En una habitación prohibida con siete espejos antiguos, sus reflejos muestran hechos que aún no suceden y algo aterrador se oculta tras el cristal.",
+   "tags": [
+    "terror",
+    "espejos",
+    "mansion",
+    "sobrenatural"
+   ],
+   "claves": "terror espejos mansion sobrenatural misterio miedo herencia",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "rqJN-t33wCE"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "duracionSeg": 850,
+   "vistasYT": 21844
+  },
+  {
+   "id": "amor-la-obligaron-a-casarse-con-el-heredero-que-no",
+   "titulo": "La obligaron a casarse con el heredero que no podía caminar",
+   "resumen": "Una médica despierta como la hija menos querida de una familia noble y la obligan a casarse en lugar de su hermana con un heredero frío que no puede caminar. Pacta curarle las piernas a cambio de su libertad, pero él se enamora y se niega a separarse.",
+   "tags": [
+    "amor",
+    "matrimonio-contrato",
+    "heredero",
+    "medica"
+   ],
+   "claves": "amor matrimonio por contrato heredero paralizado medica noble romance",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "sumlvUKsjzo"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "duracionSeg": 7912,
+   "vistasYT": 29039
+  },
+  {
+   "id": "amor-se-caso-por-contrato-con-el-alfa-millonario-padre",
+   "titulo": "Se casó por contrato con el alfa millonario, padre de sus trillizos",
+   "resumen": "Evelyn salva a un hombre lobo herido y años después cría sola a sus trillizos híbridos. Para protegerlos se casa por contrato con el alfa Adrian, sin saber que él es el padre.",
+   "tags": [
+    "amor",
+    "matrimonio-contrato",
+    "alfa",
+    "trillizos",
+    "millonario"
+   ],
+   "claves": "amor matrimonio contrato alfa hombre lobo trillizos millonario romance secreto",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "BDEqQMnvPAo"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "duracionSeg": 8466,
+   "vistasYT": 20493
+  },
+  {
+   "id": "venganza-pagame-primero-la-venganza-de-la-esposa-oculta",
+   "titulo": "Págame primero: la venganza de la esposa oculta",
+   "resumen": "Tras tres años despreciada como esposa trofeo, Jett recibe un divorcio humillante de cinco millones y rompe el contrato. Revela que es «Phantom», quien salvó en secreto el imperio Vanderbilt, y exige los 1.500 millones que le pertenecen.",
+   "tags": [
+    "venganza",
+    "humillacion",
+    "divorcio",
+    "identidad-secreta"
+   ],
+   "claves": "venganza humillacion divorcio esposa identidad secreta imperio justicia",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "lamDPeMLjqo"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "duracionSeg": 3625,
+   "vistasYT": 9711
+  },
+  {
+   "id": "venganza-fria-venganza-el-renacer-de-la-heredera",
+   "titulo": "Fría venganza: el renacer de la heredera",
+   "resumen": "La neurocientífica Eliana Heath soporta tres años de matrimonio sin amor mientras su esposo protege a la impostora que le robó la medalla. Exige el divorcio, retoma su investigación y desenmascara a la impostora frente a todos.",
+   "tags": [
+    "venganza",
+    "divorcio",
+    "impostora",
+    "justicia"
+   ],
+   "claves": "venganza divorcio impostora heredera justicia renacer amante",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "qBKXrwWvZfs"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "duracionSeg": 4536,
+   "vistasYT": 6746
+  },
+  {
+   "id": "venganza-su-suegra-queria-quedarse-con-su-sueldo-la-novia",
+   "titulo": "Su suegra quería quedarse con su sueldo: la novia canceló la boda",
+   "resumen": "En plena boda, Lana descubre que su prometido Óscar y su futura suegra quieren apropiarse de su sueldo y propiedades. Ante los invitados los desenmascara, cancela la boda y lleva el robo hasta la justicia.",
+   "tags": [
+    "venganza",
+    "suegra",
+    "boda",
+    "justicia"
+   ],
+   "claves": "venganza suegra boda cancelada sueldo robo justicia novia",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "Q2Jr2t-ciTo"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "duracionSeg": 2097,
+   "vistasYT": 71773
+  },
+  {
+   "id": "millonario-de-loca-a-reina-mi-venganza-en-la-mansion",
+   "titulo": "De loca a reina: mi venganza en la mansión",
+   "resumen": "Su padre la encerró tres años en un psiquiátrico y al salir la casan con un heredero en coma del que todos se burlan. Cuando él despierta, la pareja despreciada amenaza a quienes querían la mansión.",
+   "tags": [
+    "millonario",
+    "heredero",
+    "mansion",
+    "venganza"
+   ],
+   "claves": "millonario heredero coma mansion venganza psiquiatrico reina",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "AP63MVz7lFc"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "duracionSeg": 5362,
+   "vistasYT": 54989
+  },
+  {
+   "id": "millonario-el-guardaespaldas-de-la-jefa-millonaria",
+   "titulo": "El guardaespaldas de la jefa millonaria",
+   "resumen": "Un asesino legendario retirado acepta proteger a una CEO millonaria a la que todos quieren eliminar. Entre atentados, la jefa termina enamorándose de su guardaespaldas.",
+   "tags": [
+    "millonario",
+    "jefa",
+    "guardaespaldas",
+    "amor"
+   ],
+   "claves": "millonario jefa ceo guardaespaldas asesino amor proteccion",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "gmgIREF-w5M"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "duracionSeg": 5106,
+   "vistasYT": 8818
+  },
+  {
+   "id": "suegra-su-suegra-volvio-del-hospital-y-la-encontro-lavando",
+   "titulo": "Su suegra volvió del hospital y la encontró lavando los pies de todos",
+   "resumen": "Tras un mes en el hospital, una madre regresa y descubre que su nuera recién parida es tratada como sirvienta y duerme con su bebé en un cuarto de almacenamiento. La suegra decide defenderla y poner límites a su propia familia.",
+   "tags": [
+    "suegra",
+    "nuera",
+    "bebe",
+    "familia"
+   ],
+   "claves": "suegra nuera hospital bebe sirvienta familia defensa",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "tVTcY36ByIw"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "duracionSeg": 4934,
+   "vistasYT": 169601
+  },
+  {
+   "id": "suegra-mi-nuera-levanto-el-palo-de-golf-frente-a",
+   "titulo": "Mi nuera levantó el palo de golf frente a mi esposa, pero no apuntaba a ella",
+   "resumen": "Héctor se interpone ante el golpe de su nuera y todos creen haber visto la verdad, pero la escena estaba incompleta. Detrás hay una cámara escondida, un video editado y un plan para quedarse con la casa de Amparo.",
+   "tags": [
+    "suegra",
+    "nuera",
+    "secreto",
+    "casa"
+   ],
+   "claves": "suegra nuera golf camara escondida video editado casa secreto",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "aZehLQboSeQ"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "duracionSeg": 6602,
+   "vistasYT": 500
+  },
+  {
+   "id": "suegra-la-nuera-la-echo-bajo-la-lluvia-y-el",
+   "titulo": "La nuera la echó bajo la lluvia y el notario abrió la escritura de la abuela",
+   "resumen": "Carmen deja la maleta de su suegra doña Rosa junto a la puerta en plena lluvia y la echa de casa. Al día siguiente, la llave de latón de Rosa abre en la notaría una caja de 1989 con la escritura: casa y panadería son solo suyas.",
+   "tags": [
+    "suegra",
+    "nuera",
+    "herencia",
+    "justicia"
+   ],
+   "claves": "suegra nuera lluvia notario escritura abuela herencia justicia panaderia",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "l6QxvCObDhA"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "duracionSeg": 2080,
+   "vistasYT": 3779
+  },
+  {
+   "id": "madre-madre-soltera-contrato-un-esposo-falso-para-navidad-sin",
+   "titulo": "Madre soltera contrató un esposo falso para Navidad sin saber que era el dueño de su empresa",
+   "resumen": "Lucía, camarista y madre soltera de Sofi, renta un esposo de mentira para que su tía deje de humillarla cada Navidad. El hombre resulta ser el dueño de la cadena de hoteles donde trabaja y lleva la misma media luna que su hija.",
+   "tags": [
+    "madre",
+    "madre-soltera",
+    "navidad",
+    "jefe"
+   ],
+   "claves": "madre soltera esposo falso navidad dueño hotel hija secreto",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "FQLxKLa9Hj4"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "duracionSeg": 1953,
+   "vistasYT": 24961
+  },
+  {
+   "id": "madre-al-leer-el-testamento-mis-hijos-tomaron-la-empresa",
+   "titulo": "Al leer el testamento, mis hijos tomaron la empresa y la casa; yo, un celular bloqueado",
+   "resumen": "Elena, viuda de 68 años, ve cómo sus hijos Diego y Laura se quedan con la inmobiliaria y la casa mientras a ella solo le dan un sobre y un teléfono bloqueado. Cuando el celular suena con el nombre del abogado, el secreto de su esposo cambia la herencia.",
+   "tags": [
+    "madre",
+    "testamento",
+    "herencia",
+    "secreto"
+   ],
+   "claves": "madre testamento herencia hijos empresa casa celular bloqueado secreto",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "BNHq19YcxXU"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "duracionSeg": 2242,
+   "vistasYT": 4215
+  },
+  {
+   "id": "madre-su-hijo-la-echo-tras-heredar-30-millones-sin",
+   "titulo": "Su hijo la echó tras heredar 30 millones, sin conocer la última cláusula",
+   "resumen": "Ernesto, manipulado por su esposa, humilla y echa de casa a su madre viuda tras heredar 30 millones. Ninguno imagina que el padre dejó una cláusula secreta en el testamento que cambiará sus vidas.",
+   "tags": [
+    "madre",
+    "hijo",
+    "herencia",
+    "testamento"
+   ],
+   "claves": "madre hijo herencia millones clausula secreta testamento justicia",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "_u5sGMpOk8E"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "duracionSeg": 4731,
+   "vistasYT": 166512
+  },
+  {
+   "id": "epoca-diga-que-soy-su-hijo-suplico-el-nino-al",
+   "titulo": "«Diga que soy su hijo», suplicó el niño al duque en la nieve",
+   "resumen": "Segovia, Nochebuena de 1885: el duque Lorenzo, que prohibió la Navidad en su palacio, halla a un niño de siete años escondido bajo su manta. La mentira piadosa ante el magistrado destapa una conspiración de diez años y unas cartas lacradas.",
+   "tags": [
+    "epoca",
+    "duque",
+    "navidad",
+    "secreto"
+   ],
+   "claves": "epoca duque niño nieve navidad 1885 secreto palacio",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "JxXCnW8Oo5Q"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "duracionSeg": 1544,
+   "vistasYT": 27918
+  },
+  {
+   "id": "epoca-noble-vendida-por-su-padre-a-un-apache-peligroso",
+   "titulo": "Noble vendida por su padre a un apache peligroso, pero él la amó como nadie",
+   "resumen": "Sonora, México, 1868: Leonor de Alarcón, hija de un marqués, es entregada por su padre a un apache como castigo tras un baile humillante. Lo que empieza como venta se convierte en amor, dignidad y segunda oportunidad.",
+   "tags": [
+    "epoca",
+    "noble",
+    "apache",
+    "amor"
+   ],
+   "claves": "epoca noble apache amor 1868 sonora marques dignidad",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "3Ks2Vb-auQA"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "duracionSeg": 2508,
+   "vistasYT": 1173740
+  },
+  {
+   "id": "anime-wistoria-el-unico-sin-magia-cuya-espada-lanzo-fuego",
+   "titulo": "Wistoria: el único sin magia cuya espada lanzó fuego",
+   "resumen": "Will entra a la academia de magia sin poder lanzar ni un hechizo y lo aceptan solo como cebo. Con su espada y la promesa de llegar a lo más alto de la Torre, humilla a los magos que lo despreciaban.",
+   "tags": [
+    "anime",
+    "magia",
+    "espada",
+    "academia"
+   ],
+   "claves": "anime wistoria magia espada academia torre temporada completa",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "B9mMseyXxcQ"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "duracionSeg": 1549,
+   "vistasYT": 189
+  },
+  {
+   "id": "donghua-el-trono-de-hierro-de-paria-a-dios-el",
+   "titulo": "El trono de hierro: de paria a dios, el jugador definitivo",
+   "resumen": "Zhang Wei renace antes de la tragedia y se vincula con el Sistema de Elección de Nivel Divino, que lo llena de billones de monedas de juego. Compra la clase única y la mascota divina y se abre paso hasta la Ciudad Alta.",
+   "tags": [
+    "donghua",
+    "sistema",
+    "renacimiento",
+    "juego"
+   ],
+   "claves": "donghua sistema renacimiento jugador monedas clase unica mascota divina",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "LqDJXLWhYxE"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "duracionSeg": 7225,
+   "vistasYT": 189840
+  },
+  {
+   "id": "munequitos-la-leyenda-de-la-nahuala-pelicula-completa",
+   "titulo": "La leyenda de la Nahuala: película completa",
+   "resumen": "Leo San Juan, un niño miedoso de la Puebla colonial, entra a la casona embrujada para rescatar a su hermano de la Nahuala. Con ayuda de los espíritus de la casa enfrenta su miedo y a la bruja.",
+   "tags": [
+    "munequitos",
+    "bruja",
+    "leyenda",
+    "mexico"
+   ],
+   "claves": "munequitos nahuala leyenda bruja puebla pelicula animada niños",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "SrdzZKS6Jh4"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "duracionSeg": 5059,
+   "vistasYT": 11774
+  },
+  {
    "id": "fantasia-la-nina-que-libero-al-guardian-del-oceano",
    "titulo": "La niña que liberó al guardián del océano",
    "resumen": "Tras una inundación, la niña Lyria y su madre Naira hallan una criatura misteriosa atrapada en un barco antiguo y Lyria decide liberarla y protegerla. Su destino queda unido al de Nimu, guardián ligado a un templo y a una fuerza ancestral que despierta.",
@@ -21,7 +577,7 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
+   "nueva": false,
    "duracionSeg": 2066,
    "vistasYT": 322
   },
@@ -45,7 +601,7 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
+   "nueva": false,
    "duracionSeg": 1423
   },
   {
@@ -68,7 +624,7 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
+   "nueva": false,
    "duracionSeg": 5584
   },
   {
@@ -90,7 +646,7 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
+   "nueva": false,
    "duracionSeg": 4991,
    "vistasYT": 49598
   },
@@ -114,7 +670,7 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
+   "nueva": false,
    "duracionSeg": 5219
   },
   {
@@ -136,7 +692,7 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
+   "nueva": false,
    "duracionSeg": 5436
   },
   {
@@ -158,7 +714,7 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
+   "nueva": false,
    "duracionSeg": 736
   },
   {
@@ -180,7 +736,7 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
+   "nueva": false,
    "duracionSeg": 2439
   },
   {
@@ -202,7 +758,7 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
+   "nueva": false,
    "duracionSeg": 7224
   },
   {
@@ -224,7 +780,7 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
+   "nueva": false,
    "duracionSeg": 1916
   },
   {
@@ -246,7 +802,7 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
+   "nueva": false,
    "duracionSeg": 8458
   },
   {
@@ -268,7 +824,7 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
+   "nueva": false,
    "duracionSeg": 2489
   },
   {
@@ -291,7 +847,7 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
+   "nueva": false,
    "duracionSeg": 906
   },
   {
@@ -314,7 +870,7 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
+   "nueva": false,
    "duracionSeg": 1127,
    "vistasYT": 183
   },
@@ -338,7 +894,7 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
+   "nueva": false,
    "vistasYT": 9576,
    "duracionSeg": 1422
   },
@@ -362,7 +918,7 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
+   "nueva": false,
    "duracionSeg": 4902
   },
   {
@@ -385,7 +941,7 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
+   "nueva": false,
    "duracionSeg": 2496
   },
   {
@@ -408,7 +964,7 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
+   "nueva": false,
    "duracionSeg": 6009
   },
   {
@@ -429,7 +985,7 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
+   "nueva": false,
    "duracionSeg": 2722
   },
   {
@@ -450,7 +1006,7 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
+   "nueva": false,
    "duracionSeg": 15721
   },
   {
@@ -471,7 +1027,7 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
+   "nueva": false,
    "duracionSeg": 1734
   },
   {
