@@ -2,6 +2,581 @@
  "actualizado": "2026-12-28",
  "historias": [
   {
+   "id": "fantasia-un-elfo-de-santa-claus-se-volvio-el-heroe-que-salvo",
+   "titulo": "Un elfo de Santa Claus se volvió el héroe que salvó a la familia Harper",
+   "resumen": "En vísperas de Navidad, unos criminales secuestran al padre de la familia Harper y Santa Claus envía a un pequeño elfo que, con ayuda de los niños, descubre sus superpoderes. Película de fantasía completa en español latino.",
+   "tags": [
+    "fantasia",
+    "elfo",
+    "magia",
+    "navidad",
+    "familia"
+   ],
+   "claves": "elfo santa claus familia harper secuestro navidad magia superpoderes pelicula completa",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "6zBlSo7aTtk"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "duracionSeg": 5177,
+   "vistasYT": 7824720
+  },
+  {
+   "id": "fantasia-berserker-el-guerrero-condenado-a-renacer-y-perder-a",
+   "titulo": "Berserker: el guerrero condenado a renacer y perder a quienes ama",
+   "resumen": "Un guerrero hijo de un señor de la guerra está condenado por una maldición a renacer una y otra vez a lo largo de los siglos, destinado a enamorarse y perder a quienes ama. Película de fantasía épica completa en español.",
+   "tags": [
+    "fantasia",
+    "vikingo",
+    "maldicion",
+    "magia",
+    "guerrero"
+   ],
+   "claves": "berserker guerrero maldicion renacer magia mitologia nordica inmortal pelicula completa",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "BCUe7x4R2k0"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "duracionSeg": 5029,
+   "vistasYT": 165280
+  },
+  {
+   "id": "ficcion-el-cometa-tycus-chocara-con-la-luna-y-la-tierra-qued",
+   "titulo": "El cometa Tycus chocará con la Luna y la Tierra quedará inhabitable",
+   "resumen": "El reportero Jake Lowe descubre que el cometa Tycus está a punto de chocar con la Luna y lanzar fragmentos letales sobre la Tierra. Película de ciencia ficción completa.",
+   "tags": [
+    "ficcion",
+    "cometa",
+    "apocalipsis",
+    "espacio",
+    "catastrofe"
+   ],
+   "claves": "ficcion tycus cometa luna impacto apocalipsis espacio fin del mundo pelicula completa",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "KLytxj1iI4I"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "duracionSeg": 5230,
+   "vistasYT": 14711
+  },
+  {
+   "id": "ficcion-desperto-sin-recuerdos-en-medio-de-una-invasion-alie",
+   "titulo": "Despertó sin recuerdos en medio de una invasión alienígena",
+   "resumen": "En medio de una devastadora invasión alienígena en África, un soldado estadounidense despierta sin recuerdos y debe sobrevivir mientras los invasores arrasan todo. Película completa en español latino.",
+   "tags": [
+    "ficcion",
+    "alienigenas",
+    "invasion",
+    "apocalipsis",
+    "robots"
+   ],
+   "claves": "ficcion revolt invasion alienigena africa soldado sin memoria robots pelicula completa",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "YroEkIIhEcM"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "duracionSeg": 5238,
+   "vistasYT": 903700
+  },
+  {
+   "id": "terror-nunca-debieron-despertar-a-los-espiritus-de-la-mansi",
+   "titulo": "Nunca debieron despertar a los espíritus de la mansión",
+   "resumen": "Unos estudiantes se mudan a una mansión abandonada con un terrible pasado y un misterioso reloj de espíritus vuelve a funcionar; la casa los atrapa y los obliga a pagar por sus secretos. Película de terror completa en español latino.",
+   "tags": [
+    "terror",
+    "casa-embrujada",
+    "espiritus",
+    "reloj-maldito",
+    "suspenso"
+   ],
+   "claves": "terror espiritus mansion embrujada reloj maldito estudiantes casa maldita spirit trap",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "As7EuVm2s4c"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "duracionSeg": 5184,
+   "vistasYT": 60401
+  },
+  {
+   "id": "terror-la-cazadora-algo-maligno-acechaba-a-su-familia-en-el",
+   "titulo": "La cazadora: algo maligno acechaba a su familia en el bosque vikingo",
+   "resumen": "En el año 811, Runa vive aislada con su familia en el bosque mientras su padre no regresa de una incursión vikinga y algo maligno acecha entre los árboles. Película de folclore oscuro completa.",
+   "tags": [
+    "terror",
+    "vikingos",
+    "bosque",
+    "folclore",
+    "suspenso"
+   ],
+   "claves": "terror cazadora runa invierno vikingo bosque maldito folclore oscuro pelicula completa",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "hG4Md6L3rVc"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "duracionSeg": 6321,
+   "vistasYT": 26769
+  },
+  {
+   "id": "amor-un-contrato-que-se-volvio-amor-para-toda-la-vida",
+   "titulo": "Un contrato que se volvió amor para toda la vida",
+   "resumen": "Se casa por interés familiar con el hombre que amaba en secreto; firman no interferir en la vida del otro y viven separados, hasta que las notas nocturnas y la confesión convierten el contrato en amor. Drama completo doblado al español.",
+   "tags": [
+    "amor",
+    "matrimonio-contrato",
+    "ceo",
+    "exnovia",
+    "herencia"
+   ],
+   "claves": "amor contrato esposo frio amor secreto boda hija matrimonio contrato ceo",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "lwdAdTTZQWo"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "duracionSeg": 7638,
+   "vistasYT": 14380
+  },
+  {
+   "id": "amor-la-obligaron-a-casarse-en-lugar-de-su-hermana-y-su-e",
+   "titulo": "La obligaron a casarse en lugar de su hermana y su esposo la defendió",
+   "resumen": "Su familia la obliga a casarse en lugar de su hermana con un CEO frío; cuando intentan quitarle al esposo, él la defiende y se enamora de verdad. Novela china completa doblada al español latino.",
+   "tags": [
+    "amor",
+    "matrimonio-contrato",
+    "ceo",
+    "familia",
+    "novia-sustituta"
+   ],
+   "claves": "amor hermana sustituta esposo ceo matrimonio contrato familia defensa",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "yxj-UmkzpF8"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "duracionSeg": 7272,
+   "vistasYT": 877
+  },
+  {
+   "id": "venganza-la-amante-llego-con-una-maleta-a-su-casa-sin-saber-q",
+   "titulo": "La amante llegó con una maleta a su casa sin saber que la casa era suya",
+   "resumen": "La amante llega con maletas de lujo a adueñarse de la mansión creyendo que la esposa quedará sin nada; ella reúne pruebas y muestra las escrituras: la casa siempre estuvo solo a su nombre. Historia completa.",
+   "tags": [
+    "venganza",
+    "amante",
+    "infidelidad",
+    "justicia",
+    "humillacion"
+   ],
+   "claves": "venganza amante maleta mansion escrituras esposa infidelidad justicia",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "fbq77Nqha2U"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "duracionSeg": 1772,
+   "vistasYT": 161760
+  },
+  {
+   "id": "venganza-cambio-a-su-esposa-por-la-amante-en-la-fiesta-sin-sa",
+   "titulo": "Cambió a su esposa por la amante en la fiesta sin saber quién era su padre",
+   "resumen": "En su décimo aniversario presenta a su amante en la gala y humilla a su esposa repostera, la que le pagó la carrera; el presidente de la compañía reconoce en ella un arete de plata que guarda desde hace 35 años. Historia completa.",
+   "tags": [
+    "venganza",
+    "amante",
+    "humillacion",
+    "secreto",
+    "justicia"
+   ],
+   "claves": "venganza aniversario gala amante arete padre presidente esposa humillacion",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "dAQkFCJViWc"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "duracionSeg": 6037,
+   "vistasYT": 1261322
+  },
+  {
+   "id": "millonario-el-millonario-fingio-ser-pobre-para-probar-a-su-novi",
+   "titulo": "El millonario fingió ser pobre para probar a su novia y ella lo dejó en la calle",
+   "resumen": "Un mes antes de la boda finge la quiebra y vive en un cuarto humilde; su prometida lo deja y se va con otro, y una muchacha que limpia casas lo recoge. Historia completa.",
+   "tags": [
+    "millonario",
+    "identidad-secreta",
+    "prueba-de-amor",
+    "herencia"
+   ],
+   "claves": "millonario fingio pobre prometida anillo limpiadora identidad secreta prueba amor",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "dzaJlNhGSHI"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "duracionSeg": 3696,
+   "vistasYT": 71786
+  },
+  {
+   "id": "millonario-su-esposo-intento-vender-el-hotel-que-no-era-suyo-el",
+   "titulo": "Su esposo intentó vender el hotel que no era suyo: ella era la heredera",
+   "resumen": "Ricardo intenta vender el hotel de lujo y quedarse con la fortuna humillando a su esposa; el hotel nunca fue suyo y la verdadera heredera es ella. Historia completa.",
+   "tags": [
+    "millonario",
+    "heredera",
+    "herencia",
+    "hotel",
+    "justicia"
+   ],
+   "claves": "millonario hotel heredera venta esposo documentos herencia identidad secreta",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "mW02LZc_mqc"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "duracionSeg": 1712,
+   "vistasYT": 5724
+  },
+  {
+   "id": "suegra-su-nuera-le-dio-una-caja-vacia-en-nochebuena-y-llego",
+   "titulo": "Su nuera le dio una caja vacía en Nochebuena y llegó el patrón de su hijo",
+   "resumen": "En Nochebuena Fernanda regala a su suegra doña Amparo una caja vacía y la manda a la cocina; el jefe de su esposo llega con un plato de peltre buscando a la fondista que lo alimentó de niño. Historia completa.",
+   "tags": [
+    "suegra",
+    "nuera",
+    "nochebuena",
+    "humillacion",
+    "justicia"
+   ],
+   "claves": "suegra nuera caja vacia plato peltre fonda nochebuena navidad dignidad",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "nXAbYBbR9hg"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "duracionSeg": 3947,
+   "vistasYT": 287497
+  },
+  {
+   "id": "suegra-su-suegra-le-arranco-el-velo-frente-a-300-invitados",
+   "titulo": "Su suegra le arrancó el velo frente a 300 invitados y vio la medalla de su hija",
+   "resumen": "Lucía es humillada por su suegra doña Victoria en su boda frente a 300 invitados; al arrancarle el velo, Victoria ve la medalla que llevaba su hija Sofía el día que se ahogó hace 26 años. Historia completa.",
+   "tags": [
+    "suegra",
+    "boda",
+    "humillacion",
+    "secreto",
+    "familia"
+   ],
+   "claves": "suegra velo medalla boda invitados hija secreto familia lavandera maestra",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "Xo3s9SU9nlk"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "duracionSeg": 2907,
+   "vistasYT": 1761850
+  },
+  {
+   "id": "madre-descubrio-en-su-fiesta-que-su-hija-sofia-fue-cambiad",
+   "titulo": "Descubrió en su fiesta que su hija Sofía fue cambiada hace 26 años",
+   "resumen": "Carmen descubre en plena fiesta que su hijo no es biológico y que su verdadera hija Sofía fue intercambiada hace 26 años; con ADN y papeles desenmascara a los culpables. Historia completa.",
+   "tags": [
+    "madre",
+    "secreto",
+    "familia",
+    "justicia",
+    "reencuentro"
+   ],
+   "claves": "madre hija cambiada intercambio bebes adn sofia secreto familia reencuentro",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "02rroUFWhGQ"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "duracionSeg": 3453,
+   "vistasYT": 15517
+  },
+  {
+   "id": "madre-le-presto-su-telefono-a-una-nina-pobre-y-marco-el-nu",
+   "titulo": "Le prestó su teléfono a una niña pobre y marcó el número de su propia madre",
+   "resumen": "Una niña de siete años pide una llamada en un hotel elegante; Valeria le presta el teléfono y ve que marca el número de su propia madre, y el teléfono suena en el portafolio de su marido. Historia completa.",
+   "tags": [
+    "madre",
+    "secreto",
+    "familia",
+    "reencuentro",
+    "millonario"
+   ],
+   "claves": "madre hija telefono numero mama nina pobre millonaria marido secreto hotel",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "12mkIxHK6dE"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "duracionSeg": 1428,
+   "vistasYT": 20951
+  },
+  {
+   "id": "epoca-casate-con-mi-hija-fea-o-sal-de-mis-tierras-al-levan",
+   "titulo": "«Cásate con mi hija fea o sal de mis tierras»: al levantar el velo se heló",
+   "resumen": "Andalucía, 1876: el duque don Rodrigo obliga al exsoldado Mateo a casarse con su hija Clara, oculta tras un velo negro y llamada «la maldita» en el pueblo, o perder las tierras. Historia de época completa.",
+   "tags": [
+    "epoca",
+    "duque",
+    "velo",
+    "pueblo",
+    "amor"
+   ],
+   "claves": "epoca duque hija fea velo negro soldado andalucia 1876 conde tierras boda secreto",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "k4CPZA8ktwY"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "duracionSeg": 1760,
+   "vistasYT": 1288590
+  },
+  {
+   "id": "epoca-la-echaron-por-esteril-frente-a-todo-el-pueblo-y-vol",
+   "titulo": "La echaron por estéril frente a todo el pueblo y volvió con un hijo",
+   "resumen": "Jalisco, 1897: tras diez años sin hijos, la suegra echa a Soledad de la hacienda frente a todo el pueblo; la historia sigue la cuna vacía y la fiesta donde todos miran al verdadero culpable. Historia de época completa.",
+   "tags": [
+    "epoca",
+    "hacienda",
+    "pueblo",
+    "suegra",
+    "herencia"
+   ],
+   "claves": "epoca esteril hacienda jalisco 1897 cuna vacia bautizo heredero pueblo suegra",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "1X5ddtqbusU"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "duracionSeg": 2176,
+   "vistasYT": 28613
+  },
+  {
+   "id": "anime-la-boda-de-las-luciernagas-de-querer-matarla-a-entre",
+   "titulo": "La boda de las luciérnagas: de querer matarla a entrenarla, resumen completo",
+   "resumen": "Satoko, hija mayor de la familia Kirigaya, ha rechazado propuestas de matrimonio en secreto por un defecto cardíaco; al ser secuestrada, le propone matrimonio a Shinpei, el asesino encargado de ejecutarla. Resumen completo del anime en español.",
+   "tags": [
+    "anime",
+    "romance",
+    "boda",
+    "asesino",
+    "epoca"
+   ],
+   "claves": "anime hotaru no yomeiri boda luciernagas satoko shinpei romance resumen completo",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "XFURHEMa-iY"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "duracionSeg": 4934,
+   "vistasYT": 4626
+  },
+  {
+   "id": "donghua-el-sistema-del-villano-desperto-su-novena-vida-cambi",
+   "titulo": "El sistema del villano despertó: su novena vida cambiará el destino",
+   "resumen": "Gu Han entregó todo por su secta en ocho reencarnaciones y solo recibió traición; en su novena vida despierta el Sistema del Villano Supremo y abandona el camino de la justicia. Donghua completo en español.",
+   "tags": [
+    "donghua",
+    "reencarnacion",
+    "sistema",
+    "venganza",
+    "cultivo"
+   ],
+   "claves": "donghua sistema villano novena vida gu han cultivo reencarnado completo espanol",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "YlzlWG9Awrk"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "duracionSeg": 39134,
+   "vistasYT": 1930
+  },
+  {
+   "id": "munequitos-izzie-una-pequena-pez-explora-el-gran-oceano",
+   "titulo": "Izzie: una pequeña pez explora el gran océano",
+   "resumen": "Izzie, una pequeña pez que vive en el acuario de un yate, escapa para explorar la inmensidad del océano y conoce a criaturas marinas que se convierten en sus mejores amigos. Película animada completa en español latino.",
+   "tags": [
+    "munequitos",
+    "familia",
+    "oceano",
+    "aventura",
+    "peces"
+   ],
+   "claves": "munequitos izzie pez oceano pelicula animada completa espanol latino familia",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "Gi5fYXGKWm4"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "duracionSeg": 4611,
+   "vistasYT": 119806
+  },
+  {
+   "id": "jefa-la-llamo-vieja-y-la-echo-de-la-tienda-sin-saber-que",
+   "titulo": "La llamó vieja y la echó de la tienda sin saber que era la dueña",
+   "resumen": "Bárbara trata de «vieja» a una clienta mayor y le prohíbe comprar una cartera; Dayana la defiende y termina despedida y acusada de robo, hasta que en la auditoría Teresa revela que es la verdadera dueña. Historia completa.",
+   "tags": [
+    "jefa",
+    "duena-encubierta",
+    "empleada",
+    "humillacion",
+    "justicia"
+   ],
+   "claves": "jefa vieja duena tienda empleada despedida humillacion anciana historia completa",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "jaHvpfuvWCA"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "duracionSeg": 3134,
+   "vistasYT": 298403
+  },
+  {
+   "id": "justicia-la-echaron-del-banco-por-sus-botas-sucias-sin-saber",
+   "titulo": "La echaron del banco por sus botas sucias sin saber quién era en realidad",
+   "resumen": "Una señora mayor con botas llenas de barro es humillada y echada de una sucursal bancaria, sin que nadie sepa que es Pilar Valcarce, presidenta del banco fundado por su padre. Historia completa.",
+   "tags": [
+    "justicia",
+    "banco",
+    "anciana",
+    "dignidad",
+    "secreto"
+   ],
+   "claves": "justicia botas sucias banco anciana duena presidenta humillacion historia completa",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "nsB9MKNMoGw"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "duracionSeg": 1159,
+   "vistasYT": 4768
+  },
+  {
+   "id": "pueblo-viuda-y-embarazada-toco-la-puerta-del-ranchero-y-el",
+   "titulo": "Viuda y embarazada, tocó la puerta del ranchero y el pueblo juró que el hijo era de él",
+   "resumen": "En plena tormenta, una viuda con ocho meses de embarazo toca la puerta del rancho de Mateo después de que su cuñado le cambiara la cerradura; Mateo la recibe y al día siguiente medio pueblo jura que el niño es de él. Novela completa.",
+   "tags": [
+    "pueblo",
+    "viuda",
+    "ranchero",
+    "embarazo",
+    "herencia"
+   ],
+   "claves": "pueblo viuda embarazada ranchero chisme casa novela ranchera completa",
+   "partes": [
+    {
+     "n": "Historia completa",
+     "t": 0,
+     "yt": "LT71qaXDQOU"
+    }
+   ],
+   "foco": 50,
+   "nueva": true,
+   "duracionSeg": 1540,
+   "vistasYT": 2846
+  },
+  {
    "id": "fantasia-el-ultimo-dragon-desperto-tras-miles-de-anos-para-s",
    "titulo": "El último dragón despertó tras miles de años para salvar el reino de Elden",
    "resumen": "En el reino de Elden, los Garrak destruyen pueblos; el joven Edrik descubre en una caverna a Tharok, un dragón ancestral dormido durante miles de años. Historia completa.",
@@ -20,7 +595,6 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
    "duracionSeg": 1355
   },
   {
@@ -42,7 +616,6 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
    "duracionSeg": 5901
   },
   {
@@ -64,7 +637,6 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
    "duracionSeg": 5117
   },
   {
@@ -86,7 +658,6 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
    "duracionSeg": 5123
   },
   {
@@ -108,7 +679,6 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
    "duracionSeg": 5952
   },
   {
@@ -130,7 +700,6 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
    "duracionSeg": 4770
   },
   {
@@ -152,7 +721,6 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
    "duracionSeg": 2812
   },
   {
@@ -174,7 +742,6 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
    "duracionSeg": 1830
   },
   {
@@ -196,7 +763,6 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
    "duracionSeg": 2665
   },
   {
@@ -218,7 +784,6 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
    "duracionSeg": 1488
   },
   {
@@ -240,7 +805,6 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
    "duracionSeg": 1800
   },
   {
@@ -262,7 +826,6 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
    "duracionSeg": 2806
   },
   {
@@ -284,7 +847,6 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
    "duracionSeg": 1588
   },
   {
@@ -306,7 +868,6 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
    "duracionSeg": 1848
   },
   {
@@ -328,7 +889,6 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
    "duracionSeg": 3053
   },
   {
@@ -350,7 +910,6 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
    "duracionSeg": 792
   },
   {
@@ -372,7 +931,6 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
    "duracionSeg": 3983
   },
   {
@@ -394,7 +952,6 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
    "duracionSeg": 2143
   },
   {
@@ -416,7 +973,6 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
    "duracionSeg": 5607
   },
   {
@@ -438,7 +994,6 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
    "duracionSeg": 9190
   },
   {
@@ -460,7 +1015,6 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
    "duracionSeg": 6321
   },
   {
@@ -482,7 +1036,6 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
    "duracionSeg": 1509
   },
   {
@@ -504,7 +1057,6 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
    "duracionSeg": 2014
   },
   {
@@ -526,7 +1078,6 @@
     }
    ],
    "foco": 50,
-   "nueva": true,
    "duracionSeg": 5837
   },
   {
@@ -548,7 +1099,6 @@
     }
    ],
    "foco": 30,
-   "nueva": false,
    "duracionSeg": 5384,
    "vistasYT": 73332
   },
@@ -571,7 +1121,6 @@
     }
    ],
    "foco": 68,
-   "nueva": false,
    "duracionSeg": 7200,
    "vistasYT": 170043
   },
@@ -594,7 +1143,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "duracionSeg": 4347,
    "vistasYT": 2467769
   },
@@ -617,7 +1165,6 @@
     }
    ],
    "foco": 55,
-   "nueva": false,
    "duracionSeg": 5188,
    "vistasYT": 585376
   },
@@ -640,7 +1187,6 @@
     }
    ],
    "foco": 72,
-   "nueva": false,
    "duracionSeg": 4803,
    "vistasYT": 554594
   },
@@ -663,7 +1209,6 @@
     }
    ],
    "foco": 72,
-   "nueva": false,
    "duracionSeg": 4087,
    "vistasYT": 14449
   },
@@ -686,7 +1231,6 @@
     }
    ],
    "foco": 45,
-   "nueva": false,
    "duracionSeg": 1943,
    "vistasYT": 100890
   },
@@ -709,7 +1253,6 @@
     }
    ],
    "foco": 48,
-   "nueva": false,
    "duracionSeg": 2493,
    "vistasYT": 88213
   },
@@ -732,7 +1275,6 @@
     }
    ],
    "foco": 50,
-   "nueva": false,
    "duracionSeg": 4620,
    "vistasYT": 23361
   },
@@ -755,7 +1297,6 @@
     }
    ],
    "foco": 34,
-   "nueva": false,
    "duracionSeg": 7527,
    "vistasYT": 13027
   },
@@ -778,7 +1319,6 @@
     }
    ],
    "foco": 30,
-   "nueva": false,
    "duracionSeg": 6096,
    "vistasYT": 654482
   },
@@ -801,7 +1341,6 @@
     }
    ],
    "foco": 22,
-   "nueva": false,
    "duracionSeg": 6686,
    "vistasYT": 12633
   },
@@ -824,7 +1363,6 @@
     }
    ],
    "foco": 58,
-   "nueva": false,
    "duracionSeg": 4698,
    "vistasYT": 3568531
   },
@@ -847,7 +1385,6 @@
     }
    ],
    "foco": 28,
-   "nueva": false,
    "duracionSeg": 6231,
    "vistasYT": 430402
   },
@@ -870,7 +1407,6 @@
     }
    ],
    "foco": 55,
-   "nueva": false,
    "duracionSeg": 5409,
    "vistasYT": 858758
   },
@@ -893,7 +1429,6 @@
     }
    ],
    "foco": 55,
-   "nueva": false,
    "duracionSeg": 3906,
    "vistasYT": 11484
   },
@@ -916,7 +1451,6 @@
     }
    ],
    "foco": 42,
-   "nueva": false,
    "duracionSeg": 2614,
    "vistasYT": 290969
   },
@@ -939,7 +1473,6 @@
     }
    ],
    "foco": 38,
-   "nueva": false,
    "duracionSeg": 3909,
    "vistasYT": 18604
   },
@@ -962,7 +1495,6 @@
     }
    ],
    "foco": 84,
-   "nueva": false,
    "duracionSeg": 4193,
    "vistasYT": 6468
   },
@@ -985,7 +1517,6 @@
     }
    ],
    "foco": 32,
-   "nueva": false,
    "duracionSeg": 7340,
    "vistasYT": 1598
   },
@@ -1008,7 +1539,6 @@
     }
    ],
    "foco": 24,
-   "nueva": false,
    "duracionSeg": 4218,
    "vistasYT": 23014
   },
@@ -1031,7 +1561,6 @@
     }
    ],
    "foco": 92,
-   "nueva": false,
    "duracionSeg": 2663,
    "vistasYT": 1109
   },
@@ -1054,7 +1583,6 @@
     }
    ],
    "foco": 78,
-   "nueva": false,
    "duracionSeg": 5142,
    "vistasYT": 573196
   },
@@ -1076,7 +1604,6 @@
     }
    ],
    "foco": 72,
-   "nueva": false,
    "duracionSeg": 5118,
    "vistasYT": 6963204
   },
