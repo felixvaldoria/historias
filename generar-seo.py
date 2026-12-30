@@ -79,7 +79,7 @@ schema = {
                          "terror, ficción, crimen, comedia, anime y donghua."),
          "publisher": {"@type": "Organization", "name": "NovelaYa",
                        "url": BASE,
-                       "sameAs": ["https://www.youtube.com/@NovelaYaTV",
+                       "sameAs": ["https://www.youtube.com/@NovelaYaHistorias",
                                   "https://www.instagram.com/yisyahmed/"]}},
         {"@type": "ItemList",
          "name": "Historias completas en NovelaYa",
