@@ -103,16 +103,30 @@ function pintarPortada(){
   var top=publicas().filter(function(x){return x.vistasYT;})
     .sort(function(a,b){return b.vistasYT-a.vistasYT;}).slice(0,12);
   var nuevas=publicas().filter(function(x){return x.nueva;}).slice(0,12);
+  /* Chips de categorías visibles enseguida, como en ReelShort/DramaBox:
+     reutilizan el mismo toque que las tarjetas de categoría. */
+  var chips='';
+  try{
+    if(typeof TARJETAS_CAT!=='undefined'){
+      chips='<nav class="nyChips" aria-label="Categorías">'
+        +TARJETAS_CAT.map(function(c,i){
+          return '<button type="button" class="nyChip" data-tarjeta="'+i+'">'
+            +esc(c.nombre)+'</button>';
+        }).join('')+'</nav>';
+    }
+  }catch(e){}
   var html='<div id="nyPaquete">'
     +'<div class="nyMarca"><span class="nyLogo" aria-hidden="true">N</span>'
     +'<span><b>Novela<i>Ya</i></b><small>Historias completas · gratis · sin monedas</small></span></div>'
+    +chips
     +'<button class="nyHero" data-ny-ficha="'+esc(h.id)+'" aria-label="Destacada: '+esc(h.titulo)+'">'
     +portada(h,true)
     +'<span class="nyHeroTexto"><span class="nyHeroEtiqueta">⭐ DESTACADA DE HOY</span>'
     +'<span class="nyHeroTitulo">'+esc(h.titulo)+'</span>'
     +'<span class="nyHeroMeta">'+esc([NOMBRES[h.tags[0]]||h.tags[0],duracion(h),vistas(h)]
       .filter(Boolean).join(' · '))+'</span><br>'
-    +'<span class="nyHeroVer">▶ Ver completa</span></span></button>'
+    +'<span class="nyHeroVer">▶ Ver completa</span></span></button></div>';
+  var resto='<div id="nyPaqueteFilas">'
     +seccion('▶ Seguir viendo',seguir,'')
     +seccion('🔖 Mi lista',guardadas,'')
     +seccion('🏆 Las favoritas',top,'ranking')
@@ -120,9 +134,9 @@ function pintarPortada(){
   FILAS.forEach(function(fila){
     var lista=publicas().filter(function(x){return x.tags.includes(fila.tema);})
       .sort(function(a,b){return (b.vistasYT||0)-(a.vistasYT||0);}).slice(0,12);
-    html+=seccion(fila.titulo,lista,fila.tema);
+    resto+=seccion(fila.titulo,lista,fila.tema);
   });
-  html+='<section class="nyConfianza" aria-label="Quiénes somos">'
+  resto+='<section class="nyConfianza" aria-label="Quiénes somos">'
     +'<h3>Quiénes somos</h3>'
     +'<p>Somos NovelaYa: reunimos y escribimos historias para que puedas '
     +'verlas y leerlas enteras, sin pagar monedas ni quedarte a mitad.</p>'
@@ -131,7 +145,12 @@ function pintarPortada(){
     +'<p>Contacto: <a href="mailto:megabayt1999@gmail.com">megabayt1999@gmail.com</a><br>'
     +'YouTube: <a href="https://www.youtube.com/@NovelaYaHistorias" target="_blank" '
     +'rel="noopener">@NovelaYaHistorias</a></p></section></div>';
+  /* Categorías pronto: marca y destacada arriba, tarjetas de categoría
+     enseguida y las filas después, para no enterrar las categorías. */
   vista.insertAdjacentHTML('afterbegin',html);
+  var tarjetas=$('#tarjetasCat');
+  if(tarjetas)tarjetas.insertAdjacentHTML('afterend',resto);
+  else vista.insertAdjacentHTML('beforeend',resto);
 }
 /* Ficha profesional antes de reproducir */
 function cerrarFicha(){
