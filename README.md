@@ -31,8 +31,21 @@ Correrlo tras cada actualización del catálogo y publicar junto a la tanda.
 Las eróticas (18+) quedan fuera del sitemap y del índice.
 
 ## Panel de administrador (admin.html + config.json)
-`admin.html` es el panel de Felix para seguir sin Muse: no tiene enlace
-público desde la página y lleva `noindex`. Desde ahí apaga los efectos
+`admin.html` es el panel privado de Felix, solo para él y para nadie más:
+no se comparte su enlace, no tiene enlace público desde la página, no va
+en el sitemap y lleva `noindex, nofollow`. Al abrirlo solo se ve una
+pantalla de bloqueo («Panel privado de Felix»): sin su llave fina de
+GitHub no se muestra ni se carga nada del panel, ni la configuración ni
+el catálogo. Al entrar, la llave se comprueba con la API de GitHub
+(cuenta `felixvaldoria` con permiso de escritura en este repo) y solo
+entonces se abre el panel; si hay una llave guardada en su teléfono se
+comprueba igual antes de mostrar nada, y si ya no sirve se borra. El
+botón «Bloquear» vuelve a la pantalla de bloqueo sin borrar la llave.
+Límite honesto de una página estática: el código del panel es
+descargable por quien conozca la dirección, pero sin la llave de Felix
+no se ve el panel ni se puede publicar; la llave nunca sale de su
+teléfono salvo hacia `api.github.com`. Es el panel de Felix para seguir
+sin Muse. Desde ahí apaga los efectos
 navideños y la mascota Noya, cambia tema, lema, etiqueta de destacada y
 frases de Noya, pone el aviso de la página, edita el calendario del año
 (eventos por días específicos, con fechas MM-DD que pueden cruzar el año;
@@ -51,6 +64,7 @@ acceso SOLO al repositorio `felixvaldoria/historias`, permiso
 **Contents: Read and write** y fecha de vencimiento. La pega una vez en el
 panel y queda guardada solo en localStorage de su teléfono: nunca va en el
 repo, ni en la página, ni se comparte por chat. Se puede borrar del
-teléfono desde el propio panel y revocar en GitHub en cualquier momento.
-Sin llave, el panel descarga los archivos cambiados para subirlos a mano,
-y exporta/importa un respaldo JSON de la configuración.
+teléfono desde el propio panel (al borrarla, el panel se bloquea) y
+revocar en GitHub en cualquier momento. Ya dentro del panel, también
+puede descargar los archivos cambiados para subirlos a mano y
+exportar/importar un respaldo JSON de la configuración.

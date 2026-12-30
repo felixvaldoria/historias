@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
-<title>Panel de NovelaYa</title>
+<title>Panel privado de Felix</title>
 <style>
 :root{--rosa:#ff2e63;--rosa-suave:#ff8fa5;--fondo:#0b0b0d;--sup:#17171a;
   --borde:rgba(255,255,255,.1);--texto:#fff;--gris:rgba(255,255,255,.65);
@@ -69,10 +69,38 @@ button{font-family:inherit;cursor:pointer}
 .casilla{display:flex;gap:10px;align-items:flex-start;margin-top:14px;
   font-size:14.5px;line-height:1.45;color:var(--texto);font-weight:650}
 .casilla input{width:24px;height:24px;flex:0 0 auto;accent-color:var(--rosa);margin:0}
+#bloqueo{min-height:78vh;display:flex;align-items:center;justify-content:center}
+.bloqueoCaja{width:100%;max-width:420px;background:var(--sup);
+  border:1px solid var(--borde);border-radius:24px;padding:28px 22px;text-align:center}
+.bloqueoCaja .candado{font-size:44px;line-height:1}
+.bloqueoCaja h1{font-size:23px;margin:12px 0 8px}
+.bloqueoCaja p{color:var(--gris);font-size:14.5px;line-height:1.55;margin:0 0 6px}
+.bloqueoCaja label{text-align:left}
+.bloqueoCaja .btn{width:100%}
+.bloqueoCaja .nota{font-size:12.5px;margin-top:14px}
+.cabPanel{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+.cabPanel .btn{margin-top:2px;flex:0 0 auto}
 </style>
 </head>
 <body>
-<h1>Panel de Novela<i>Ya</i></h1>
+<div id="bloqueo">
+  <div class="bloqueoCaja">
+    <div class="candado" aria-hidden="true">🔒</div>
+    <h1>Panel privado de Felix</h1>
+    <p>Este panel es solo para Felix, para nadie más. Pega tu llave fina de
+    GitHub para entrar. Sin la llave no se ve nada.</p>
+    <label for="llaveEntrada">Llave fina de GitHub</label>
+    <input id="llaveEntrada" type="password" autocomplete="off"
+      placeholder="Pega aquí tu llave fina">
+    <p class="estado" id="estadoBloqueo" role="status"></p>
+    <button class="btn" id="btnEntrar" type="button">Entrar</button>
+    <p class="nota">La llave queda guardada solo en este teléfono y solo se
+    comprueba con GitHub. No la compartas con nadie.</p>
+  </div>
+</div>
+<div id="panel" class="oculto">
+<div class="cabPanel"><h1>Panel de Novela<i>Ya</i></h1>
+<button class="btn secundario" id="btnBloquear" type="button">🔒 Bloquear</button></div>
 <p class="sub">Aquí cambias la temporada, los efectos, la mascota, el calendario
 del año, los avisos, las historias y las lecturas. Nada se publica hasta que
 toques <b>Publicar en GitHub</b> abajo. Tu llave queda solo en este teléfono.</p>
@@ -227,6 +255,7 @@ toques <b>Publicar en GitHub</b> abajo. Tu llave queda solo en este teléfono.</
   <div id="resumenCambios">Sin cambios.</div>
   <button class="btn" id="btnPublicar" type="button" disabled>Publicar en GitHub</button>
 </div></div>
+</div>
 <script>
 'use strict';
 var $=function(id){return document.getElementById(id);};
@@ -258,6 +287,46 @@ function hoyISO(){var f=new Date();
 function estado(id,texto,clase){var e=$(id);e.textContent=texto||'';
   e.className='estado '+(clase||'');}
 function canonico(obj){return JSON.stringify(obj);}
+/* Puerta del panel: la llave se comprueba con GitHub antes de mostrar
+   o cargar nada. Solo entra la cuenta felixvaldoria con permiso de
+   escritura en el repo historias. La llave nunca se registra. */
+function errorLlave(mensaje,esRed){
+  var e=new Error(mensaje);e.esRed=!!esRed;return e;
+}
+function validarLlave(llave){
+  var cab={Authorization:'Bearer '+llave,
+    Accept:'application/vnd.github+json'};
+  function pedir(url){
+    return fetch(url,{headers:cab}).catch(function(){
+      throw errorLlave('No pude comprobar la llave. Revisa tu conexión '
+        +'e inténtalo otra vez.',true);
+    });
+  }
+  return Promise.all([
+    pedir('https://api.github.com/user'),
+    pedir('https://api.github.com/repos/felixvaldoria/historias')
+  ]).then(function(rs){
+    if(rs[0].status===401||rs[1].status===401)
+      throw errorLlave('Esa llave no sirve o ya venció. Crea una nueva '
+        +'en GitHub y pégala aquí.');
+    if(!rs[0].ok||!rs[1].ok)
+      throw errorLlave('GitHub no aceptó la comprobación. Inténtalo '
+        +'otra vez en un momento.',rs[0].status>=500||rs[1].status>=500);
+    return Promise.all([rs[0].json(),rs[1].json()]);
+  }).then(function(d){
+    if(!d[0]||d[0].login!=='felixvaldoria')
+      throw errorLlave('Esa llave no es de la cuenta felixvaldoria. '
+        +'Este panel es solo para Felix.');
+    if(!d[1]||d[1].full_name!=='felixvaldoria/historias'
+      ||!d[1].permissions||d[1].permissions.push!==true)
+      throw errorLlave('Esa llave no tiene permiso de escritura en el '
+        +'repo historias. Revisa la llave en GitHub.');
+    return true;
+  });
+}
+function llaveGuardada(){
+  try{return localStorage.getItem('ny_admin_llave')||'';}catch(e){return '';}
+}
 function archivosCambiados(){
   var out=[];
   ['config','historias','lecturas'].forEach(function(k){
@@ -696,15 +765,23 @@ function pintarEstadoLlave(){
 $('btnGuardarLlave').addEventListener('click',function(){
   var llave=$('llave').value.trim();
   if(!llave)return estado('estadoPublicar','Pega primero tu llave fina.','mal');
-  try{localStorage.setItem('ny_admin_llave',llave);}catch(e){}
-  $('llave').value='';pintarEstadoLlave();
-  estado('estadoPublicar','Llave guardada solo en este teléfono.','bien');
+  $('btnGuardarLlave').disabled=true;
+  estado('estadoPublicar','Comprobando la llave con GitHub…');
+  validarLlave(llave).then(function(){
+    try{localStorage.setItem('ny_admin_llave',llave);}catch(e){}
+    $('llave').value='';pintarEstadoLlave();
+    estado('estadoPublicar','Llave comprobada y guardada solo en este teléfono.','bien');
+  }).catch(function(e){
+    estado('estadoPublicar',e.message||'Esa llave no sirve.','mal');
+  }).then(function(){$('btnGuardarLlave').disabled=false;});
 });
 $('btnBorrarLlave').addEventListener('click',function(){
-  if(!confirm('¿Borrar la llave guardada en este teléfono?'))return;
+  if(!confirm('¿Borrar la llave guardada en este teléfono? '
+    +'El panel se bloqueará.'))return;
   try{localStorage.removeItem('ny_admin_llave');}catch(e){}
   $('llave').value='';pintarEstadoLlave();
-  estado('estadoPublicar','Llave borrada de este teléfono.','bien');
+  if(typeof bloquearPanel==='function')
+    bloquearPanel('Llave borrada de este teléfono.');
 });
 function base64Utf8(texto){
   var bytes=new TextEncoder().encode(texto),bin='';
@@ -777,12 +854,17 @@ $('btnPublicar').addEventListener('click',function(){
 addEventListener('beforeunload',function(e){
   if(archivosCambiados().length){e.preventDefault();e.returnValue='';}
 });
-/* ---------- Carga inicial ---------- */
+/* ---------- Carga inicial: solo tras desbloquear el panel ---------- */
 function cargar(nombre){
   return fetch(nombre,{cache:'no-cache'}).then(function(r){
     if(!r.ok)throw new Error(nombre);return r.json();});
 }
-Promise.all([cargar('config.json'),cargar('historias.json'),
+var datosCargados=false;
+function cargarDatos(){
+ if(datosCargados)return;
+ datosCargados=true;
+ estado('estadoCarga','Cargando la configuración y el catálogo…');
+ Promise.all([cargar('config.json'),cargar('historias.json'),
   cargar('lecturas.json')])
  .then(function(r){
    datos.config=r[0];datos.historias=r[1];datos.lecturas=r[2];
@@ -796,9 +878,60 @@ Promise.all([cargar('config.json'),cargar('historias.json'),
      +datos.lecturas.lecturas.length+' lecturas.','bien');
  })
  .catch(function(){
+   datosCargados=false;
    estado('estadoCarga','No pude cargar los archivos de la página. '
-     +'Revisa tu conexión y recarga el panel.','mal');
+     +'Revisa tu conexión, bloquea el panel y vuelve a entrar.','mal');
  });
+}
+/* ---------- Puerta: bloqueo y desbloqueo ---------- */
+function mostrarBloqueo(mensaje,clase){
+  $('panel').classList.add('oculto');
+  $('bloqueo').classList.remove('oculto');
+  $('llaveEntrada').value='';
+  estado('estadoBloqueo',mensaje||'',clase||'');
+}
+function bloquearPanel(mensaje){
+  mostrarBloqueo(mensaje||'Panel bloqueado. Pega tu llave para volver a entrar.');
+}
+function desbloquear(){
+  $('bloqueo').classList.add('oculto');
+  $('panel').classList.remove('oculto');
+  $('llaveEntrada').value='';
+  estado('estadoBloqueo','');
+  pintarEstadoLlave();
+  cargarDatos();
+}
+function intentarEntrar(llave,esGuardada){
+  $('btnEntrar').disabled=true;
+  estado('estadoBloqueo','Comprobando…');
+  validarLlave(llave).then(function(){
+    try{localStorage.setItem('ny_admin_llave',llave);}catch(e){}
+    desbloquear();
+  }).catch(function(e){
+    if(esGuardada&&!e.esRed){
+      try{localStorage.removeItem('ny_admin_llave');}catch(_){}
+    }
+    mostrarBloqueo(e.message||'Esa llave no sirve.','mal');
+  }).then(function(){$('btnEntrar').disabled=false;});
+}
+$('btnEntrar').addEventListener('click',function(){
+  var llave=$('llaveEntrada').value.trim();
+  if(llave)return intentarEntrar(llave,false);
+  var guardada=llaveGuardada();
+  if(guardada)return intentarEntrar(guardada,true);
+  estado('estadoBloqueo','Pega primero tu llave fina de GitHub.','mal');
+});
+$('llaveEntrada').addEventListener('keydown',function(e){
+  if(e.key==='Enter')$('btnEntrar').click();
+});
+$('btnBloquear').addEventListener('click',function(){bloquearPanel();});
+/* Al abrir: si hay llave guardada se comprueba antes de mostrar nada;
+   si no hay, solo se ve la pantalla de bloqueo. */
+(function(){
+  var guardada=llaveGuardada();
+  if(guardada)intentarEntrar(guardada,true);
+  else mostrarBloqueo('');
+})();
 </script>
 </body>
 </html>
