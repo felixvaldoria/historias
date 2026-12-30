@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-labelledby="titulo descripcion">
+<title id="titulo">Noya, mascota de NovelaYa</title>
+<desc id="descripcion">Mariposa rosa y dorada con alas como páginas de libro y gorrito navideño.</desc>
+<defs><linearGradient id="brillo" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".85"/><stop offset=".45" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
+<path fill="#ff5c7a" d="M59 55C35 18 8 15 8 38c0 18 24 25 50 25Z"/>
+<path fill="#ffd166" opacity=".88" d="M58 64C34 62 15 70 20 88c5 17 28 10 39-15Z"/>
+<path fill="#ff5c7a" d="M61 55c24-37 51-40 51-17 0 18-24 25-50 25Z"/>
+<path fill="#ffd166" opacity=".88" d="M62 64c24-2 43 6 38 24-5 17-28 10-39-15Z"/>
+<path d="M52 55C39 39 25 31 14 34M52 61C38 56 25 55 14 60M53 69c-12 3-21 9-24 17M68 55c13-16 27-24 38-21M68 61c14-5 27-6 38-1M67 69c12 3 21 9 24 17" fill="none" stroke="rgba(255,255,255,.72)" stroke-width="2.4" stroke-linecap="round"/>
+<path fill="url(#brillo)" d="M59 55C35 18 8 15 8 38c0 18 24 25 50 25ZM61 55c24-37 51-40 51-17 0 18-24 25-50 25Z"/>
+<path d="M55 35C48 22 39 16 31 17M65 35c7-13 16-19 24-18" fill="none" stroke="#5b2333" stroke-width="3" stroke-linecap="round"/>
+<circle cx="30" cy="17" r="4" fill="#ffd166"/><circle cx="90" cy="17" r="4" fill="#ffd166"/>
+<ellipse cx="60" cy="69" rx="11" ry="25" fill="#5b2333"/>
+<circle cx="60" cy="43" r="17" fill="#ffe4e6"/>
+<path d="M45 34c4-16 18-24 31-18-8 3-12 8-13 15Z" fill="#d90429"/>
+<rect x="43" y="31" width="35" height="8" rx="4" fill="#fff"/>
+<circle cx="78" cy="15" r="6" fill="#fff"/>
+<circle cx="54" cy="43" r="2.7" fill="#2b1020"/><circle cx="66" cy="43" r="2.7" fill="#2b1020"/>
+<circle cx="55" cy="42" r=".9" fill="#fff"/><circle cx="67" cy="42" r=".9" fill="#fff"/>
+<path d="M54 50c3 3 9 3 12 0" fill="none" stroke="#9d174d" stroke-width="2.6" stroke-linecap="round"/>
+<circle cx="48" cy="49" r="3.4" fill="#fda4af" opacity=".8"/>
+<circle cx="72" cy="49" r="3.4" fill="#fda4af" opacity=".8"/>
+</svg>
