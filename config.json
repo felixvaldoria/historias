@@ -1,0 +1,115 @@
+{
+  "actualizado": "2026-12-30",
+  "aviso": {
+    "activo": false,
+    "desde": "",
+    "hasta": "",
+    "id": "aviso-general",
+    "texto": ""
+  },
+  "calendario": [
+    {
+      "activo": true,
+      "desde": "12-31",
+      "etiquetaDestacada": "✦ DESTACADA DE FIN DE AÑO",
+      "fraseMascota": "✨ ¡Feliz fin de año! Gracias por acompañar a <b>NovelaYa</b>. Que el año nuevo te traiga historias con final feliz. 🦋",
+      "hasta": "12-31",
+      "id": "fin-de-ano",
+      "mensaje": "✨ Cierra el año con una historia completa",
+      "nombre": "Fin de año",
+      "tema": "anonuevo"
+    },
+    {
+      "activo": true,
+      "desde": "01-01",
+      "etiquetaDestacada": "✦ DESTACADA DE AÑO NUEVO",
+      "fraseMascota": "🎉 ¡Feliz Año Nuevo! Soy <b>Noya</b> 🦋 y te traigo historias completas para empezar bien el año.",
+      "hasta": "01-02",
+      "id": "ano-nuevo",
+      "mensaje": "✨ Año nuevo, historias completas nuevas",
+      "nombre": "Año Nuevo",
+      "tema": "anonuevo"
+    },
+    {
+      "activo": true,
+      "desde": "02-10",
+      "etiquetaDestacada": "💗 DESTACADA DE SAN VALENTÍN",
+      "fraseMascota": "💗 En San Valentín, regálate una historia de amor completa. Sin monedas, solo corazones. 🦋",
+      "hasta": "02-14",
+      "id": "san-valentin",
+      "mensaje": "💗 Historias de amor completas para enamorarse",
+      "nombre": "San Valentín",
+      "tema": "sanvalentin"
+    },
+    {
+      "activo": true,
+      "desde": "05-05",
+      "etiquetaDestacada": "🌷 DESTACADA PARA MAMÁ",
+      "fraseMascota": "🌷 Para las madres que nos cuentan las mejores historias: hoy celebramos con relatos completos. 💛",
+      "hasta": "05-11",
+      "id": "dia-de-las-madres",
+      "mensaje": "🌷 Historias completas para celebrar a mamá",
+      "nombre": "Día de las Madres (fecha aprox., edítala cada año)",
+      "tema": "madres"
+    },
+    {
+      "activo": true,
+      "desde": "06-15",
+      "etiquetaDestacada": "💙 DESTACADA PARA PAPÁ",
+      "fraseMascota": "💙 Hoy celebramos a los padres con historias completas, de esas que se disfrutan en familia. 🦋",
+      "hasta": "06-21",
+      "id": "dia-de-los-padres",
+      "mensaje": "💙 Historias completas para celebrar a papá",
+      "nombre": "Día de los Padres (fecha aprox., edítala cada año)",
+      "tema": "padres"
+    },
+    {
+      "activo": true,
+      "desde": "10-25",
+      "etiquetaDestacada": "🎃 DESTACADA DE TERROR",
+      "fraseMascota": "🎃 ¿Te atreves? Tengo historias de terror completas… y yo te acompaño desde la orilla. 🦋",
+      "hasta": "10-31",
+      "id": "halloween",
+      "mensaje": "🎃 Terror completo para no dormir",
+      "nombre": "Halloween",
+      "tema": "halloween"
+    },
+    {
+      "activo": true,
+      "desde": "12-01",
+      "etiquetaDestacada": "✦ DESTACADA DE NAVIDAD",
+      "fraseMascota": "🎄 Esta Navidad, regálate un rato de historias completas. Sin monedas, sin prisas, solo tú y un buen final.",
+      "hasta": "12-30",
+      "id": "navidad",
+      "mensaje": "🎄 Historias completas para esta Navidad",
+      "nombre": "Navidad",
+      "tema": "navidad"
+    }
+  ],
+  "contacto": {
+    "correo": "megabayt1999@gmail.com",
+    "youtube": "@NovelaYaHistorias",
+    "youtubeUrl": "https://www.youtube.com/@NovelaYaHistorias"
+  },
+  "mascota": {
+    "frases": [
+      "Hola, soy <b>Noya</b> 🦋, el hada de <b>NovelaYa</b>. Aquí cada historia está <b>completa</b>, para que la disfrutes sin quedarte a medias.",
+      "En NovelaYa no hay monedas ni trampas: historias <b>gratis y completas</b>, hechas con cariño para que te sientas bien. ✨",
+      "¿Buscas llorar, reír o enamorarte? Explora las categorías; yo te acompaño desde la orilla, sin taparte nada. 🧚",
+      "Somos una familia que ama las historias. Si una te gusta, compártela: así NovelaYa llega a más corazones. 💛",
+      "🎄 Esta Navidad, regálate un rato de historias completas. Sin monedas, sin prisas, solo tú y un buen final.",
+      "¿No encuentras tu historia? Pídela en <b>Pide tu historia</b> o escríbenos a <b>megabayt1999@gmail.com</b>. Te leemos nosotros. 💌",
+      "También estamos en YouTube como <b>@NovelaYaHistorias</b> y en Facebook en la Página NovelaYa. ¡Ven a saludarnos! ▶️",
+      "En <b>Para leer</b> tengo relatos originales nuestros, cortitos y completos, para leer o escuchar sin gastar datos en video. 📖",
+      "Puedes moverme arrastrándome: me pego al lado que prefieras y desde ahí te acompaño. 🦋"
+    ],
+    "visible": true
+  },
+  "temporada": {
+    "efectosNavidad": true,
+    "etiquetaDestacada": "✦ DESTACADA DE NAVIDAD",
+    "lema": "🎄 Historias completas para esta Navidad",
+    "tema": "navidad"
+  },
+  "version": 1
+}

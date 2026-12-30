@@ -196,21 +196,21 @@ body.claro #panelBuscar input[type=search]{background-color:#fff;color:#141416}
 .iconosCabecera,#btnCuenta{display:none!important}
 .pestanas{padding-right:2px}
 .barra{position:relative}
-.barra::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:3px;
+body.tema-navidad.efectos-navidad .barra::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:3px;
   pointer-events:none;opacity:.75;
   background:
     radial-gradient(circle at 6px 50%,#ffd166 1.6px,transparent 2.2px),
     radial-gradient(circle at 26px 50%,#ff5c7a 1.6px,transparent 2.2px),
     radial-gradient(circle at 46px 50%,#7bd88f 1.6px,transparent 2.2px);
   background-size:60px 3px;background-repeat:repeat-x}
-.nyMarca .nyLogo{position:relative;
+body.tema-navidad.efectos-navidad .nyMarca .nyLogo{position:relative;
   box-shadow:0 8px 20px rgba(255,46,99,.28),inset 0 0 0 1px rgba(255,209,102,.55)}
-.nyMarca .nyLogo::after{content:"✦";position:absolute;top:-7px;right:-6px;
+body.tema-navidad.efectos-navidad .nyMarca .nyLogo::after{content:"✦";position:absolute;top:-7px;right:-6px;
   font-size:12px;color:#ffd166;text-shadow:0 0 8px rgba(255,209,102,.8)}
-.nyMarca small{color:#e8c98a}
-body.claro .nyMarca small{color:#9a7414}
-.nyHero{box-shadow:0 18px 40px rgba(0,0,0,.42),inset 0 0 0 1px rgba(255,209,102,.28)}
-.nyHeroEtiqueta{color:#ffd166;letter-spacing:.12em}
+body.tema-navidad.efectos-navidad .nyMarca small{color:#e8c98a}
+body.claro.tema-navidad.efectos-navidad .nyMarca small{color:#9a7414}
+body.tema-navidad.efectos-navidad .nyHero{box-shadow:0 18px 40px rgba(0,0,0,.42),inset 0 0 0 1px rgba(255,209,102,.28)}
+body.tema-navidad.efectos-navidad .nyHeroEtiqueta{color:#ffd166;letter-spacing:.12em}
 /* Recuadros ligeros: nada de bloques saturados; superficie sutil,
    borde fino y el color solo en el icono. */
 .enlacesSuaves{gap:9px;margin-top:18px}
@@ -254,3 +254,37 @@ body.claro .originalesNovelaYa{background:#fff;color:#141416}
   #vistaCategorias .btnYouTube{height:52px;border-radius:16px}
   #vistaCategorias .contactoCard{padding:20px 24px;border-radius:20px}
 }
+
+/* Temas por temporada (config.json / admin.html, 2026-12-30):
+   acentos discretos; los efectos navideños solo viven bajo
+   body.tema-navidad.efectos-navidad. Sin efectos, página normal. */
+body.tema-sanvalentin .nyHeroEtiqueta{color:#ffb3c6}
+body.tema-sanvalentin .nyMarca .nyLogo{box-shadow:0 8px 20px rgba(255,46,99,.45)}
+body.tema-sanvalentin .nyMarca small{color:#ff8fa5}
+body.tema-halloween .nyHeroEtiqueta{color:#ffb26b}
+body.tema-halloween .nyMarca .nyLogo{background:linear-gradient(145deg,#ff8c42,#c1440e);
+  box-shadow:0 8px 20px rgba(255,140,66,.35)}
+body.tema-halloween .nyMarca small{color:#ffb26b}
+body.tema-anonuevo .nyHeroEtiqueta{color:#ffe29a}
+body.tema-anonuevo .nyMarca .nyLogo{box-shadow:0 8px 20px rgba(255,209,102,.4),
+  inset 0 0 0 1px rgba(255,209,102,.6)}
+body.tema-anonuevo .nyMarca small{color:#e8c98a}
+body.tema-madres .nyHeroEtiqueta{color:#ffc2d4}
+body.tema-madres .nyMarca small{color:#ff8fa5}
+body.tema-padres .nyHeroEtiqueta{color:#a8d8ff}
+body.tema-padres .nyMarca .nyLogo{background:linear-gradient(145deg,#2e7dff,#1446c9);
+  box-shadow:0 8px 20px rgba(46,125,255,.35)}
+body.tema-padres .nyMarca small{color:#a8d8ff}
+/* Aviso editable desde el panel: pastilla abajo, descartable. */
+.nyAviso{position:fixed;left:14px;right:14px;z-index:70;
+  bottom:calc(84px + env(safe-area-inset-bottom));
+  display:flex;align-items:center;gap:10px;
+  background:rgba(23,23,26,.94);color:#fff;
+  border:1px solid rgba(255,143,165,.4);border-radius:16px;
+  padding:12px 14px;font-size:14px;font-weight:650;line-height:1.45;
+  box-shadow:0 16px 40px rgba(0,0,0,.5)}
+.nyAviso span{flex:1}
+.nyAviso button{flex:0 0 auto;width:32px;height:32px;border:0;border-radius:50%;
+  background:rgba(255,255,255,.1);color:#fff;font-size:17px;cursor:pointer}
+body.claro .nyAviso{background:rgba(255,255,255,.96);color:#141416}
+@media (min-width:700px){.nyAviso{left:auto;right:22px;max-width:420px}}

@@ -1,0 +1,804 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Panel de NovelaYa</title>
+<style>
+:root{--rosa:#ff2e63;--rosa-suave:#ff8fa5;--fondo:#0b0b0d;--sup:#17171a;
+  --borde:rgba(255,255,255,.1);--texto:#fff;--gris:rgba(255,255,255,.65);
+  --bien:#7bd88f;--mal:#ff7a7a;--aviso:#ffd166}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fondo);color:var(--texto);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+  padding:18px 16px 130px;max-width:760px;margin-inline:auto}
+h1{font-size:24px;margin:4px 0 4px}h1 i{font-style:normal;color:var(--rosa-suave)}
+.sub{color:var(--gris);font-size:14px;line-height:1.5;margin:0 0 14px}
+nav.chips{display:flex;gap:8px;overflow-x:auto;padding:4px 0 10px;scrollbar-width:none}
+nav.chips::-webkit-scrollbar{display:none}
+nav.chips a{flex:0 0 auto;color:var(--texto);text-decoration:none;font-weight:700;
+  font-size:13.5px;background:var(--sup);border:1px solid var(--borde);
+  padding:9px 14px;border-radius:999px}
+section{background:var(--sup);border:1px solid var(--borde);border-radius:20px;
+  padding:18px;margin:14px 0;scroll-margin-top:14px}
+section h2{margin:0 0 6px;font-size:18px}
+.ayuda{color:var(--gris);font-size:13.5px;line-height:1.55;margin:0 0 14px}
+label{display:block;font-size:13px;font-weight:750;color:var(--gris);margin:14px 0 6px}
+input,select,textarea{width:100%;font-size:16px;font-family:inherit;color:var(--texto);
+  background:#101013;border:1px solid var(--borde);border-radius:13px;
+  padding:12px 13px}
+textarea{min-height:84px;line-height:1.5;resize:vertical}
+.fila{display:flex;gap:10px}.fila>*{flex:1;min-width:0}
+.interruptor{display:flex;align-items:center;justify-content:space-between;gap:14px;
+  background:#101013;border:1px solid var(--borde);border-radius:14px;
+  padding:13px 14px;margin:10px 0}
+.interruptor b{font-size:15px}.interruptor small{display:block;color:var(--gris);
+  font-weight:500;margin-top:2px;line-height:1.4}
+.interruptor input{width:26px;height:26px;flex:0 0 auto;accent-color:var(--rosa)}
+button{font-family:inherit;cursor:pointer}
+.btn{border:0;border-radius:999px;background:var(--rosa);color:#fff;
+  font-weight:850;font-size:15px;padding:13px 18px;margin-top:14px}
+.btn.secundario{background:transparent;border:1px solid var(--borde);color:var(--texto)}
+.btn.peligro{background:transparent;border:1px solid rgba(255,122,122,.55);color:var(--mal)}
+.btn:disabled{opacity:.45}
+.botones{display:flex;flex-wrap:wrap;gap:9px}
+.vista{border:1px dashed rgba(255,143,165,.5);border-radius:14px;padding:13px 14px;
+  margin-top:14px;font-size:14px;line-height:1.55}
+.vista .etiqueta{color:var(--aviso);font-size:11px;font-weight:850;letter-spacing:.1em}
+.tarjeta{border:1px solid var(--borde);border-radius:14px;padding:13px 14px;margin:10px 0;
+  background:#101013}
+.tarjeta b{font-size:15px;line-height:1.4}
+.tarjeta .meta{color:var(--gris);font-size:12.5px;margin-top:3px;line-height:1.5}
+.tarjeta .acciones{display:flex;gap:8px;margin-top:10px}
+.tarjeta .acciones button{flex:1;border-radius:999px;padding:10px;font-weight:800;
+  font-size:14px;background:transparent;border:1px solid var(--borde);color:var(--texto)}
+.tarjeta .acciones .borrar{border-color:rgba(255,122,122,.55);color:var(--mal)}
+.mini{width:100%;max-width:320px;border-radius:14px;display:block;margin-top:10px}
+.estado{font-size:14px;line-height:1.55;margin-top:12px;white-space:pre-line}
+.estado.bien{color:var(--bien)}.estado.mal{color:var(--mal)}
+#barraPublicar{position:fixed;left:0;right:0;bottom:0;z-index:20;
+  background:rgba(11,11,13,.94);backdrop-filter:blur(12px);
+  border-top:1px solid var(--borde);
+  padding:10px 16px calc(10px + env(safe-area-inset-bottom))}
+#barraPublicar .dentro{max-width:760px;margin-inline:auto;display:flex;
+  align-items:center;gap:12px}
+#resumenCambios{flex:1;font-size:13.5px;color:var(--gris);line-height:1.4}
+#btnPublicar{margin:0;flex:0 0 auto}
+.oculto{display:none!important}
+.casilla{display:flex;gap:10px;align-items:flex-start;margin-top:14px;
+  font-size:14.5px;line-height:1.45;color:var(--texto);font-weight:650}
+.casilla input{width:24px;height:24px;flex:0 0 auto;accent-color:var(--rosa);margin:0}
+</style>
+</head>
+<body>
+<h1>Panel de Novela<i>Ya</i></h1>
+<p class="sub">Aquí cambias la temporada, los efectos, la mascota, el calendario
+del año, los avisos, las historias y las lecturas. Nada se publica hasta que
+toques <b>Publicar en GitHub</b> abajo. Tu llave queda solo en este teléfono.</p>
+<p class="estado" id="estadoCarga">Cargando la configuración y el catálogo…</p>
+<nav class="chips">
+  <a href="#temporada">Temporada</a><a href="#calendario">Calendario</a>
+  <a href="#aviso">Aviso</a><a href="#historias">Historias</a>
+  <a href="#lecturas">Lecturas</a><a href="#publicar">Publicar</a>
+</nav>
+
+<section id="temporada">
+  <h2>🎄 Temporada y efectos</h2>
+  <p class="ayuda">Apaga aquí los efectos navideños o la mascota Noya cuando
+  quieras. Si hoy toca un evento del calendario, ese evento manda sobre el
+  tema, el lema y la etiqueta en sus fechas.</p>
+  <div class="interruptor"><span><b>Efectos navideños</b>
+    <small>Lucecitas, dorados y la estrella del logo. Solo se ven con el tema Navidad.</small></span>
+    <input type="checkbox" id="efectosNavidad"></div>
+  <div class="interruptor"><span><b>Mascota Noya</b>
+    <small>Si la apagas, Noya no aparece en la página.</small></span>
+    <input type="checkbox" id="mascotaVisible"></div>
+  <label for="tema">Tema de la página</label>
+  <select id="tema">
+    <option value="normal">Normal, sin temporada</option>
+    <option value="navidad">Navidad</option>
+    <option value="anonuevo">Año Nuevo</option>
+    <option value="sanvalentin">San Valentín</option>
+    <option value="madres">Día de las Madres</option>
+    <option value="padres">Día de los Padres</option>
+    <option value="halloween">Halloween</option>
+  </select>
+  <label for="lema">Lema bajo el logo</label>
+  <input id="lema" type="text">
+  <label for="etiqueta">Etiqueta de la historia destacada</label>
+  <input id="etiqueta" type="text">
+  <label for="frases">Frases de Noya, una por línea</label>
+  <textarea id="frases" style="min-height:150px"></textarea>
+  <div class="fila">
+    <div><label for="correo">Correo de contacto</label>
+      <input id="correo" type="email" autocomplete="off"></div>
+    <div><label for="youtube">YouTube</label>
+      <input id="youtube" type="text" autocomplete="off"></div>
+  </div>
+  <label for="youtubeUrl">Enlace del canal de YouTube</label>
+  <input id="youtubeUrl" type="url" autocomplete="off">
+  <div class="vista" id="vistaTemporada"></div>
+</section>
+
+<section id="calendario">
+  <h2>🗓️ Calendario del año</h2>
+  <p class="ayuda">Cosas que se activan solas en días específicos de cada año.
+  Las fechas van como mes-día, por ejemplo <b>12-24</b>. Un rango puede cruzar
+  el año, por ejemplo de <b>12-28</b> a <b>01-03</b>. El primer evento activo
+  que coincida con hoy es el que manda. Revisa cada año las fechas del Día de
+  las Madres y de los Padres, porque cambian.</p>
+  <div id="listaEventos"></div>
+  <button class="btn secundario" id="btnNuevoEvento" type="button">+ Añadir evento</button>
+  <div id="editorEvento"></div>
+</section>
+
+<section id="aviso">
+  <h2>📣 Aviso en la página</h2>
+  <p class="ayuda">Una pastilla abajo en la página. Cada visitante puede
+  cerrarla y no le vuelve a salir con el mismo texto. Si cambias el texto,
+  vuelve a aparecer.</p>
+  <div class="interruptor"><span><b>Aviso activo</b>
+    <small>Apagado, no se muestra nada.</small></span>
+    <input type="checkbox" id="avisoActivo"></div>
+  <label for="avisoTexto">Texto del aviso</label>
+  <textarea id="avisoTexto" placeholder="Ejemplo: ¡Ya están las historias nuevas de hoy!"></textarea>
+  <div class="fila">
+    <div><label for="avisoDesde">Desde</label><input id="avisoDesde" type="date"></div>
+    <div><label for="avisoHasta">Hasta</label><input id="avisoHasta" type="date"></div>
+  </div>
+  <p class="ayuda" style="margin-top:10px">Sin fechas, el aviso se muestra
+  mientras esté activo.</p>
+</section>
+
+<section id="historias">
+  <h2>🎬 Historias</h2>
+  <p class="ayuda">Solo historias <b>completas</b>, gratis y sin monedas. Si no
+  está completa, no se trae.</p>
+  <label for="buscarHistoria">Buscar en el catálogo</label>
+  <input id="buscarHistoria" type="search" placeholder="Título, categoría o etiqueta…">
+  <div id="resultadosHistorias"></div>
+  <h2 style="margin-top:24px" id="tituloEditorHistoria">Añadir historia nueva</h2>
+  <label for="histUrl">Enlace de YouTube</label>
+  <input id="histUrl" type="url" placeholder="Pega aquí el enlace del video completo">
+  <div class="botones">
+    <button class="btn secundario" id="btnTraerTitulo" type="button">Traer título y miniatura</button>
+  </div>
+  <img class="mini oculto" id="histMini" alt="Miniatura de la historia">
+  <label for="histTitulo">Título</label>
+  <input id="histTitulo" type="text">
+  <label for="histResumen">Resumen</label>
+  <textarea id="histResumen" placeholder="De qué trata, sin contar el final…"></textarea>
+  <div class="fila">
+    <div><label for="histCategoria">Categoría principal</label>
+      <select id="histCategoria"></select></div>
+    <div><label for="histEtiquetas">Otras etiquetas</label>
+      <input id="histEtiquetas" type="text" placeholder="madre, justicia, secreto"></div>
+  </div>
+  <label class="casilla"><input type="checkbox" id="histCompleta">
+    <span>Confirmo que es la <b>historia completa</b>, entera en este video.</span></label>
+  <label class="casilla"><input type="checkbox" id="histNueva" checked>
+    <span>Marcarla como nueva.</span></label>
+  <p class="estado" id="estadoHistoria"></p>
+  <div class="botones">
+    <button class="btn" id="btnGuardarHistoria" type="button">Guardar historia</button>
+    <button class="btn secundario oculto" id="btnCancelarHistoria" type="button">Cancelar edición</button>
+  </div>
+</section>
+
+<section id="lecturas">
+  <h2>📖 Lecturas originales</h2>
+  <p class="ayuda">Los relatos de «Para leer». Edita título, categoría, minutos,
+  resumen y párrafos. Separa cada párrafo con una línea en blanco.</p>
+  <div id="listaLecturas"></div>
+  <button class="btn secundario" id="btnNuevaLectura" type="button">+ Añadir lectura</button>
+  <div id="editorLectura"></div>
+</section>
+
+<section id="publicar">
+  <h2>🚀 Guardar y publicar</h2>
+  <p class="ayuda">Publicar sube solo los archivos que cambiaste
+  (<b>config.json</b>, <b>historias.json</b> o <b>lecturas.json</b>) a tu repo
+  <b>felixvaldoria/historias</b>. La llave fina se crea en GitHub solo para ese
+  repo, con permiso de contenidos en lectura y escritura, y queda guardada
+  <b>solo en este teléfono</b>: nunca va en la página ni se la des a nadie.
+  Si pierdes el teléfono, revócala en GitHub y crea otra.</p>
+  <label for="llave">Llave fina de GitHub</label>
+  <input id="llave" type="password" autocomplete="off"
+    placeholder="Pega aquí tu llave fina">
+  <p class="estado" id="estadoLlave"></p>
+  <div class="botones">
+    <button class="btn secundario" id="btnGuardarLlave" type="button">Guardar llave en este teléfono</button>
+    <button class="btn peligro" id="btnBorrarLlave" type="button">Borrar llave del teléfono</button>
+  </div>
+  <h2 style="margin-top:24px">Respaldo y modo sin llave</h2>
+  <p class="ayuda">Descarga los archivos cambiados para subirlos tú a GitHub, o
+  guarda un respaldo de la configuración.</p>
+  <div class="botones">
+    <button class="btn secundario" id="btnDescargar" type="button">Descargar archivos cambiados</button>
+    <button class="btn secundario" id="btnExportar" type="button">Exportar respaldo de configuración</button>
+  </div>
+  <label for="importar">Importar respaldo de configuración</label>
+  <input id="importar" type="file" accept="application/json,.json">
+  <p class="estado" id="estadoPublicar"></p>
+</section>
+
+<div id="barraPublicar"><div class="dentro">
+  <div id="resumenCambios">Sin cambios.</div>
+  <button class="btn" id="btnPublicar" type="button" disabled>Publicar en GitHub</button>
+</div></div>
+<script>
+'use strict';
+var $=function(id){return document.getElementById(id);};
+var CATEGORIAS=[['fantasia','Fantasía'],['ficcion','Ficción'],['terror','Terror'],
+['crimen','Crimen y mafia'],['comedia','Comedia'],['eroticas','Eróticas 18+'],
+['venganza','Venganza'],['millonario','Millonario'],['anime','Anime'],
+['donghua','Donghua'],['amor','Amor'],['munequitos','Muñequitos'],
+['epoca','Época'],['secreto','Secreto'],['herencia','Herencia'],['familia','Familia']];
+var CAT_LECTURA=[['herencia','Herencia'],['familia','Familia'],['amor','Amor'],
+['venganza','Venganza'],['fantasia','Fantasía'],['terror','Terror'],
+['eroticas','Eróticas 18+']];
+var TEMAS=[['normal','Normal'],['navidad','Navidad'],['anonuevo','Año Nuevo'],
+['sanvalentin','San Valentín'],['madres','Día de las Madres'],
+['padres','Día de los Padres'],['halloween','Halloween']];
+var datos={config:null,historias:null,lecturas:null};
+var originales={};
+var editandoHistoria=null,editandoEvento=null,editandoLectura=null;
+function esc(s){return String(s==null?'':s).replace(/&/g,'&amp;')
+  .replace(/</g,'&lt;').replace(/"/g,'&quot;');}
+function norm(s){return String(s||'').toLowerCase().normalize('NFD')
+  .replace(/[\u0300-\u036f]/g,'');}
+function slug(s,max){
+  return norm(s).replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'')
+    .slice(0,max||60).replace(/-+$/,'');
+}
+function hoyISO(){var f=new Date();
+  return f.getFullYear()+'-'+('0'+(f.getMonth()+1)).slice(-2)
+    +'-'+('0'+f.getDate()).slice(-2);}
+function estado(id,texto,clase){var e=$(id);e.textContent=texto||'';
+  e.className='estado '+(clase||'');}
+function canonico(obj){return JSON.stringify(obj);}
+function archivosCambiados(){
+  var out=[];
+  ['config','historias','lecturas'].forEach(function(k){
+    if(datos[k]&&originales[k]!==canonico(datos[k]))out.push(k);
+  });
+  return out;
+}
+function refrescarBarra(){
+  var c=archivosCambiados();
+  var nombres={config:'configuración',historias:'historias',lecturas:'lecturas'};
+  $('resumenCambios').textContent=c.length
+    ?'Cambios sin publicar: '+c.map(function(k){return nombres[k];}).join(', ')+'.'
+    :'Sin cambios.';
+  $('btnPublicar').disabled=!c.length;
+}
+function opciones(lista,valor){
+  var html='',visto=false;
+  lista.forEach(function(p){
+    if(p[0]===valor)visto=true;
+    html+='<option value="'+esc(p[0])+'"'+(p[0]===valor?' selected':'')
+      +'>'+esc(p[1])+'</option>';
+  });
+  if(valor&&!visto)html='<option value="'+esc(valor)+'" selected>'
+    +esc(valor)+' (actual)</option>'+html;
+  return html;
+}
+function enRangoAnual(hoy,desde,hasta){
+  if(!/^\d{2}-\d{2}$/.test(desde||'')||!/^\d{2}-\d{2}$/.test(hasta||''))return false;
+  if(desde<=hasta)return hoy>=desde&&hoy<=hasta;
+  return hoy>=desde||hoy<=hasta;
+}
+function eventoHoy(){
+  var f=new Date(),hoy=('0'+(f.getMonth()+1)).slice(-2)
+    +'-'+('0'+f.getDate()).slice(-2);
+  var lista=(datos.config&&datos.config.calendario)||[];
+  for(var i=0;i<lista.length;i++){
+    if(lista[i].activo!==false
+      &&enRangoAnual(hoy,lista[i].desde,lista[i].hasta))return lista[i];
+  }
+  return null;
+}
+/* ---------- Temporada, aviso y contacto ---------- */
+function pintarTemporada(){
+  var c=datos.config,t=c.temporada||{},m=c.mascota||{},a=c.aviso||{},
+      ct=c.contacto||{};
+  $('efectosNavidad').checked=t.efectosNavidad!==false;
+  $('mascotaVisible').checked=m.visible!==false;
+  $('tema').innerHTML=opciones(TEMAS,t.tema||'normal');
+  $('lema').value=t.lema||'';$('etiqueta').value=t.etiquetaDestacada||'';
+  $('frases').value=(m.frases||[]).join('\n');
+  $('correo').value=ct.correo||'';$('youtube').value=ct.youtube||'';
+  $('youtubeUrl').value=ct.youtubeUrl||'';
+  $('avisoActivo').checked=!!a.activo;$('avisoTexto').value=a.texto||'';
+  $('avisoDesde').value=/^\d{4}-/.test(a.desde||'')?a.desde:'';
+  $('avisoHasta').value=/^\d{4}-/.test(a.hasta||'')?a.hasta:'';
+  pintarVista();
+}
+function recogerTemporada(){
+  var c=datos.config;
+  c.temporada={tema:$('tema').value,
+    efectosNavidad:$('efectosNavidad').checked,
+    lema:$('lema').value.trim(),
+    etiquetaDestacada:$('etiqueta').value.trim()};
+  c.mascota={visible:$('mascotaVisible').checked,
+    frases:$('frases').value.split('\n').map(function(x){return x.trim();})
+      .filter(Boolean)};
+  c.contacto={correo:$('correo').value.trim(),youtube:$('youtube').value.trim(),
+    youtubeUrl:$('youtubeUrl').value.trim()};
+  var avisoAnterior=c.aviso||{};
+  c.aviso={id:avisoAnterior.id||'aviso-general',activo:$('avisoActivo').checked,
+    texto:$('avisoTexto').value.trim(),desde:$('avisoDesde').value,
+    hasta:$('avisoHasta').value};
+  c.actualizado=hoyISO();
+  pintarVista();refrescarBarra();
+}
+function pintarVista(){
+  var ev=eventoHoy(),t=datos.config.temporada||{};
+  var tema=(ev&&ev.tema)||t.tema||'normal';
+  var lema=(ev&&ev.mensaje)||t.lema||'';
+  var etiqueta=(ev&&ev.etiquetaDestacada)||t.etiquetaDestacada||'';
+  var efectos=tema==='navidad'&&t.efectosNavidad!==false;
+  $('vistaTemporada').innerHTML='<b>Así se ve hoy:</b> tema '
+    +esc((TEMAS.find(function(x){return x[0]===tema;})||[tema,tema])[1])
+    +(ev?' por el evento «'+esc(ev.nombre)+'»':'')
+    +'<br>Efectos navideños: '+(efectos?'encendidos':'apagados')
+    +' · Noya: '+((datos.config.mascota||{}).visible===false?'oculta':'visible')
+    +'<br><span class="etiqueta">'+esc(etiqueta)+'</span>'
+    +'<br>'+esc(lema)
+    +((datos.config.aviso||{}).activo&&datos.config.aviso.texto
+      ?'<br>📣 Aviso: '+esc(datos.config.aviso.texto):'');
+}
+['efectosNavidad','mascotaVisible','tema','lema','etiqueta','frases','correo',
+ 'youtube','youtubeUrl','avisoActivo','avisoTexto','avisoDesde','avisoHasta']
+ .forEach(function(id){
+   $(id).addEventListener('input',recogerTemporada);
+   $(id).addEventListener('change',recogerTemporada);
+ });
+/* ---------- Calendario ---------- */
+function pintarEventos(){
+  var lista=datos.config.calendario||[];
+  $('listaEventos').innerHTML=lista.length?lista.map(function(e,i){
+    var hoy=eventoHoy()===e;
+    return '<div class="tarjeta"><b>'+esc(e.nombre||'Sin nombre')
+      +(hoy?' · activo hoy':'')+'</b><div class="meta">'
+      +esc(e.desde)+' a '+esc(e.hasta)+' · tema '+esc(e.tema||'normal')
+      +' · '+(e.activo===false?'apagado':'encendido')
+      +(e.mensaje?'<br>'+esc(e.mensaje):'')+'</div>'
+      +'<div class="acciones"><button type="button" data-ev-editar="'+i
+      +'">Editar</button><button type="button" class="borrar" data-ev-borrar="'
+      +i+'">Borrar</button></div></div>';
+  }).join(''):'<p class="ayuda">No hay eventos todavía.</p>';
+}
+function editorEvento(e,indice){
+  editandoEvento=indice;
+  $('editorEvento').innerHTML='<div class="tarjeta"><b>'
+    +(indice==null?'Evento nuevo':'Editar evento')+'</b>'
+    +'<label>Nombre</label><input id="evNombre" value="'+esc(e.nombre||'')+'">'
+    +'<div class="fila"><div><label>Desde (mes-día)</label>'
+    +'<input id="evDesde" placeholder="12-24" value="'+esc(e.desde||'')+'"></div>'
+    +'<div><label>Hasta (mes-día)</label>'
+    +'<input id="evHasta" placeholder="12-26" value="'+esc(e.hasta||'')+'"></div></div>'
+    +'<label>Tema</label><select id="evTema">'+opciones(TEMAS,e.tema||'normal')
+    +'</select>'
+    +'<label>Mensaje / lema en esas fechas</label>'
+    +'<input id="evMensaje" value="'+esc(e.mensaje||'')+'">'
+    +'<label>Etiqueta de la destacada</label>'
+    +'<input id="evEtiqueta" value="'+esc(e.etiquetaDestacada||'')+'">'
+    +'<label>Frase de Noya en esas fechas</label>'
+    +'<textarea id="evFrase">'+esc(e.fraseMascota||'')+'</textarea>'
+    +'<label class="casilla"><input type="checkbox" id="evActivo"'
+    +(e.activo===false?'':' checked')+'><span>Evento encendido</span></label>'
+    +'<p class="estado" id="estadoEvento"></p>'
+    +'<div class="botones"><button class="btn" id="btnGuardarEvento" type="button">'
+    +'Guardar evento</button>'
+    +'<button class="btn secundario" id="btnCancelarEvento" type="button">Cancelar</button>'
+    +'</div></div>';
+  $('btnCancelarEvento').addEventListener('click',function(){
+    $('editorEvento').innerHTML='';editandoEvento=null;});
+  $('btnGuardarEvento').addEventListener('click',function(){
+    var nombre=$('evNombre').value.trim(),desde=$('evDesde').value.trim(),
+        hasta=$('evHasta').value.trim();
+    var valido=/^(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])$/;
+    if(!nombre)return estado('estadoEvento','Ponle un nombre al evento.','mal');
+    if(!valido.test(desde)||!valido.test(hasta))
+      return estado('estadoEvento',
+        'Las fechas van como mes-día, por ejemplo 12-24.','mal');
+    var nuevo={id:e.id||slug(nombre,40)||'evento',nombre:nombre,desde:desde,
+      hasta:hasta,tema:$('evTema').value,mensaje:$('evMensaje').value.trim(),
+      etiquetaDestacada:$('evEtiqueta').value.trim(),
+      fraseMascota:$('evFrase').value.trim(),activo:$('evActivo').checked};
+    if(editandoEvento==null)datos.config.calendario.push(nuevo);
+    else datos.config.calendario[editandoEvento]=nuevo;
+    datos.config.actualizado=hoyISO();
+    $('editorEvento').innerHTML='';editandoEvento=null;
+    pintarEventos();pintarVista();refrescarBarra();
+  });
+  $('editorEvento').scrollIntoView({behavior:'smooth',block:'center'});
+}
+$('btnNuevoEvento').addEventListener('click',function(){editorEvento({},null);});
+$('listaEventos').addEventListener('click',function(ev){
+  var ed=ev.target.closest('[data-ev-editar]'),
+      bo=ev.target.closest('[data-ev-borrar]');
+  if(ed)editorEvento(datos.config.calendario[+ed.dataset.evEditar],
+    +ed.dataset.evEditar);
+  if(bo){
+    var e=datos.config.calendario[+bo.dataset.evBorrar];
+    if(!confirm('¿Borrar el evento «'+(e.nombre||'')+'»?'))return;
+    datos.config.calendario.splice(+bo.dataset.evBorrar,1);
+    datos.config.actualizado=hoyISO();
+    pintarEventos();pintarVista();refrescarBarra();
+  }
+});
+</script>
+<script>
+'use strict';
+/* ---------- Historias ---------- */
+function idYouTube(texto){
+  var s=String(texto||'').trim();
+  if(/^[A-Za-z0-9_-]{11}$/.test(s))return s;
+  var m=s.match(/(?:youtube\.com\/(?:watch\?[^#]*v=|shorts\/|live\/|embed\/)|youtu\.be\/)([A-Za-z0-9_-]{11})/);
+  return m?m[1]:'';
+}
+function pintarResultados(){
+  var q=norm($('buscarHistoria').value.trim());
+  var lista=datos.historias.historias;
+  var res=q?lista.filter(function(h){
+    return norm(h.titulo+' '+h.id+' '+(h.tags||[]).join(' ')).includes(q);
+  }).slice(0,30):lista.slice(0,10);
+  $('resultadosHistorias').innerHTML=
+    '<p class="ayuda" style="margin:10px 0 0">Catálogo: '+lista.length
+    +' historias'+(q?' · mostrando '+res.length+' resultados':' · las primeras 10')
+    +'.</p>'+res.map(function(h){
+      var i=lista.indexOf(h);
+      return '<div class="tarjeta"><b>'+esc(h.titulo)+'</b>'
+        +'<div class="meta">'+esc((h.tags||[]).join(', '))
+        +(h.nueva?' · nueva':'')+'</div>'
+        +'<div class="acciones"><button type="button" data-h-editar="'+i
+        +'">Editar</button><button type="button" class="borrar" data-h-borrar="'
+        +i+'">Borrar</button></div></div>';
+    }).join('');
+}
+$('buscarHistoria').addEventListener('input',pintarResultados);
+function limpiarEditorHistoria(){
+  editandoHistoria=null;
+  $('tituloEditorHistoria').textContent='Añadir historia nueva';
+  ['histUrl','histTitulo','histResumen','histEtiquetas']
+    .forEach(function(id){$(id).value='';});
+  $('histCategoria').innerHTML=opciones(CATEGORIAS,'amor');
+  $('histCompleta').checked=false;$('histNueva').checked=true;
+  $('histMini').classList.add('oculto');
+  $('btnCancelarHistoria').classList.add('oculto');
+  estado('estadoHistoria','');
+}
+$('btnCancelarHistoria').addEventListener('click',limpiarEditorHistoria);
+$('btnTraerTitulo').addEventListener('click',function(){
+  var yt=idYouTube($('histUrl').value);
+  if(!yt)return estado('estadoHistoria',
+    'Ese enlace no parece de YouTube. Revisa que sea el video completo.','mal');
+  var mini=$('histMini');
+  mini.src='https://i.ytimg.com/vi/'+yt+'/hqdefault.jpg';
+  mini.classList.remove('oculto');
+  estado('estadoHistoria','Trayendo el título de YouTube…');
+  fetch('https://www.youtube.com/oembed?format=json&url='
+    +encodeURIComponent('https://www.youtube.com/watch?v='+yt))
+    .then(function(r){if(!r.ok)throw new Error('oembed');return r.json();})
+    .then(function(d){
+      if(d.title&&!$('histTitulo').value.trim())$('histTitulo').value=d.title;
+      estado('estadoHistoria',
+        'Título y miniatura listos. Revisa el resumen y la categoría.','bien');
+    })
+    .catch(function(){
+      estado('estadoHistoria',
+        'No pude traer el título solo; escríbelo tú. La miniatura sí quedó.',
+        'mal');
+    });
+});
+$('resultadosHistorias').addEventListener('click',function(ev){
+  var ed=ev.target.closest('[data-h-editar]'),
+      bo=ev.target.closest('[data-h-borrar]');
+  var lista=datos.historias.historias;
+  if(ed){
+    var h=lista[+ed.dataset.hEditar];editandoHistoria=+ed.dataset.hEditar;
+    $('tituloEditorHistoria').textContent='Editar historia';
+    $('histUrl').value='https://www.youtube.com/watch?v='
+      +((h.partes&&h.partes[0]&&h.partes[0].yt)||'');
+    $('histTitulo').value=h.titulo||'';
+    $('histResumen').value=h.resumen||'';
+    $('histCategoria').innerHTML=opciones(CATEGORIAS,(h.tags||[])[0]||'amor');
+    $('histEtiquetas').value=(h.tags||[]).slice(1).join(', ');
+    $('histCompleta').checked=true;$('histNueva').checked=!!h.nueva;
+    var yt=h.partes&&h.partes[0]&&h.partes[0].yt;
+    if(yt){$('histMini').src='https://i.ytimg.com/vi/'+yt+'/hqdefault.jpg';
+      $('histMini').classList.remove('oculto');}
+    $('btnCancelarHistoria').classList.remove('oculto');
+    estado('estadoHistoria','Editando: '+h.id);
+    $('tituloEditorHistoria').scrollIntoView({behavior:'smooth'});
+  }
+  if(bo){
+    var hb=lista[+bo.dataset.hBorrar];
+    if(!confirm('¿Borrar «'+hb.titulo+'» del catálogo?'))return;
+    lista.splice(+bo.dataset.hBorrar,1);
+    datos.historias.actualizado=hoyISO();
+    limpiarEditorHistoria();pintarResultados();refrescarBarra();
+  }
+});
+$('btnGuardarHistoria').addEventListener('click',function(){
+  var yt=idYouTube($('histUrl').value);
+  var titulo=$('histTitulo').value.trim();
+  var categoria=$('histCategoria').value;
+  if(!yt)return estado('estadoHistoria',
+    'Falta un enlace de YouTube válido.','mal');
+  if(!titulo)return estado('estadoHistoria','Falta el título.','mal');
+  if(!$('histCompleta').checked)return estado('estadoHistoria',
+    'Marca la casilla solo si es la historia completa. Si no está completa, no se trae.','mal');
+  var lista=datos.historias.historias;
+  var duplicada=lista.findIndex(function(h,i){
+    return i!==editandoHistoria&&h.partes&&h.partes.some(function(p){
+      return p.yt===yt;});
+  });
+  if(duplicada>=0)return estado('estadoHistoria',
+    'Ese video ya está en el catálogo: «'+lista[duplicada].titulo+'».','mal');
+  var etiquetas=$('histEtiquetas').value.split(',')
+    .map(function(x){return slug(x,30);}).filter(Boolean)
+    .filter(function(x){return x!==categoria;});
+  var tags=[categoria].concat(etiquetas);
+  if(editandoHistoria!=null){
+    var h=lista[editandoHistoria];
+    h.titulo=titulo;h.resumen=$('histResumen').value.trim();h.tags=tags;
+    h.claves=norm(titulo).slice(0,50);h.nueva=$('histNueva').checked;
+    if(!h.partes||!h.partes.length)h.partes=[{n:'Historia completa',t:0,yt:yt}];
+    else h.partes[0].yt=yt;
+  }else{
+    var id=slug(categoria+'-'+titulo,60);
+    if(lista.some(function(x){return x.id===id;}))
+      return estado('estadoHistoria',
+        'Ya existe una historia con ese título en esa categoría.','mal');
+    lista.unshift({id:id,titulo:titulo,
+      resumen:$('histResumen').value.trim(),tags:tags,
+      claves:norm(titulo).slice(0,50),
+      partes:[{n:'Historia completa',t:0,yt:yt}],foco:50,
+      nueva:$('histNueva').checked});
+  }
+  datos.historias.actualizado=hoyISO();
+  var guardada=titulo;
+  limpiarEditorHistoria();pintarResultados();refrescarBarra();
+  estado('estadoHistoria','Guardada en el panel: «'+guardada
+    +'». Toca Publicar en GitHub para que salga en la página.','bien');
+});
+/* ---------- Lecturas ---------- */
+function pintarLecturas(){
+  var lista=datos.lecturas.lecturas;
+  $('listaLecturas').innerHTML=lista.map(function(l,i){
+    return '<div class="tarjeta"><b>'+esc(l.titulo)+'</b>'
+      +'<div class="meta">'+esc(l.categoria)+' · '+esc(l.minutos)
+      +' min · '+(l.parrafos||[]).length+' párrafos</div>'
+      +'<div class="acciones"><button type="button" data-l-editar="'+i
+      +'">Editar</button><button type="button" class="borrar" data-l-borrar="'
+      +i+'">Borrar</button></div></div>';
+  }).join('')||'<p class="ayuda">No hay lecturas.</p>';
+}
+function editorLectura(l,indice){
+  editandoLectura=indice;
+  $('editorLectura').innerHTML='<div class="tarjeta"><b>'
+    +(indice==null?'Lectura nueva':'Editar lectura')+'</b>'
+    +'<label>Título</label><input id="lecTitulo" value="'+esc(l.titulo||'')+'">'
+    +'<div class="fila"><div><label>Categoría</label><select id="lecCategoria">'
+    +opciones(CAT_LECTURA,l.categoria||'familia')+'</select></div>'
+    +'<div><label>Minutos</label><input id="lecMinutos" type="number" min="1" '
+    +'value="'+esc(l.minutos||4)+'"></div></div>'
+    +'<label>Resumen</label><textarea id="lecResumen">'+esc(l.resumen||'')
+    +'</textarea>'
+    +'<label>Párrafos, separados por una línea en blanco</label>'
+    +'<textarea id="lecParrafos" style="min-height:220px">'
+    +esc((l.parrafos||[]).join('\n\n'))+'</textarea>'
+    +'<p class="estado" id="estadoLectura"></p>'
+    +'<div class="botones"><button class="btn" id="btnGuardarLectura" type="button">'
+    +'Guardar lectura</button>'
+    +'<button class="btn secundario" id="btnCancelarLectura" type="button">Cancelar</button>'
+    +'</div></div>';
+  $('btnCancelarLectura').addEventListener('click',function(){
+    $('editorLectura').innerHTML='';editandoLectura=null;});
+  $('btnGuardarLectura').addEventListener('click',function(){
+    var titulo=$('lecTitulo').value.trim();
+    var parrafos=$('lecParrafos').value.split(/\n\s*\n/)
+      .map(function(x){return x.trim();}).filter(Boolean);
+    if(!titulo)return estado('estadoLectura','Falta el título.','mal');
+    if(!parrafos.length)
+      return estado('estadoLectura','Faltan los párrafos de la lectura.','mal');
+    var categoria=$('lecCategoria').value;
+    var datosLec={categoria:categoria,
+      id:l.id||('leer-'+categoria+'-'+slug(titulo,40)),
+      minutos:Math.max(1,parseInt($('lecMinutos').value,10)||4),
+      parrafos:parrafos,resumen:$('lecResumen').value.trim(),titulo:titulo};
+    if(editandoLectura==null){
+      if(datos.lecturas.lecturas.some(function(x){return x.id===datosLec.id;}))
+        return estado('estadoLectura','Ya existe una lectura con ese título.','mal');
+      datos.lecturas.lecturas.unshift(datosLec);
+    }else{
+      datos.lecturas.lecturas[editandoLectura]=
+        Object.assign({},datos.lecturas.lecturas[editandoLectura],datosLec);
+    }
+    datos.lecturas.actualizado=hoyISO();
+    $('editorLectura').innerHTML='';editandoLectura=null;
+    pintarLecturas();refrescarBarra();
+  });
+  $('editorLectura').scrollIntoView({behavior:'smooth',block:'center'});
+}
+$('btnNuevaLectura').addEventListener('click',function(){editorLectura({},null);});
+$('listaLecturas').addEventListener('click',function(ev){
+  var ed=ev.target.closest('[data-l-editar]'),
+      bo=ev.target.closest('[data-l-borrar]');
+  if(ed)editorLectura(datos.lecturas.lecturas[+ed.dataset.lEditar],
+    +ed.dataset.lEditar);
+  if(bo){
+    var l=datos.lecturas.lecturas[+bo.dataset.lBorrar];
+    if(!confirm('¿Borrar la lectura «'+l.titulo+'»?'))return;
+    datos.lecturas.lecturas.splice(+bo.dataset.lBorrar,1);
+    datos.lecturas.actualizado=hoyISO();
+    pintarLecturas();refrescarBarra();
+  }
+});
+</script>
+<script>
+'use strict';
+/* ---------- Guardar, respaldo y publicar en GitHub ---------- */
+var ARCHIVOS={config:'config.json',historias:'historias.json',
+  lecturas:'lecturas.json'};
+var MENSAJES={config:'NovelaYa: cambios desde el panel de administrador',
+  historias:'NovelaYa: catálogo actualizado desde el panel',
+  lecturas:'NovelaYa: lecturas actualizadas desde el panel'};
+function textoArchivo(k){
+  if(k==='historias')return JSON.stringify(datos[k],null,1)+'\n';
+  return JSON.stringify(datos[k],null,2)+'\n';
+}
+function descargar(nombre,texto){
+  var a=document.createElement('a');
+  a.href=URL.createObjectURL(new Blob([texto],{type:'application/json'}));
+  a.download=nombre;document.body.appendChild(a);a.click();
+  setTimeout(function(){URL.revokeObjectURL(a.href);a.remove();},500);
+}
+$('btnDescargar').addEventListener('click',function(){
+  var c=archivosCambiados();
+  if(!c.length)return estado('estadoPublicar',
+    'No hay cambios para descargar.','mal');
+  c.forEach(function(k){descargar(ARCHIVOS[k],textoArchivo(k));});
+  estado('estadoPublicar','Descargados: '
+    +c.map(function(k){return ARCHIVOS[k];}).join(', ')
+    +'. Súbelos a tu repo historias en GitHub.','bien');
+});
+$('btnExportar').addEventListener('click',function(){
+  descargar('respaldo-config-novelaya.json',textoArchivo('config'));
+  estado('estadoPublicar','Respaldo de configuración descargado.','bien');
+});
+$('importar').addEventListener('change',function(){
+  var f=$('importar').files[0];if(!f)return;
+  f.text().then(function(t){
+    var c=JSON.parse(t);
+    if(!c||typeof c!=='object'||!c.temporada||!Array.isArray(c.calendario))
+      throw new Error('forma');
+    datos.config=c;datos.config.actualizado=hoyISO();
+    pintarTemporada();pintarEventos();refrescarBarra();
+    estado('estadoPublicar',
+      'Respaldo importado. Revisa y toca Publicar cuando estés listo.','bien');
+  }).catch(function(){
+    estado('estadoPublicar',
+      'Ese archivo no es un respaldo válido de configuración.','mal');
+  });
+});
+function pintarEstadoLlave(){
+  var guardada=false;
+  try{guardada=!!localStorage.getItem('ny_admin_llave');}catch(e){}
+  estado('estadoLlave',guardada
+    ?'Hay una llave guardada en este teléfono.'
+    :'No hay llave guardada en este teléfono.');
+}
+$('btnGuardarLlave').addEventListener('click',function(){
+  var llave=$('llave').value.trim();
+  if(!llave)return estado('estadoPublicar','Pega primero tu llave fina.','mal');
+  try{localStorage.setItem('ny_admin_llave',llave);}catch(e){}
+  $('llave').value='';pintarEstadoLlave();
+  estado('estadoPublicar','Llave guardada solo en este teléfono.','bien');
+});
+$('btnBorrarLlave').addEventListener('click',function(){
+  if(!confirm('¿Borrar la llave guardada en este teléfono?'))return;
+  try{localStorage.removeItem('ny_admin_llave');}catch(e){}
+  $('llave').value='';pintarEstadoLlave();
+  estado('estadoPublicar','Llave borrada de este teléfono.','bien');
+});
+function base64Utf8(texto){
+  var bytes=new TextEncoder().encode(texto),bin='';
+  for(var i=0;i<bytes.length;i+=8192){
+    bin+=String.fromCharCode.apply(null,bytes.subarray(i,i+8192));
+  }
+  return btoa(bin);
+}
+function errorGitHub(r){
+  if(r.status===401)return 'La llave no sirve o venció. Crea una nueva en GitHub.';
+  if(r.status===403)return 'La llave no tiene permiso de escritura en el repo historias.';
+  if(r.status===404)return 'GitHub no encontró el repo o el archivo. Revisa que la llave sea solo para felixvaldoria/historias.';
+  if(r.status===409)return 'Alguien cambió el archivo mientras tanto. Recarga el panel y vuelve a intentarlo.';
+  return 'GitHub respondió con un error ('+r.status+'). Inténtalo otra vez.';
+}
+function publicarArchivo(k,llave){
+  var ruta=ARCHIVOS[k];
+  var url='https://api.github.com/repos/felixvaldoria/historias/contents/'
+    +ruta;
+  var cab={Authorization:'Bearer '+llave,Accept:'application/vnd.github+json'};
+  return fetch(url+'?ref=main',{headers:cab})
+    .then(function(r){
+      if(r.status===404)return null;
+      if(!r.ok)throw new Error(errorGitHub(r));
+      return r.json();
+    })
+    .then(function(actual){
+      var cuerpo={message:MENSAJES[k],branch:'main',
+        content:base64Utf8(textoArchivo(k))};
+      if(actual&&actual.sha)cuerpo.sha=actual.sha;
+      return fetch(url,{method:'PUT',
+        headers:Object.assign({'Content-Type':'application/json'},cab),
+        body:JSON.stringify(cuerpo)});
+    })
+    .then(function(r){
+      if(!r.ok)throw new Error(errorGitHub(r));
+      return r.json();
+    });
+}
+$('btnPublicar').addEventListener('click',function(){
+  var c=archivosCambiados();
+  if(!c.length)return;
+  var llave=$('llave').value.trim();
+  if(!llave){try{llave=localStorage.getItem('ny_admin_llave')||'';}catch(e){}}
+  if(!llave)return estado('estadoPublicar',
+    'Falta tu llave fina de GitHub. Pégala arriba o usa Descargar archivos cambiados.','mal');
+  var nombres=c.map(function(k){return ARCHIVOS[k];}).join(', ');
+  if(!confirm('¿Publicar en GitHub estos archivos?\n\n'+nombres
+    +'\n\nSalen en la página en uno o dos minutos.'))return;
+  $('btnPublicar').disabled=true;
+  estado('estadoPublicar','Publicando '+nombres+'…');
+  var hechos=[];
+  c.reduce(function(p,k){
+    return p.then(function(){
+      return publicarArchivo(k,llave).then(function(){
+        hechos.push(ARCHIVOS[k]);originales[k]=canonico(datos[k]);
+      });
+    });
+  },Promise.resolve()).then(function(){
+    refrescarBarra();
+    estado('estadoPublicar','Publicado: '+hechos.join(', ')
+      +'. En uno o dos minutos se ve en la página.','bien');
+  }).catch(function(e){
+    refrescarBarra();
+    estado('estadoPublicar',(hechos.length
+      ?'Se publicó '+hechos.join(', ')+', pero falló el resto. ':'')
+      +(e.message||'No se pudo publicar.'),'mal');
+  });
+});
+addEventListener('beforeunload',function(e){
+  if(archivosCambiados().length){e.preventDefault();e.returnValue='';}
+});
+/* ---------- Carga inicial ---------- */
+function cargar(nombre){
+  return fetch(nombre,{cache:'no-cache'}).then(function(r){
+    if(!r.ok)throw new Error(nombre);return r.json();});
+}
+Promise.all([cargar('config.json'),cargar('historias.json'),
+  cargar('lecturas.json')])
+ .then(function(r){
+   datos.config=r[0];datos.historias=r[1];datos.lecturas=r[2];
+   if(!Array.isArray(datos.config.calendario))datos.config.calendario=[];
+   ['config','historias','lecturas'].forEach(function(k){
+     originales[k]=canonico(datos[k]);});
+   pintarTemporada();pintarEventos();limpiarEditorHistoria();
+   pintarResultados();pintarLecturas();pintarEstadoLlave();refrescarBarra();
+   estado('estadoCarga','Listo. Catálogo de '
+     +datos.historias.historias.length+' historias y '
+     +datos.lecturas.lecturas.length+' lecturas.','bien');
+ })
+ .catch(function(){
+   estado('estadoCarga','No pude cargar los archivos de la página. '
+     +'Revisa tu conexión y recarga el panel.','mal');
+ });
+</script>
+</body>
+</html>

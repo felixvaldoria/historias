@@ -29,3 +29,28 @@ de responder hasta reactivarlo; la página y las historias siguen).
 indexables de `index.html` (JSON-LD + catálogo noscript) desde historias.json.
 Correrlo tras cada actualización del catálogo y publicar junto a la tanda.
 Las eróticas (18+) quedan fuera del sitemap y del índice.
+
+## Panel de administrador (admin.html + config.json)
+`admin.html` es el panel de Felix para seguir sin Muse: no tiene enlace
+público desde la página y lleva `noindex`. Desde ahí apaga los efectos
+navideños y la mascota Noya, cambia tema, lema, etiqueta de destacada y
+frases de Noya, pone el aviso de la página, edita el calendario del año
+(eventos por días específicos, con fechas MM-DD que pueden cruzar el año;
+el primer evento activo que coincide con hoy manda sobre tema, lema,
+etiqueta y frase), añade/edita/borra historias (solo completas, con aviso
+de duplicado) y lecturas, y publica los archivos cambiados
+(`config.json`, `historias.json`, `lecturas.json`) en este repo.
+`config.js` carga `config.json` en la página con respaldo en localStorage;
+si falla, la página se ve como siempre (Navidad y Noya).
+
+### La llave fina de GitHub
+Para publicar desde el panel, Felix crea en GitHub una llave fina
+(fine-grained personal access token): Settings → Developer settings →
+Personal access tokens → Fine-grained tokens → Generate new token, con
+acceso SOLO al repositorio `felixvaldoria/historias`, permiso
+**Contents: Read and write** y fecha de vencimiento. La pega una vez en el
+panel y queda guardada solo en localStorage de su teléfono: nunca va en el
+repo, ni en la página, ni se comparte por chat. Se puede borrar del
+teléfono desde el propio panel y revocar en GitHub en cualquier momento.
+Sin llave, el panel descarga los archivos cambiados para subirlos a mano,
+y exporta/importa un respaldo JSON de la configuración.

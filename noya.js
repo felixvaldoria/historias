@@ -16,6 +16,7 @@ var FRASES=[
  'En <b>Para leer</b> tengo relatos originales nuestros, cortitos y completos, para leer o escuchar sin gastar datos en video. 📖',
  'Puedes moverme arrastrándome: me pego al lado que prefieras y desde ahí te acompaño. 🦋'
 ];
+function iniciar(){
 var wrap=document.createElement('div');
 wrap.id='noya';wrap.className='lado-der';
 wrap.innerHTML='<div class="noyaBocadillo" id="noyaBocadillo" role="status" aria-live="polite"></div>'
@@ -144,4 +145,26 @@ try{
   }
 }catch(e){}
 actualizar();
+}
+/* Configuración del panel: si la mascota está apagada en config.json
+   ni siquiera se crea. Frases y frase del evento salen de config,
+   con las de arriba como respaldo. */
+var _arrancada=false;
+function _arrancar(ef){
+  if(_arrancada)return;_arrancada=true;
+  var m=(ef&&ef.mascota)||{};
+  if(m.visible===false)return;
+  if(Array.isArray(m.frases)&&m.frases.length)FRASES=m.frases.slice();
+  if(m.fraseEvento){
+    FRASES=[m.fraseEvento].concat(FRASES.filter(function(f){
+      return f!==m.fraseEvento;}));
+  }
+  iniciar();
+}
+if(window.NY_CONFIG_LISTO){
+  window.NY_CONFIG_LISTO.then(_arrancar);
+  setTimeout(function(){_arrancar(window.NY_CONFIG);},2500);
+}else{
+  _arrancar(window.NY_CONFIG);
+}
 })();

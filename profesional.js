@@ -22,6 +22,15 @@ var FILAS=[
   {tema:'familia',titulo:'Familia y herencia'},
   {tema:'comedia',titulo:'Para reírse un rato'}
 ];
+function cfg(){
+  var c=window.NY_CONFIG||{};
+  return {lema:c.lema||'🎄 Historias completas para esta Navidad',
+    etiqueta:c.etiquetaDestacada||'✦ DESTACADA DE NAVIDAD',
+    correo:(c.contacto&&c.contacto.correo)||'megabayt1999@gmail.com',
+    youtube:(c.contacto&&c.contacto.youtube)||'@NovelaYaHistorias',
+    youtubeUrl:(c.contacto&&c.contacto.youtubeUrl)
+      ||'https://www.youtube.com/@NovelaYaHistorias'};
+}
 function catalogo(){
   try{return Array.isArray(historias)?historias:[];}catch(e){return[];}
 }
@@ -117,11 +126,11 @@ function pintarPortada(){
   }catch(e){}
   var html='<div id="nyPaquete">'
     +'<div class="nyMarca"><span class="nyLogo" aria-hidden="true">N</span>'
-    +'<span><b>Novela<i>Ya</i></b><small>🎄 Historias completas para esta Navidad</small></span></div>'
+    +'<span><b>Novela<i>Ya</i></b><small>'+esc(cfg().lema)+'</small></span></div>'
     +chips
     +'<button class="nyHero" data-ny-ficha="'+esc(h.id)+'" aria-label="Destacada: '+esc(h.titulo)+'">'
     +portada(h,true)
-    +'<span class="nyHeroTexto"><span class="nyHeroEtiqueta">✦ DESTACADA DE NAVIDAD</span>'
+    +'<span class="nyHeroTexto"><span class="nyHeroEtiqueta">'+esc(cfg().etiqueta)+'</span>'
     +'<span class="nyHeroTitulo">'+esc(h.titulo)+'</span>'
     +'<span class="nyHeroMeta">'+esc([NOMBRES[h.tags[0]]||h.tags[0],duracion(h),vistas(h)]
       .filter(Boolean).join(' · '))+'</span><br>'
@@ -142,9 +151,9 @@ function pintarPortada(){
     +'verlas y leerlas enteras, sin pagar monedas ni quedarte a mitad.</p>'
     +'<ul class="nyReglas"><li>✓ Historias completas</li><li>✓ Gratis</li>'
     +'<li>✓ Sin monedas</li><li>✓ Eróticas separadas 18+</li></ul>'
-    +'<p>Contacto: <a href="mailto:megabayt1999@gmail.com">megabayt1999@gmail.com</a><br>'
-    +'YouTube: <a href="https://www.youtube.com/@NovelaYaHistorias" target="_blank" '
-    +'rel="noopener">@NovelaYaHistorias</a></p></section></div>';
+    +'<p>Contacto: <a href="mailto:'+esc(cfg().correo)+'">'+esc(cfg().correo)+'</a><br>'
+    +'YouTube: <a href="'+esc(cfg().youtubeUrl)+'" target="_blank" '
+    +'rel="noopener">'+esc(cfg().youtube)+'</a></p></section></div>';
   /* Categorías pronto: marca y destacada arriba, tarjetas de categoría
      enseguida y las filas después, para no enterrar las categorías. */
   vista.insertAdjacentHTML('afterbegin',html);
@@ -266,11 +275,15 @@ function conectarBuscador(){
 }
 /* Espera al catálogo sin bloquear la carga: la portada se pinta en
    cuanto historias.json ya está en memoria. */
-var intentos=0;
+var intentos=0,configLista=!window.NY_CONFIG_LISTO;
+if(window.NY_CONFIG_LISTO){
+  window.NY_CONFIG_LISTO.then(function(){configLista=true;});
+  setTimeout(function(){configLista=true;},2500);
+}
 var reloj=setInterval(function(){
   intentos++;
   conectarBuscador();
-  if(catalogo().length){pintarPortada();clearInterval(reloj);}
-  else if(intentos>80)clearInterval(reloj);
+  if(catalogo().length&&configLista){pintarPortada();clearInterval(reloj);}
+  else if(intentos>80){pintarPortada();clearInterval(reloj);}
 },250);
 })();
