@@ -6,80 +6,190 @@
 <meta name="robots" content="noindex, nofollow">
 <title>Panel privado de Felix</title>
 <style>
-:root{--rosa:#ff2e63;--rosa-suave:#ff8fa5;--fondo:#0b0b0d;--sup:#17171a;
-  --borde:rgba(255,255,255,.1);--texto:#fff;--gris:rgba(255,255,255,.65);
-  --bien:#7bd88f;--mal:#ff7a7a;--aviso:#ffd166}
-*{box-sizing:border-box}
+:root{--rosa:#ff2e63;--rosa-suave:#ff8fa5;--fondo:#0d0f13;--sup:#161a21;
+  --sup2:#10131a;--borde:rgba(255,255,255,.09);--texto:#f6f7f9;
+  --gris:rgba(246,247,249,.62);--bien:#7bd88f;--mal:#ff8a8a;--aviso:#ffd166}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
 body{margin:0;background:var(--fondo);color:var(--texto);
   font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
-  padding:18px 16px 130px;max-width:760px;margin-inline:auto}
-h1{font-size:24px;margin:4px 0 4px}h1 i{font-style:normal;color:var(--rosa-suave)}
-.sub{color:var(--gris);font-size:14px;line-height:1.5;margin:0 0 14px}
-nav.chips{display:flex;gap:8px;overflow-x:auto;padding:4px 0 10px;scrollbar-width:none}
-nav.chips::-webkit-scrollbar{display:none}
-nav.chips a{flex:0 0 auto;color:var(--texto);text-decoration:none;font-weight:700;
-  font-size:13.5px;background:var(--sup);border:1px solid var(--borde);
-  padding:9px 14px;border-radius:999px}
-section{background:var(--sup);border:1px solid var(--borde);border-radius:20px;
-  padding:18px;margin:14px 0;scroll-margin-top:14px}
-section h2{margin:0 0 6px;font-size:18px}
+  padding:0 16px 215px;max-width:780px;margin-inline:auto}
+h1{font-size:21px;margin:0;letter-spacing:-.01em}
+h1 i{font-style:normal;color:var(--rosa-suave)}
+h2{font-size:20px;margin:0 0 6px;letter-spacing:-.01em}
+h3{font-size:16px;margin:22px 0 4px}
+.sub{color:var(--gris);font-size:14px;line-height:1.55;margin:0 0 14px}
 .ayuda{color:var(--gris);font-size:13.5px;line-height:1.55;margin:0 0 14px}
-label{display:block;font-size:13px;font-weight:750;color:var(--gris);margin:14px 0 6px}
-input,select,textarea{width:100%;font-size:16px;font-family:inherit;color:var(--texto);
-  background:#101013;border:1px solid var(--borde);border-radius:13px;
-  padding:12px 13px}
-textarea{min-height:84px;line-height:1.5;resize:vertical}
+.ayuda b{color:var(--texto)}
+/* Cabecera */
+.cabPanel{position:sticky;top:0;z-index:30;display:flex;align-items:center;
+  justify-content:space-between;gap:12px;padding:14px 0 12px;
+  background:rgba(13,15,19,.92);backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--borde);margin-bottom:16px}
+.marca small{display:flex;align-items:center;gap:6px;color:var(--gris);
+  font-size:12.5px;margin-top:3px}
+.punto{width:8px;height:8px;border-radius:50%;background:var(--bien);
+  display:inline-block;flex:0 0 auto}
+.btnBloquear{flex:0 0 auto;background:transparent;border:1px solid var(--borde);
+  color:var(--gris);border-radius:999px;padding:9px 14px;font-weight:700;
+  font-size:13.5px;font-family:inherit;cursor:pointer}
+/* Secciones y tarjetas */
+section{padding:2px 0 8px}
+.tarjetaPanel{background:var(--sup);border:1px solid var(--borde);
+  border-radius:20px;padding:18px;margin:12px 0}
+.rejilla{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:12px 0}
+.miniTarjeta{background:var(--sup);border:1px solid var(--borde);
+  border-radius:18px;padding:16px}
+.miniTarjeta .num{font-size:30px;font-weight:850;line-height:1.1}
+.miniTarjeta .que{color:var(--gris);font-size:13px;margin-top:2px;line-height:1.4}
+.estadoLinea{display:flex;justify-content:space-between;align-items:center;
+  gap:12px;padding:11px 0;border-bottom:1px solid var(--borde);font-size:15px}
+.estadoLinea:last-child{border-bottom:0;padding-bottom:2px}
+.estadoLinea span:first-child{color:var(--gris)}
+.pastilla{font-size:12.5px;font-weight:800;border-radius:999px;padding:5px 11px;
+  background:rgba(123,216,143,.14);color:var(--bien);white-space:nowrap}
+.pastilla.apagada{background:rgba(255,255,255,.07);color:var(--gris)}
+.pastilla.rosa{background:rgba(255,46,99,.16);color:var(--rosa-suave)}
+/* Vista previa de la página */
+.previa{border:1px solid var(--borde);border-radius:20px;overflow:hidden;
+  background:linear-gradient(160deg,#1b1f28,#10131a);margin:12px 0}
+.previaCab{padding:16px 18px 6px;display:flex;justify-content:space-between;
+  align-items:flex-start;gap:10px}
+.previaLogo{font-size:22px;font-weight:900;letter-spacing:-.02em}
+.previaLogo i{font-style:normal;color:var(--rosa-suave)}
+.previaNoya{font-size:26px;line-height:1}
+.previaCuerpo{padding:4px 18px 18px}
+.previaEtiqueta{color:var(--aviso);font-size:11px;font-weight:850;
+  letter-spacing:.12em}
+.previaLema{font-size:16px;font-weight:700;margin-top:5px;line-height:1.4}
+.previaTema{color:var(--gris);font-size:13px;margin-top:8px;line-height:1.5}
+.previaAviso{margin-top:12px;background:rgba(255,209,102,.14);
+  color:var(--aviso);border-radius:12px;padding:10px 12px;font-size:13.5px;
+  line-height:1.45}
+/* Accesos rápidos */
+.rapidos{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:12px 0}
+.rapido{background:var(--sup);border:1px solid var(--borde);border-radius:18px;
+  padding:16px;text-align:left;color:var(--texto);font-family:inherit;
+  cursor:pointer;min-height:86px}
+.rapido .ico{font-size:24px;display:block;margin-bottom:8px}
+.rapido b{font-size:15px;display:block;line-height:1.3}
+.rapido small{color:var(--gris);font-size:12.5px;line-height:1.4;
+  display:block;margin-top:3px}
+/* Formularios */
+label{display:block;font-size:13px;font-weight:750;color:var(--gris);
+  margin:16px 0 6px}
+label:first-of-type{margin-top:4px}
+input,select,textarea{width:100%;font-size:16px;font-family:inherit;
+  color:var(--texto);background:var(--sup2);border:1px solid var(--borde);
+  border-radius:14px;padding:13px 14px;min-height:50px}
+input:focus,select:focus,textarea:focus{outline:2px solid rgba(255,46,99,.55);
+  border-color:transparent}
+textarea{min-height:88px;line-height:1.5;resize:vertical}
 .fila{display:flex;gap:10px}.fila>*{flex:1;min-width:0}
-.interruptor{display:flex;align-items:center;justify-content:space-between;gap:14px;
-  background:#101013;border:1px solid var(--borde);border-radius:14px;
-  padding:13px 14px;margin:10px 0}
-.interruptor b{font-size:15px}.interruptor small{display:block;color:var(--gris);
-  font-weight:500;margin-top:2px;line-height:1.4}
-.interruptor input{width:26px;height:26px;flex:0 0 auto;accent-color:var(--rosa)}
+.ayudaCampo{color:var(--gris);font-size:12.5px;line-height:1.45;margin:6px 0 0}
+/* Interruptores grandes */
+.interruptor{display:flex;align-items:center;justify-content:space-between;
+  gap:16px;background:var(--sup2);border:1px solid var(--borde);
+  border-radius:16px;padding:16px;margin:10px 0;min-height:72px;cursor:pointer}
+.interruptor b{font-size:16px;line-height:1.35}
+.interruptor small{display:block;color:var(--gris);font-weight:500;
+  margin-top:3px;line-height:1.45;font-size:13px}
+.interruptor input[type=checkbox]{appearance:none;-webkit-appearance:none;
+  width:58px;height:34px;min-height:34px;flex:0 0 auto;border-radius:999px;
+  background:rgba(255,255,255,.16);border:0;padding:0;position:relative;
+  cursor:pointer;transition:background .2s}
+.interruptor input[type=checkbox]::after{content:"";position:absolute;top:3px;
+  left:3px;width:28px;height:28px;border-radius:50%;background:#fff;
+  transition:transform .2s}
+.interruptor input[type=checkbox]:checked{background:var(--rosa)}
+.interruptor input[type=checkbox]:checked::after{transform:translateX(24px)}
+.casilla{display:flex;gap:12px;align-items:flex-start;margin-top:16px;
+  font-size:15px;line-height:1.5;color:var(--texto);font-weight:650;
+  background:var(--sup2);border:1px solid var(--borde);border-radius:16px;
+  padding:15px;cursor:pointer}
+.casilla input{width:26px;height:26px;min-height:26px;flex:0 0 auto;
+  accent-color:var(--rosa);margin:0}
+/* Botones */
 button{font-family:inherit;cursor:pointer}
 .btn{border:0;border-radius:999px;background:var(--rosa);color:#fff;
-  font-weight:850;font-size:15px;padding:13px 18px;margin-top:14px}
-.btn.secundario{background:transparent;border:1px solid var(--borde);color:var(--texto)}
-.btn.peligro{background:transparent;border:1px solid rgba(255,122,122,.55);color:var(--mal)}
-.btn:disabled{opacity:.45}
+  font-weight:850;font-size:15.5px;padding:14px 20px;margin-top:14px;
+  min-height:52px}
+.btn.secundario{background:transparent;border:1px solid var(--borde);
+  color:var(--texto)}
+.btn.peligro{background:transparent;border:1px solid rgba(255,138,138,.55);
+  color:var(--mal)}
+.btn:disabled{opacity:.4}
 .botones{display:flex;flex-wrap:wrap;gap:9px}
-.vista{border:1px dashed rgba(255,143,165,.5);border-radius:14px;padding:13px 14px;
-  margin-top:14px;font-size:14px;line-height:1.55}
-.vista .etiqueta{color:var(--aviso);font-size:11px;font-weight:850;letter-spacing:.1em}
-.tarjeta{border:1px solid var(--borde);border-radius:14px;padding:13px 14px;margin:10px 0;
-  background:#101013}
-.tarjeta b{font-size:15px;line-height:1.4}
-.tarjeta .meta{color:var(--gris);font-size:12.5px;margin-top:3px;line-height:1.5}
-.tarjeta .acciones{display:flex;gap:8px;margin-top:10px}
-.tarjeta .acciones button{flex:1;border-radius:999px;padding:10px;font-weight:800;
-  font-size:14px;background:transparent;border:1px solid var(--borde);color:var(--texto)}
-.tarjeta .acciones .borrar{border-color:rgba(255,122,122,.55);color:var(--mal)}
+.botones .btn{flex:1 1 auto}
+.btnAncho{width:100%}
+/* Tarjetas de listas */
+.tarjeta{border:1px solid var(--borde);border-radius:16px;padding:15px;
+  margin:10px 0;background:var(--sup2)}
+.tarjeta b{font-size:15.5px;line-height:1.45}
+.tarjeta .meta{color:var(--gris);font-size:13px;margin-top:4px;line-height:1.55}
+.tarjeta .acciones{display:flex;gap:8px;margin-top:12px}
+.tarjeta .acciones button{flex:1;border-radius:999px;padding:12px;
+  font-weight:800;font-size:14.5px;background:transparent;
+  border:1px solid var(--borde);color:var(--texto);min-height:48px}
+.tarjeta .acciones .borrar{border-color:rgba(255,138,138,.55);color:var(--mal)}
+.vacio{text-align:center;color:var(--gris);font-size:14.5px;line-height:1.6;
+  padding:22px 14px;border:1px dashed var(--borde);border-radius:16px;
+  margin:10px 0}
 .mini{width:100%;max-width:320px;border-radius:14px;display:block;margin-top:10px}
-.estado{font-size:14px;line-height:1.55;margin-top:12px;white-space:pre-line}
+.estado{font-size:14.5px;line-height:1.55;margin-top:12px;white-space:pre-line}
 .estado.bien{color:var(--bien)}.estado.mal{color:var(--mal)}
-#barraPublicar{position:fixed;left:0;right:0;bottom:0;z-index:20;
-  background:rgba(11,11,13,.94);backdrop-filter:blur(12px);
-  border-top:1px solid var(--borde);
-  padding:10px 16px calc(10px + env(safe-area-inset-bottom))}
-#barraPublicar .dentro{max-width:760px;margin-inline:auto;display:flex;
+.vista{border:1px dashed rgba(255,143,165,.5);border-radius:16px;
+  padding:14px 16px;margin-top:16px;font-size:14.5px;line-height:1.6}
+.vista .etiqueta{color:var(--aviso);font-size:11px;font-weight:850;
+  letter-spacing:.1em}
+.buscador{font-size:17px;padding:15px 16px;border-radius:16px}
+/* Barra de publicar + navegación inferior */
+#barraPublicar{position:fixed;left:0;right:0;z-index:25;
+  bottom:calc(64px + env(safe-area-inset-bottom));
+  background:rgba(18,21,27,.96);backdrop-filter:blur(14px);
+  border-top:1px solid var(--borde);padding:10px 16px}
+#barraPublicar .dentro{max-width:780px;margin-inline:auto;display:flex;
   align-items:center;gap:12px}
 #resumenCambios{flex:1;font-size:13.5px;color:var(--gris);line-height:1.4}
-#btnPublicar{margin:0;flex:0 0 auto}
+#resumenCambios.conCambios{color:var(--aviso);font-weight:750}
+#btnPublicar{margin:0;flex:0 0 auto;min-height:50px}
+nav.inferior{position:fixed;left:0;right:0;bottom:0;z-index:26;
+  background:rgba(13,15,19,.97);backdrop-filter:blur(14px);
+  border-top:1px solid var(--borde);
+  padding:6px 4px calc(6px + env(safe-area-inset-bottom))}
+nav.inferior .dentro{max-width:780px;margin-inline:auto;display:flex}
+nav.inferior button{flex:1;background:transparent;border:0;color:var(--gris);
+  font-family:inherit;font-size:10.5px;font-weight:700;padding:6px 1px 4px;
+  border-radius:12px;position:relative;line-height:1.25;min-height:52px}
+nav.inferior button .ico{display:block;font-size:21px;line-height:1.25}
+nav.inferior button.activo{color:var(--rosa-suave)}
+nav.inferior button .puntoCambios{position:absolute;top:5px;right:calc(50% - 17px);
+  width:9px;height:9px;border-radius:50%;background:var(--aviso);
+  display:none}
+nav.inferior button.conCambios .puntoCambios{display:block}
+#avisoFlotante{position:fixed;left:16px;right:16px;z-index:40;
+  bottom:calc(148px + env(safe-area-inset-bottom));max-width:748px;
+  margin-inline:auto;background:#1d222c;border:1px solid var(--borde);
+  border-radius:16px;padding:14px 16px;font-size:14.5px;line-height:1.5;
+  box-shadow:0 14px 40px rgba(0,0,0,.5);opacity:0;pointer-events:none;
+  transform:translateY(8px);transition:opacity .25s,transform .25s}
+#avisoFlotante.visible{opacity:1;transform:none}
+#avisoFlotante.bien{border-color:rgba(123,216,143,.6)}
+#avisoFlotante.mal{border-color:rgba(255,138,138,.6)}
 .oculto{display:none!important}
-.casilla{display:flex;gap:10px;align-items:flex-start;margin-top:14px;
-  font-size:14.5px;line-height:1.45;color:var(--texto);font-weight:650}
-.casilla input{width:24px;height:24px;flex:0 0 auto;accent-color:var(--rosa);margin:0}
-#bloqueo{min-height:78vh;display:flex;align-items:center;justify-content:center}
+/* Bloqueo */
+#bloqueo{min-height:92vh;display:flex;align-items:center;justify-content:center}
 .bloqueoCaja{width:100%;max-width:420px;background:var(--sup);
-  border:1px solid var(--borde);border-radius:24px;padding:28px 22px;text-align:center}
+  border:1px solid var(--borde);border-radius:24px;padding:30px 24px;
+  text-align:center}
 .bloqueoCaja .candado{font-size:44px;line-height:1}
 .bloqueoCaja h1{font-size:23px;margin:12px 0 8px}
 .bloqueoCaja p{color:var(--gris);font-size:14.5px;line-height:1.55;margin:0 0 6px}
 .bloqueoCaja label{text-align:left}
 .bloqueoCaja .btn{width:100%}
 .bloqueoCaja .nota{font-size:12.5px;margin-top:14px}
-.cabPanel{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
-.cabPanel .btn{margin-top:2px;flex:0 0 auto}
+@media (max-width:380px){.rejilla,.rapidos{grid-template-columns:1fr 1fr}
+  nav.inferior button{font-size:9.5px}}
 </style>
 </head>
 <body>
@@ -99,162 +209,233 @@ button{font-family:inherit;cursor:pointer}
   </div>
 </div>
 <div id="panel" class="oculto">
-<div class="cabPanel"><h1>Panel de Novela<i>Ya</i></h1>
-<button class="btn secundario" id="btnBloquear" type="button">🔒 Bloquear</button></div>
-<p class="sub">Aquí cambias la temporada, los efectos, la mascota, el calendario
-del año, los avisos, las historias y las lecturas. Nada se publica hasta que
-toques <b>Publicar en GitHub</b> abajo. Tu llave queda solo en este teléfono.</p>
+<header class="cabPanel">
+  <div class="marca"><h1>Novela<i>Ya</i> · Panel de Felix</h1>
+  <small><span class="punto"></span>Conectado como felixvaldoria · solo para ti</small></div>
+  <button class="btnBloquear" id="btnBloquear" type="button">🔒 Bloquear</button>
+</header>
 <p class="estado" id="estadoCarga">Cargando la configuración y el catálogo…</p>
-<nav class="chips">
-  <a href="#temporada">Temporada</a><a href="#calendario">Calendario</a>
-  <a href="#aviso">Aviso</a><a href="#historias">Historias</a>
-  <a href="#lecturas">Lecturas</a><a href="#publicar">Publicar</a>
-</nav>
 
-<section id="temporada">
-  <h2>🎄 Temporada y efectos</h2>
-  <p class="ayuda">Apaga aquí los efectos navideños o la mascota Noya cuando
-  quieras. Si hoy toca un evento del calendario, ese evento manda sobre el
-  tema, el lema y la etiqueta en sus fechas.</p>
-  <div class="interruptor"><span><b>Efectos navideños</b>
-    <small>Lucecitas, dorados y la estrella del logo. Solo se ven con el tema Navidad.</small></span>
-    <input type="checkbox" id="efectosNavidad"></div>
-  <div class="interruptor"><span><b>Mascota Noya</b>
-    <small>Si la apagas, Noya no aparece en la página.</small></span>
-    <input type="checkbox" id="mascotaVisible"></div>
-  <label for="tema">Tema de la página</label>
-  <select id="tema">
-    <option value="normal">Normal, sin temporada</option>
-    <option value="navidad">Navidad</option>
-    <option value="anonuevo">Año Nuevo</option>
-    <option value="sanvalentin">San Valentín</option>
-    <option value="madres">Día de las Madres</option>
-    <option value="padres">Día de los Padres</option>
-    <option value="halloween">Halloween</option>
-  </select>
-  <label for="lema">Lema bajo el logo</label>
-  <input id="lema" type="text">
-  <label for="etiqueta">Etiqueta de la historia destacada</label>
-  <input id="etiqueta" type="text">
-  <label for="frases">Frases de Noya, una por línea</label>
-  <textarea id="frases" style="min-height:150px"></textarea>
-  <div class="fila">
-    <div><label for="correo">Correo de contacto</label>
-      <input id="correo" type="email" autocomplete="off"></div>
-    <div><label for="youtube">YouTube</label>
-      <input id="youtube" type="text" autocomplete="off"></div>
+<section id="inicio" data-seccion="inicio">
+  <h2>Inicio</h2>
+  <p class="ayuda">Esto es lo que ven tus visitantes hoy. Cambia lo que
+  quieras y toca <b>Publicar</b> abajo cuando estés listo: nada sale en la
+  página hasta que publiques.</p>
+  <div class="previa" aria-label="Vista previa de cómo se ve hoy tu página">
+    <div class="previaCab"><div class="previaLogo">Novela<i>Ya</i></div>
+      <div class="previaNoya" id="prevNoya">🧚</div></div>
+    <div class="previaCuerpo">
+      <div class="previaEtiqueta" id="prevEtiqueta"></div>
+      <div class="previaLema" id="prevLema"></div>
+      <div class="previaTema" id="prevTema"></div>
+      <div class="previaAviso oculto" id="prevAviso"></div>
+    </div>
   </div>
-  <label for="youtubeUrl">Enlace del canal de YouTube</label>
-  <input id="youtubeUrl" type="url" autocomplete="off">
-  <div class="vista" id="vistaTemporada"></div>
+  <div class="rejilla">
+    <div class="miniTarjeta"><div class="num" id="iniTotalHistorias">…</div>
+      <div class="que">historias en el catálogo</div></div>
+    <div class="miniTarjeta"><div class="num" id="iniTotalLecturas">…</div>
+      <div class="que">lecturas originales</div></div>
+  </div>
+  <div class="tarjetaPanel">
+    <h3 style="margin-top:0">Cambios rápidos</h3>
+    <label class="interruptor"><span><b>Noya visible en la página</b>
+      <small>Apagado, la mascota no aparece para nadie.</small></span>
+      <input type="checkbox" id="iniToggleNoya"></label>
+    <label class="interruptor"><span><b>Efectos navideños encendidos</b>
+      <small>Lucecitas y dorados. Solo se ven con el tema Navidad.</small></span>
+      <input type="checkbox" id="iniToggleEfectos"></label>
+    <div class="estadoLinea"><span>Aviso en la página</span>
+      <span class="pastilla apagada" id="iniAvisoEstado">…</span></div>
+    <div class="estadoLinea"><span>Cambios sin publicar</span>
+      <span class="pastilla apagada" id="iniCambios">…</span></div>
+  </div>
+  <h3>¿Qué quieres hacer?</h3>
+  <div class="rapidos">
+    <button class="rapido" type="button" data-ir="historias" data-foco="histUrl">
+      <span class="ico">🎬</span><b>Añadir una historia</b>
+      <small>Pega el enlace de YouTube y listo.</small></button>
+    <button class="rapido" type="button" data-ir="temporada">
+      <span class="ico">🎄</span><b>Cambiar la temporada</b>
+      <small>Tema, lema y frases de Noya.</small></button>
+    <button class="rapido" type="button" data-ir="aviso" data-foco="avisoTexto">
+      <span class="ico">📣</span><b>Poner un aviso</b>
+      <small>Un mensaje para tus visitantes.</small></button>
+    <button class="rapido" type="button" data-ir="calendario">
+      <span class="ico">🗓️</span><b>Calendario del año</b>
+      <small>Fechas que se activan solas.</small></button>
+  </div>
 </section>
 
-<section id="calendario">
-  <h2>🗓️ Calendario del año</h2>
-  <p class="ayuda">Cosas que se activan solas en días específicos de cada año.
-  Las fechas van como mes-día, por ejemplo <b>12-24</b>. Un rango puede cruzar
-  el año, por ejemplo de <b>12-28</b> a <b>01-03</b>. El primer evento activo
-  que coincida con hoy es el que manda. Revisa cada año las fechas del Día de
-  las Madres y de los Padres, porque cambian.</p>
+<section id="temporada" data-seccion="temporada" class="oculto">
+  <h2>Temporada</h2>
+  <p class="ayuda">El aspecto de tu página. Si hoy toca un evento del
+  calendario, ese evento manda sobre el tema, el lema y la etiqueta en sus
+  fechas.</p>
+  <div class="tarjetaPanel">
+    <label class="interruptor"><span><b>Efectos navideños encendidos</b>
+      <small>Lucecitas, dorados y la estrella del logo. Solo se ven con el tema Navidad.</small></span>
+      <input type="checkbox" id="efectosNavidad"></label>
+    <label class="interruptor"><span><b>Noya visible en la página</b>
+      <small>Apagado, la mascota no aparece para nadie.</small></span>
+      <input type="checkbox" id="mascotaVisible"></label>
+    <label for="tema">Tema de la página</label>
+    <select id="tema">
+      <option value="normal">Normal, sin temporada</option>
+      <option value="navidad">Navidad</option>
+      <option value="anonuevo">Año Nuevo</option>
+      <option value="sanvalentin">San Valentín</option>
+      <option value="madres">Día de las Madres</option>
+      <option value="padres">Día de los Padres</option>
+      <option value="halloween">Halloween</option>
+    </select>
+    <label for="lema">Lema bajo el logo</label>
+    <input id="lema" type="text">
+    <p class="ayudaCampo">La frase que se lee arriba en tu página.</p>
+    <label for="etiqueta">Etiqueta de la historia destacada</label>
+    <input id="etiqueta" type="text">
+    <label for="frases">Frases de Noya, una por línea</label>
+    <textarea id="frases" style="min-height:150px"></textarea>
+    <p class="ayudaCampo">Noya las va rotando cuando aparece.</p>
+    <div class="vista" id="vistaTemporada"></div>
+  </div>
+  <div class="tarjetaPanel">
+    <h3 style="margin-top:0">Contacto que se ve en la página</h3>
+    <label for="correo">Correo de contacto</label>
+    <input id="correo" type="email" autocomplete="off">
+    <label for="youtube">YouTube</label>
+    <input id="youtube" type="text" autocomplete="off">
+    <label for="youtubeUrl">Enlace del canal de YouTube</label>
+    <input id="youtubeUrl" type="url" autocomplete="off">
+  </div>
+</section>
+
+<section id="calendario" data-seccion="calendario" class="oculto">
+  <h2>Calendario del año</h2>
+  <p class="ayuda">Cosas que se activan solas en días específicos de cada
+  año, sin que toques nada. El primer evento encendido que coincida con hoy
+  es el que manda. Revisa cada año las fechas del Día de las Madres y de los
+  Padres, porque cambian.</p>
   <div id="listaEventos"></div>
-  <button class="btn secundario" id="btnNuevoEvento" type="button">+ Añadir evento</button>
+  <button class="btn secundario btnAncho" id="btnNuevoEvento" type="button">+ Añadir evento</button>
   <div id="editorEvento"></div>
 </section>
 
-<section id="aviso">
-  <h2>📣 Aviso en la página</h2>
+<section id="aviso" data-seccion="aviso" class="oculto">
+  <h2>Aviso en la página</h2>
   <p class="ayuda">Una pastilla abajo en la página. Cada visitante puede
   cerrarla y no le vuelve a salir con el mismo texto. Si cambias el texto,
   vuelve a aparecer.</p>
-  <div class="interruptor"><span><b>Aviso activo</b>
-    <small>Apagado, no se muestra nada.</small></span>
-    <input type="checkbox" id="avisoActivo"></div>
-  <label for="avisoTexto">Texto del aviso</label>
-  <textarea id="avisoTexto" placeholder="Ejemplo: ¡Ya están las historias nuevas de hoy!"></textarea>
-  <div class="fila">
-    <div><label for="avisoDesde">Desde</label><input id="avisoDesde" type="date"></div>
-    <div><label for="avisoHasta">Hasta</label><input id="avisoHasta" type="date"></div>
+  <div class="tarjetaPanel">
+    <label class="interruptor"><span><b>Aviso visible en la página</b>
+      <small>Apagado, no se muestra nada.</small></span>
+      <input type="checkbox" id="avisoActivo"></label>
+    <label for="avisoTexto">Texto del aviso</label>
+    <textarea id="avisoTexto" placeholder="Ejemplo: ¡Ya están las historias nuevas de hoy!"></textarea>
+    <div class="fila">
+      <div><label for="avisoDesde">Desde</label><input id="avisoDesde" type="date"></div>
+      <div><label for="avisoHasta">Hasta</label><input id="avisoHasta" type="date"></div>
+    </div>
+    <p class="ayudaCampo">Sin fechas, el aviso se muestra mientras esté encendido.</p>
   </div>
-  <p class="ayuda" style="margin-top:10px">Sin fechas, el aviso se muestra
-  mientras esté activo.</p>
 </section>
 
-<section id="historias">
-  <h2>🎬 Historias</h2>
-  <p class="ayuda">Solo historias <b>completas</b>, gratis y sin monedas. Si no
-  está completa, no se trae.</p>
-  <label for="buscarHistoria">Buscar en el catálogo</label>
-  <input id="buscarHistoria" type="search" placeholder="Título, categoría o etiqueta…">
+<section id="historias" data-seccion="historias" class="oculto">
+  <h2>Historias</h2>
+  <p class="ayuda">Solo historias <b>completas</b>, gratis y sin monedas. Si
+  no está completa, no se trae.</p>
+  <div class="tarjetaPanel">
+    <h3 style="margin-top:0" id="tituloEditorHistoria">Añadir historia nueva</h3>
+    <label for="histUrl">1 · Enlace de YouTube</label>
+    <input id="histUrl" type="url" placeholder="Pega aquí el enlace del video completo">
+    <div class="botones">
+      <button class="btn secundario" id="btnTraerTitulo" type="button">Traer título y miniatura</button>
+    </div>
+    <img class="mini oculto" id="histMini" alt="Miniatura de la historia">
+    <label for="histTitulo">2 · Título</label>
+    <input id="histTitulo" type="text">
+    <label for="histResumen">Resumen</label>
+    <textarea id="histResumen" placeholder="De qué trata, sin contar el final…"></textarea>
+    <p class="ayudaCampo">Sin contar el final, para no arruinarla.</p>
+    <div class="fila">
+      <div><label for="histCategoria">3 · Categoría principal</label>
+        <select id="histCategoria"></select></div>
+      <div><label for="histEtiquetas">Otras etiquetas</label>
+        <input id="histEtiquetas" type="text" placeholder="madre, justicia, secreto"></div>
+    </div>
+    <label class="casilla"><input type="checkbox" id="histCompleta">
+      <span>Confirmo que es la <b>historia completa</b>, entera en este video.</span></label>
+    <label class="casilla"><input type="checkbox" id="histNueva" checked>
+      <span>Marcarla como nueva.</span></label>
+    <p class="estado" id="estadoHistoria"></p>
+    <div class="botones">
+      <button class="btn" id="btnGuardarHistoria" type="button">Guardar historia</button>
+      <button class="btn secundario oculto" id="btnCancelarHistoria" type="button">Cancelar edición</button>
+    </div>
+    <p class="ayudaCampo">Al guardarla queda en el panel; sale en la página
+    cuando toques Publicar abajo.</p>
+  </div>
+  <h3>Buscar en el catálogo</h3>
+  <input class="buscador" id="buscarHistoria" type="search"
+    placeholder="🔎 Título, categoría o etiqueta…">
   <div id="resultadosHistorias"></div>
-  <h2 style="margin-top:24px" id="tituloEditorHistoria">Añadir historia nueva</h2>
-  <label for="histUrl">Enlace de YouTube</label>
-  <input id="histUrl" type="url" placeholder="Pega aquí el enlace del video completo">
-  <div class="botones">
-    <button class="btn secundario" id="btnTraerTitulo" type="button">Traer título y miniatura</button>
-  </div>
-  <img class="mini oculto" id="histMini" alt="Miniatura de la historia">
-  <label for="histTitulo">Título</label>
-  <input id="histTitulo" type="text">
-  <label for="histResumen">Resumen</label>
-  <textarea id="histResumen" placeholder="De qué trata, sin contar el final…"></textarea>
-  <div class="fila">
-    <div><label for="histCategoria">Categoría principal</label>
-      <select id="histCategoria"></select></div>
-    <div><label for="histEtiquetas">Otras etiquetas</label>
-      <input id="histEtiquetas" type="text" placeholder="madre, justicia, secreto"></div>
-  </div>
-  <label class="casilla"><input type="checkbox" id="histCompleta">
-    <span>Confirmo que es la <b>historia completa</b>, entera en este video.</span></label>
-  <label class="casilla"><input type="checkbox" id="histNueva" checked>
-    <span>Marcarla como nueva.</span></label>
-  <p class="estado" id="estadoHistoria"></p>
-  <div class="botones">
-    <button class="btn" id="btnGuardarHistoria" type="button">Guardar historia</button>
-    <button class="btn secundario oculto" id="btnCancelarHistoria" type="button">Cancelar edición</button>
-  </div>
 </section>
 
-<section id="lecturas">
-  <h2>📖 Lecturas originales</h2>
-  <p class="ayuda">Los relatos de «Para leer». Edita título, categoría, minutos,
-  resumen y párrafos. Separa cada párrafo con una línea en blanco.</p>
+<section id="lecturas" data-seccion="lecturas" class="oculto">
+  <h2>Lecturas originales</h2>
+  <p class="ayuda">Los relatos de «Para leer». Edita título, categoría,
+  minutos, resumen y párrafos. Separa cada párrafo con una línea en blanco.</p>
   <div id="listaLecturas"></div>
-  <button class="btn secundario" id="btnNuevaLectura" type="button">+ Añadir lectura</button>
+  <button class="btn secundario btnAncho" id="btnNuevaLectura" type="button">+ Añadir lectura</button>
   <div id="editorLectura"></div>
 </section>
 
-<section id="publicar">
-  <h2>🚀 Guardar y publicar</h2>
-  <p class="ayuda">Publicar sube solo los archivos que cambiaste
-  (<b>config.json</b>, <b>historias.json</b> o <b>lecturas.json</b>) a tu repo
-  <b>felixvaldoria/historias</b>. La llave fina se crea en GitHub solo para ese
-  repo, con permiso de contenidos en lectura y escritura, y queda guardada
-  <b>solo en este teléfono</b>: nunca va en la página ni se la des a nadie.
-  Si pierdes el teléfono, revócala en GitHub y crea otra.</p>
-  <label for="llave">Llave fina de GitHub</label>
-  <input id="llave" type="password" autocomplete="off"
-    placeholder="Pega aquí tu llave fina">
-  <p class="estado" id="estadoLlave"></p>
-  <div class="botones">
-    <button class="btn secundario" id="btnGuardarLlave" type="button">Guardar llave en este teléfono</button>
-    <button class="btn peligro" id="btnBorrarLlave" type="button">Borrar llave del teléfono</button>
+<section id="publicar" data-seccion="publicar" class="oculto">
+  <h2>Publicar</h2>
+  <p class="ayuda">Publicar sube solo los archivos que cambiaste a tu repo
+  <b>felixvaldoria/historias</b> y en uno o dos minutos se ve en la página.
+  Tu llave queda guardada <b>solo en este teléfono</b>: nunca va en la página
+  ni se la des a nadie. Si pierdes el teléfono, revócala en GitHub y crea
+  otra.</p>
+  <div class="tarjetaPanel">
+    <h3 style="margin-top:0">Tu llave</h3>
+    <label for="llave">Llave fina de GitHub</label>
+    <input id="llave" type="password" autocomplete="off"
+      placeholder="Pega aquí tu llave fina">
+    <p class="estado" id="estadoLlave"></p>
+    <div class="botones">
+      <button class="btn secundario" id="btnGuardarLlave" type="button">Guardar llave en este teléfono</button>
+      <button class="btn peligro" id="btnBorrarLlave" type="button">Borrar llave del teléfono</button>
+    </div>
   </div>
-  <h2 style="margin-top:24px">Respaldo y modo sin llave</h2>
-  <p class="ayuda">Descarga los archivos cambiados para subirlos tú a GitHub, o
-  guarda un respaldo de la configuración.</p>
-  <div class="botones">
-    <button class="btn secundario" id="btnDescargar" type="button">Descargar archivos cambiados</button>
-    <button class="btn secundario" id="btnExportar" type="button">Exportar respaldo de configuración</button>
+  <div class="tarjetaPanel">
+    <h3 style="margin-top:0">Respaldo y modo sin llave</h3>
+    <p class="ayuda">Descarga los archivos cambiados para subirlos tú a
+    GitHub, o guarda un respaldo de la configuración.</p>
+    <div class="botones">
+      <button class="btn secundario" id="btnDescargar" type="button">Descargar archivos cambiados</button>
+      <button class="btn secundario" id="btnExportar" type="button">Exportar respaldo de configuración</button>
+    </div>
+    <label for="importar">Importar respaldo de configuración</label>
+    <input id="importar" type="file" accept="application/json,.json">
+    <p class="estado" id="estadoPublicar"></p>
   </div>
-  <label for="importar">Importar respaldo de configuración</label>
-  <input id="importar" type="file" accept="application/json,.json">
-  <p class="estado" id="estadoPublicar"></p>
 </section>
 
+<div id="avisoFlotante" role="status"></div>
 <div id="barraPublicar"><div class="dentro">
-  <div id="resumenCambios">Sin cambios.</div>
-  <button class="btn" id="btnPublicar" type="button" disabled>Publicar en GitHub</button>
+  <div id="resumenCambios">Todo publicado ✓</div>
+  <button class="btn" id="btnPublicar" type="button" disabled>Publicar</button>
 </div></div>
+<nav class="inferior" aria-label="Secciones del panel"><div class="dentro">
+  <button type="button" data-ir="inicio" class="activo"><span class="ico">🏠</span>Inicio</button>
+  <button type="button" data-ir="temporada"><span class="ico">🎄</span>Temporada</button>
+  <button type="button" data-ir="calendario"><span class="ico">🗓️</span>Calendario</button>
+  <button type="button" data-ir="aviso"><span class="ico">📣</span>Aviso</button>
+  <button type="button" data-ir="historias"><span class="ico">🎬</span>Historias</button>
+  <button type="button" data-ir="lecturas"><span class="ico">📖</span>Lecturas</button>
+  <button type="button" data-ir="publicar"><span class="puntoCambios"></span><span class="ico">🚀</span>Publicar</button>
+</div></nav>
 </div>
 <script>
 'use strict';
@@ -337,10 +518,16 @@ function archivosCambiados(){
 function refrescarBarra(){
   var c=archivosCambiados();
   var nombres={config:'configuración',historias:'historias',lecturas:'lecturas'};
-  $('resumenCambios').textContent=c.length
-    ?'Cambios sin publicar: '+c.map(function(k){return nombres[k];}).join(', ')+'.'
-    :'Sin cambios.';
+  var resumen=$('resumenCambios');
+  resumen.textContent=c.length
+    ?'Tienes cambios sin publicar: '
+      +c.map(function(k){return nombres[k];}).join(', ')+'.'
+    :'Todo publicado ✓';
+  resumen.className=c.length?'conCambios':'';
   $('btnPublicar').disabled=!c.length;
+  var tabPub=document.querySelector('nav.inferior [data-ir="publicar"]');
+  if(tabPub)tabPub.classList.toggle('conCambios',!!c.length);
+  if(typeof pintarInicio==='function')pintarInicio();
 }
 function opciones(lista,valor){
   var html='',visto=false;
@@ -429,15 +616,19 @@ function pintarEventos(){
   var lista=datos.config.calendario||[];
   $('listaEventos').innerHTML=lista.length?lista.map(function(e,i){
     var hoy=eventoHoy()===e;
-    return '<div class="tarjeta"><b>'+esc(e.nombre||'Sin nombre')
-      +(hoy?' · activo hoy':'')+'</b><div class="meta">'
-      +esc(e.desde)+' a '+esc(e.hasta)+' · tema '+esc(e.tema||'normal')
+    return '<div class="tarjeta"><b>'+esc(e.nombre||'Sin nombre')+'</b> '
+      +(hoy?'<span class="pastilla rosa">Activo hoy</span>':'')
+      +'<div class="meta">Del '+esc(fechaLegible(e.desde))+' al '
+      +esc(fechaLegible(e.hasta))+' · tema '
+      +esc((TEMAS.find(function(x){return x[0]===(e.tema||'normal');})
+        ||[e.tema,e.tema])[1])
       +' · '+(e.activo===false?'apagado':'encendido')
       +(e.mensaje?'<br>'+esc(e.mensaje):'')+'</div>'
       +'<div class="acciones"><button type="button" data-ev-editar="'+i
       +'">Editar</button><button type="button" class="borrar" data-ev-borrar="'
       +i+'">Borrar</button></div></div>';
-  }).join(''):'<p class="ayuda">No hay eventos todavía.</p>';
+  }).join(''):'<div class="vacio">No hay eventos todavía.<br>'
+    +'Añade el primero con el botón de abajo.</div>';
 }
 function editorEvento(e,indice){
   editandoEvento=indice;
@@ -448,6 +639,8 @@ function editorEvento(e,indice){
     +'<input id="evDesde" placeholder="12-24" value="'+esc(e.desde||'')+'"></div>'
     +'<div><label>Hasta (mes-día)</label>'
     +'<input id="evHasta" placeholder="12-26" value="'+esc(e.hasta||'')+'"></div></div>'
+    +'<p class="ayudaCampo">Mes y día con dos números: 12-24 es el 24 de '
+    +'diciembre. Puede cruzar el año, por ejemplo del 12-28 al 01-03.</p>'
     +'<label>Tema</label><select id="evTema">'+opciones(TEMAS,e.tema||'normal')
     +'</select>'
     +'<label>Mensaje / lema en esas fechas</label>'
@@ -456,8 +649,10 @@ function editorEvento(e,indice){
     +'<input id="evEtiqueta" value="'+esc(e.etiquetaDestacada||'')+'">'
     +'<label>Frase de Noya en esas fechas</label>'
     +'<textarea id="evFrase">'+esc(e.fraseMascota||'')+'</textarea>'
-    +'<label class="casilla"><input type="checkbox" id="evActivo"'
-    +(e.activo===false?'':' checked')+'><span>Evento encendido</span></label>'
+    +'<label class="interruptor"><span><b>Evento encendido</b>'
+    +'<small>Apagado, no se activa aunque llegue su fecha.</small></span>'
+    +'<input type="checkbox" id="evActivo"'
+    +(e.activo===false?'':' checked')+'></label>'
     +'<p class="estado" id="estadoEvento"></p>'
     +'<div class="botones"><button class="btn" id="btnGuardarEvento" type="button">'
     +'Guardar evento</button>'
@@ -645,7 +840,8 @@ function pintarLecturas(){
       +'<div class="acciones"><button type="button" data-l-editar="'+i
       +'">Editar</button><button type="button" class="borrar" data-l-borrar="'
       +i+'">Borrar</button></div></div>';
-  }).join('')||'<p class="ayuda">No hay lecturas.</p>';
+  }).join('')||'<div class="vacio">No hay lecturas todavía.<br>'
+    +'Añade la primera con el botón de abajo.</div>';
 }
 function editorLectura(l,indice){
   editandoLectura=indice;
@@ -844,11 +1040,13 @@ $('btnPublicar').addEventListener('click',function(){
     refrescarBarra();
     estado('estadoPublicar','Publicado: '+hechos.join(', ')
       +'. En uno o dos minutos se ve en la página.','bien');
+    avisoFlotante('✅ Publicado. En uno o dos minutos se ve en tu página.','bien');
   }).catch(function(e){
     refrescarBarra();
     estado('estadoPublicar',(hechos.length
       ?'Se publicó '+hechos.join(', ')+', pero falló el resto. ':'')
       +(e.message||'No se pudo publicar.'),'mal');
+    avisoFlotante('⚠️ '+(e.message||'No se pudo publicar.'),'mal');
   });
 });
 addEventListener('beforeunload',function(e){
@@ -873,9 +1071,8 @@ function cargarDatos(){
      originales[k]=canonico(datos[k]);});
    pintarTemporada();pintarEventos();limpiarEditorHistoria();
    pintarResultados();pintarLecturas();pintarEstadoLlave();refrescarBarra();
-   estado('estadoCarga','Listo. Catálogo de '
-     +datos.historias.historias.length+' historias y '
-     +datos.lecturas.lecturas.length+' lecturas.','bien');
+   estado('estadoCarga','');
+   pintarInicio();
  })
  .catch(function(){
    datosCargados=false;
@@ -932,6 +1129,90 @@ $('btnBloquear').addEventListener('click',function(){bloquearPanel();});
   if(guardada)intentarEntrar(guardada,true);
   else mostrarBloqueo('');
 })();
+</script>
+
+<script>
+'use strict';
+/* ---------- Interfaz: navegación por secciones e inicio ---------- */
+var MESES=['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'];
+function fechaLegible(md){
+  var m=/^(\d{2})-(\d{2})$/.exec(md||'');
+  if(!m)return md||'';
+  return parseInt(m[2],10)+' '+MESES[parseInt(m[1],10)-1];
+}
+function mostrarSeccion(nombre,foco){
+  document.querySelectorAll('#panel section[data-seccion]').forEach(function(sec){
+    sec.classList.toggle('oculto',sec.dataset.seccion!==nombre);
+  });
+  document.querySelectorAll('nav.inferior button').forEach(function(b){
+    b.classList.toggle('activo',b.dataset.ir===nombre);
+  });
+  window.scrollTo({top:0,behavior:'smooth'});
+  if(foco){var el=$(foco);if(el)setTimeout(function(){el.focus();},350);}
+}
+document.querySelectorAll('[data-ir]').forEach(function(b){
+  b.addEventListener('click',function(){
+    mostrarSeccion(b.dataset.ir,b.dataset.foco||'');
+  });
+});
+var temporizadorAviso=null;
+function avisoFlotante(texto,clase){
+  var a=$('avisoFlotante');
+  a.textContent=texto;a.className='visible '+(clase||'');
+  clearTimeout(temporizadorAviso);
+  temporizadorAviso=setTimeout(function(){a.className='';},6000);
+}
+function pintarInicio(){
+  if(!datos.config)return;
+  var ev=eventoHoy(),t=datos.config.temporada||{},
+      m=datos.config.mascota||{},a=datos.config.aviso||{};
+  var tema=(ev&&ev.tema)||t.tema||'normal';
+  var nombreTema=(TEMAS.find(function(x){return x[0]===tema;})||[tema,tema])[1];
+  var noya=m.visible!==false;
+  var efectos=tema==='navidad'&&t.efectosNavidad!==false;
+  $('prevEtiqueta').textContent=(ev&&ev.etiquetaDestacada)
+    ||t.etiquetaDestacada||'';
+  $('prevLema').textContent=(ev&&ev.mensaje)||t.lema||'';
+  $('prevTema').textContent='Tema de hoy: '+nombreTema
+    +(ev?' (por el evento «'+ev.nombre+'», del '+fechaLegible(ev.desde)
+      +' al '+fechaLegible(ev.hasta)+')':'')
+    +' · Efectos navideños: '+(efectos?'encendidos':'apagados')
+    +' · Noya: '+(noya?'visible':'oculta');
+  $('prevNoya').textContent=noya?'🧚':'';
+  var prevAviso=$('prevAviso');
+  if(a.activo&&a.texto){prevAviso.textContent='📣 '+a.texto;
+    prevAviso.classList.remove('oculto');}
+  else prevAviso.classList.add('oculto');
+  $('iniToggleNoya').checked=noya;
+  $('iniToggleEfectos').checked=t.efectosNavidad!==false;
+  var avisoEstado=$('iniAvisoEstado');
+  avisoEstado.textContent=(a.activo&&a.texto)?'Visible':'Apagado';
+  avisoEstado.className='pastilla'+((a.activo&&a.texto)?'':' apagada');
+  if(datos.historias)$('iniTotalHistorias').textContent=
+    datos.historias.historias.length;
+  if(datos.lecturas)$('iniTotalLecturas').textContent=
+    datos.lecturas.lecturas.length;
+  var c=archivosCambiados();
+  var iniCambios=$('iniCambios');
+  iniCambios.textContent=c.length?c.length+(c.length===1?' archivo':' archivos')
+    :'Ninguno ✓';
+  iniCambios.className='pastilla'+(c.length?' rosa':'');
+}
+/* Los interruptores rápidos mueven los de Temporada, que son los que
+   guardan de verdad: una sola lógica, dos sitios para tocar. */
+[['iniToggleNoya','mascotaVisible'],['iniToggleEfectos','efectosNavidad']]
+.forEach(function(par){
+  $(par[0]).addEventListener('change',function(){
+    var principal=$(par[1]);
+    principal.checked=$(par[0]).checked;
+    principal.dispatchEvent(new Event('change',{bubbles:true}));
+    avisoFlotante(par[0]==='iniToggleNoya'
+      ?(principal.checked?'🧚 Noya visible. Toca Publicar para que salga.'
+        :'Noya oculta. Toca Publicar para que salga.')
+      :(principal.checked?'🎄 Efectos encendidos. Toca Publicar para que salga.'
+        :'Efectos apagados. Toca Publicar para que salga.'));
+  });
+});
 </script>
 </body>
 </html>
