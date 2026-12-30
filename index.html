@@ -1606,6 +1606,79 @@ body.claro .lectorCuerpo p{color:#26221c}
 .lectorCuerpo p.leyendo{background:rgba(255,46,99,.16);border-radius:10px;padding:6px 10px;margin-left:-10px;margin-right:-10px}
 .finLeer{text-align:center;color:#ff8fa5;font-weight:800;margin:28px 0 6px}
 .avisoVoz{text-align:center;color:#aaa;font-size:13px;line-height:1.5}
+
+/* ===== Pulido profesional 2026-12-29 (patrones del género vertical:
+   escenario oscuro, pestañas con subrayado, pósters protagonistas,
+   títulos a 2 líneas en peso medio, metadatos discretos, aire) ===== */
+body{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;letter-spacing:-.01em}
+.barra{padding:calc(6px + env(safe-area-inset-top)) 16px 0;
+  background:linear-gradient(180deg,rgba(0,0,0,.62),rgba(0,0,0,.28) 62%,rgba(0,0,0,0))}
+.barra .fila1{justify-content:flex-start;align-items:center;min-height:48px}
+.pestanas{gap:24px;align-items:center;overflow-x:auto;scrollbar-width:none;
+  -webkit-overflow-scrolling:touch;max-width:calc(100% - 54px);padding-right:6px;
+  mask-image:linear-gradient(90deg,#000 92%,transparent);
+  -webkit-mask-image:linear-gradient(90deg,#000 92%,transparent)}
+.pestanas::-webkit-scrollbar{display:none}
+.pestanas button{flex:0 0 auto;font-size:15.5px;font-weight:600;
+  color:rgba(255,255,255,.66);padding:12px 1px 13px;letter-spacing:.01em}
+.pestanas button.activa{font-weight:750}
+.pestanas button.activa::after{left:1px;right:1px;bottom:6px;height:3px}
+.barra .iconosCabecera{top:50%;transform:translateY(-50%)}
+#panelBuscar .hoja,#panelLeer .hoja{
+  padding-top:calc(72px + env(safe-area-inset-top))}
+#panelBuscar .hoja{padding-left:20px;padding-right:20px}
+#panelLeer .hoja{padding-left:20px;padding-right:20px;padding-bottom:calc(44px + env(safe-area-inset-bottom))}
+.leerCab h2{font-size:26px;font-weight:800;letter-spacing:-.02em;margin:10px 0 8px}
+.leerCab .subLeer{color:rgba(255,255,255,.62);font-size:14px;font-weight:400;
+  line-height:1.55;margin:0 0 20px;max-width:56ch}
+body.claro .leerCab .subLeer{color:rgba(0,0,0,.58)}
+.chipsLeer{gap:8px;padding:2px 0 18px;margin:0 -20px;padding-left:20px;padding-right:20px;
+  scroll-padding-left:20px}
+.chipsLeer button{padding:8px 15px;font-size:13.5px;font-weight:600;
+  background:#1c1c1e;border-color:rgba(255,255,255,.10);color:rgba(255,255,255,.82);
+  transition:background .18s ease,color .18s ease,border-color .18s ease}
+.chipsLeer button.activo{font-weight:700;box-shadow:0 6px 18px rgba(255,46,99,.30)}
+.rejillaLeer{gap:20px 14px}
+.tarjetaLeer{border-radius:14px;background:#141416;
+  box-shadow:0 10px 28px rgba(0,0,0,.38),inset 0 0 0 1px rgba(255,255,255,.06);
+  transition:transform .18s ease,box-shadow .18s ease}
+.tarjetaLeer:hover{transform:translateY(-3px);
+  box-shadow:0 16px 36px rgba(0,0,0,.48),inset 0 0 0 1px rgba(255,255,255,.12)}
+.tarjetaLeer .tlTexto{padding:11px 12px 13px}
+.tarjetaLeer .tlCat{font-size:10.5px;font-weight:750;letter-spacing:.08em}
+.tarjetaLeer .tlTitulo{font-size:14.5px;font-weight:600;line-height:1.38;margin:5px 0 6px;
+  display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.tarjetaLeer .tlMeta{color:rgba(255,255,255,.48);font-size:12px;font-weight:500}
+body.claro .tarjetaLeer .tlMeta{color:rgba(0,0,0,.48)}
+.tituloSeccion{font-size:17px;font-weight:750;letter-spacing:-.01em;margin:30px 2px 12px}
+.tarjetasCat{gap:14px;margin-top:20px}
+.tarjetaCat{border-radius:14px;box-shadow:0 10px 28px rgba(0,0,0,.38);
+  transition:transform .18s ease,box-shadow .18s ease}
+.tarjetaCat .tcTexto{padding:30px 14px 13px}
+.tarjetaCat .tcNombre{font-size:19px;font-weight:750;letter-spacing:-.01em}
+.tarjetaCat .tcSub{font-size:12.5px;color:rgba(255,255,255,.72);margin-top:3px}
+#panelBuscar input[type=search]{padding:14px 19px;font-size:15.5px;background:#1c1c1e;
+  border:1px solid rgba(255,255,255,.08)}
+.chipsLista{gap:8px;margin-top:18px}
+.chipsLista button{padding:10px 6px;font-size:13px;font-weight:600;background:#1c1c1e}
+#conteoCuadricula{color:rgba(255,255,255,.5);font-size:12.5px;margin:16px 2px 10px}
+#cuadricula{gap:10px}
+.cuadrito{border-radius:12px;box-shadow:0 8px 22px rgba(0,0,0,.34)}
+.cuadrito .tituloC{font-size:10.5px;font-weight:550;line-height:1.3;padding:20px 7px 7px}
+.barraInferior{padding-top:10px;background:rgba(11,11,13,.94);
+  backdrop-filter:blur(16px) saturate(150%);-webkit-backdrop-filter:blur(16px) saturate(150%)}
+.barraInferior button{font-size:11.5px;gap:4px}
+@media (min-width:700px){
+  .rejillaLeer{gap:26px 18px}
+  .tarjetaLeer .tlTitulo{font-size:15px}
+  .leerCab h2{font-size:30px}
+}
+@media (max-width:380px){
+  .pestanas{gap:19px}
+  .pestanas button{font-size:15px}
+  #panelBuscar .hoja,#panelLeer .hoja{padding-left:16px;padding-right:16px}
+  .chipsLeer{margin:0 -16px;padding-left:16px;padding-right:16px}
+}
 </style>
 </head>
 <body>
