@@ -1,4 +1,4 @@
-/* Noya, mascota viva de NovelaYa. SVG/CSS/JS ligero, sin librerías.
+/* Noya, mariposa monarca viva de NovelaYa. SVG/CSS/JS ligero, sin librerías.
    Toque navideño: clase noya-navidad; retirarla quita gorrito y brillo festivo. */
 (function(){
 'use strict';
@@ -22,37 +22,33 @@ var TONOS={
   anime:['#06b6d4','#f9a8d4'],donghua:['#059669','#fde68a'],
   munequitos:['#f97316','#fde047'],eroticas:['#be123c','#fb7185']
 };
-var svg='<svg viewBox="0 0 120 120" role="img" aria-label="Noya, mariposa de NovelaYa">'
-+'<defs><linearGradient id="noyaBrillo" x1="0" y1="0" x2="1" y2="1">'
-+'<stop offset="0" stop-color="#fff" stop-opacity=".85"/>'
-+'<stop offset=".45" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>'
-+'<g class="alaIzq"><path class="alaA" d="M59 55C35 18 8 15 8 38c0 18 24 25 50 25Z"/>'
-+'<path class="alaB" opacity=".88" d="M58 64C34 62 15 70 20 88c5 17 28 10 39-15Z"/>'
-+'<path d="M52 55C39 39 25 31 14 34M52 61C38 56 25 55 14 60M53 69c-12 3-21 9-24 17" '
-+'fill="none" stroke="rgba(255,255,255,.72)" stroke-width="2.4" stroke-linecap="round"/>'
-+'<path d="M59 55C35 18 8 15 8 38c0 18 24 25 50 25Z" fill="url(#noyaBrillo)"/></g>'
-+'<g class="alaDer"><path class="alaA" d="M61 55c24-37 51-40 51-17 0 18-24 25-50 25Z"/>'
-+'<path class="alaB" opacity=".88" d="M62 64c24-2 43 6 38 24-5 17-28 10-39-15Z"/>'
-+'<path d="M68 55c13-16 27-24 38-21M68 61c14-5 27-6 38-1M67 69c12 3 21 9 24 17" '
-+'fill="none" stroke="rgba(255,255,255,.72)" stroke-width="2.4" stroke-linecap="round"/>'
-+'<path d="M61 55c24-37 51-40 51-17 0 18-24 25-50 25Z" fill="url(#noyaBrillo)"/></g>'
-+'<path d="M55 35C48 22 39 16 31 17M65 35c7-13 16-19 24-18" fill="none" '
-+'stroke="#5b2333" stroke-width="3" stroke-linecap="round"/>'
-+'<circle cx="30" cy="17" r="4" fill="#ffd166"/><circle cx="90" cy="17" r="4" fill="#ffd166"/>'
-+'<ellipse cx="60" cy="69" rx="11" ry="25" fill="#5b2333"/>'
-+'<circle cx="60" cy="43" r="17" fill="#ffe4e6"/>'
-+'<g class="noyaGorrito"><path d="M45 34c4-16 18-24 31-18-8 3-12 8-13 15Z" fill="#d90429"/>'
-+'<rect x="43" y="31" width="35" height="8" rx="4" fill="#fff"/>'
-+'<circle cx="78" cy="15" r="6" fill="#fff"/></g>'
-+'<circle cx="54" cy="43" r="2.7" fill="#2b1020"/><circle cx="66" cy="43" r="2.7" fill="#2b1020"/>'
-+'<circle cx="55" cy="42" r=".9" fill="#fff"/><circle cx="67" cy="42" r=".9" fill="#fff"/>'
-+'<path d="M54 50c3 3 9 3 12 0" fill="none" stroke="#9d174d" stroke-width="2.6" stroke-linecap="round"/>'
-+'<circle cx="48" cy="49" r="3.4" fill="#fda4af" opacity=".8"/>'
-+'<circle cx="72" cy="49" r="3.4" fill="#fda4af" opacity=".8"/>'
-+'<path class="brillo" d="M18 96l2 5 5 2-5 2-2 5-2-5-5-2 5-2Z"/>'
-+'<path class="brillo brillo2" d="M101 94l1.6 4 4 1.6-4 1.6-1.6 4-1.6-4-4-1.6 4-1.6Z"/>'
-+'<path class="brillo brillo3" d="M60 103l1.5 3.8 3.8 1.5-3.8 1.5-1.5 3.8-1.5-3.8-3.8-1.5 3.8-1.5Z"/>'
-+'</svg>';
+var svg='<svg viewBox="0 0 160 140" role="img" aria-label="Noya, mariposa monarca de NovelaYa"><defs><linearGradient id="noyaNaranja" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color'
++'="#ffb02e"/><stop offset=".48" stop-color="#f97316"/><stop offset="1" stop-color="#ea580c"/></linearGradient></defs><g class="alaIzq"><path d="M79 69 C54 63 28 70 21 89 C15 106 32 '
++'122 51 118 C68 114 78 95 80 78 Z" fill="#140d09"/><path d="M79 60 C60 24 31 5 14 16 C1 25 5 49 22 62 C39 75 63 73 79 68 Z" fill="#140d09"/><path d="M78 72 C57 68 36 74 30 89 C26 10'
++'1 37 111 50 108 C64 105 74 91 77 79 Z" fill="url(#noyaNaranja)"/><path d="M78 61 C61 31 37 16 22 24 C12 30 15 46 28 55 C42 66 63 65 78 64 Z" fill="url(#noyaNaranja)"/><path d="M14 '
++'16 C25 9 40 14 50 25 C38 27 25 34 17 45 C8 36 7 22 14 16 Z" fill="#140d09"/><path d="M77 62 Q55 17 22 25M77 62 Q55 32 17 40M77 62 Q55 46 25 54M77 62 Q55 54 42 62M77 76 Q55 76 31 82'
++'M77 76 Q55 92 33 98M77 76 Q55 102 48 108M77 76 Q55 95 63 101" fill="none" stroke="#1a1008" stroke-width="2.6" stroke-linecap="round"/><circle cx="13" cy="24" r="2.6" fill="#fff"/><'
++'circle cx="10" cy="36" r="2.8" fill="#fff"/><circle cx="14" cy="49" r="2.7" fill="#fff"/><circle cx="24" cy="59" r="2.5" fill="#fff"/><circle cx="38" cy="66" r="2.2" fill="#fff"/><'
++'circle cx="24" cy="80" r="2.5" fill="#fff"/><circle cx="22" cy="94" r="2.7" fill="#fff"/><circle cx="30" cy="108" r="2.6" fill="#fff"/><circle cx="44" cy="115" r="2.4" fill="#fff"/'
++'><circle cx="59" cy="110" r="2.1" fill="#fff"/></g><g class="alaDer"><path d="M81 69 C106 63 132 70 139 89 C145 106 128 122 109 118 C92 114 82 95 80 78 Z" fill="#140d09"/><path d="'
++'M81 60 C100 24 129 5 146 16 C159 25 155 49 138 62 C121 75 97 73 81 68 Z" fill="#140d09"/><path d="M82 72 C103 68 124 74 130 89 C134 101 123 111 110 108 C96 105 86 91 83 79 Z" fill='
++'"url(#noyaNaranja)"/><path d="M82 61 C99 31 123 16 138 24 C148 30 145 46 132 55 C118 66 97 65 82 64 Z" fill="url(#noyaNaranja)"/><path d="M146 16 C135 9 120 14 110 25 C122 27 135 3'
++'4 143 45 C152 36 153 22 146 16 Z" fill="#140d09"/><path d="M83 62 Q105 17 138 25M83 62 Q105 32 143 40M83 62 Q105 46 135 54M83 62 Q105 54 118 62M83 76 Q105 76 129 82M83 76 Q105 92 1'
++'27 98M83 76 Q105 102 112 108M83 76 Q105 95 97 101" fill="none" stroke="#1a1008" stroke-width="2.6" stroke-linecap="round"/><circle cx="147" cy="24" r="2.6" fill="#fff"/><circle cx='
++'"150" cy="36" r="2.8" fill="#fff"/><circle cx="146" cy="49" r="2.7" fill="#fff"/><circle cx="136" cy="59" r="2.5" fill="#fff"/><circle cx="122" cy="66" r="2.2" fill="#fff"/><circle'
++' cx="136" cy="80" r="2.5" fill="#fff"/><circle cx="138" cy="94" r="2.7" fill="#fff"/><circle cx="130" cy="108" r="2.6" fill="#fff"/><circle cx="116" cy="115" r="2.4" fill="#fff"/><'
++'circle cx="101" cy="110" r="2.1" fill="#fff"/></g><path d="M75 42C65 27 55 18 44 15M85 42c10-15 20-24 31-27" fill="none" stroke="#140d09" stroke-width="3" stroke-linecap="round"/><'
++'ellipse cx="42" cy="15" rx="5" ry="3.4" fill="#140d09" transform="rotate(-24 42 15)"/><ellipse cx="118" cy="15" rx="5" ry="3.4" fill="#140d09" transform="rotate(24 118 15)"/><ellip'
++'se cx="80" cy="86" rx="8" ry="34" fill="#17110d"/><path d="M73 76h14M72.5 88h15M74 100h12M76 111h8" stroke="#3a2a1c" stroke-width="2.4" stroke-linecap="round"/><circle cx="76" cy="'
++'70" r="1.5" fill="#fff"/><circle cx="84" cy="70" r="1.5" fill="#fff"/><circle cx="75" cy="83" r="1.4" fill="#fff"/><circle cx="85" cy="83" r="1.4" fill="#fff"/><circle cx="77" cy="'
++'96" r="1.3" fill="#fff"/><circle cx="83" cy="96" r="1.3" fill="#fff"/><ellipse cx="80" cy="61" rx="10" ry="15" fill="#21160f"/><circle cx="75" cy="55" r="1.6" fill="#fff"/><circle '
++'cx="85" cy="55" r="1.6" fill="#fff"/><circle cx="80" cy="45" r="13" fill="#17110d"/><circle cx="70" cy="39" r="1.5" fill="#fff"/><circle cx="90" cy="39" r="1.5" fill="#fff"/><circl'
++'e cx="75" cy="46" r="2.6" fill="#fff"/><circle cx="85" cy="46" r="2.6" fill="#fff"/><circle cx="75.6" cy="46.4" r="1.35" fill="#140d09"/><circle cx="85.6" cy="46.4" r="1.35" fill="'
++'#140d09"/><path d="M76 52c2.4 2.2 5.6 2.2 8 0" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/><circle cx="69" cy="51" r="2.6" fill="#fb923c" opacity=".55"/><cir'
++'cle cx="91" cy="51" r="2.6" fill="#fb923c" opacity=".55"/><g class="noyaGorrito"><path d="M68 37c2-13 14-20 26-15-7 2-11 7-12 13Z" fill="#d90429"/><rect x="66" y="34" width="29" he'
++'ight="7" rx="3.5" fill="#fff" transform="rotate(-4 80 37)"/><circle cx="96" cy="21" r="5.5" fill="#fff"/></g><path class="brillo" d="M18 122l1.8 4.5 4.5 1.8-4.5 1.8-1.8 4.5-1.8-4.5'
++'-4.5-1.8 4.5-1.8Z"/><path class="brillo brillo2" d="M142 120l1.5 3.8 3.8 1.5-3.8 1.5-1.5 3.8-1.5-3.8-3.8-1.5 3.8-1.5Z"/><path class="brillo brillo3" d="M80 128l1.4 3.5 3.5 1.4-3.5 '
++'1.4-1.4 3.5-1.4-3.5-3.5-1.4 3.5-1.4Z"/></svg>';
 var wrap=document.createElement('div');
 wrap.id='noya';wrap.className='noya-navidad';
 wrap.innerHTML='<div class="noyaBocadillo" id="noyaBocadillo" role="status" aria-live="polite"></div>'
@@ -94,8 +90,7 @@ function tonoDesdeTexto(texto){
   var claves=Object.keys(TONOS);
   for(var i=0;i<claves.length;i++){
     if(t.indexOf(claves[i])>-1){
-      wrap.style.setProperty('--noya-a',TONOS[claves[i]][0]);
-      wrap.style.setProperty('--noya-b',TONOS[claves[i]][1]);
+      wrap.style.setProperty('--noya-acento',TONOS[claves[i]][0]);
       return;
     }
   }
