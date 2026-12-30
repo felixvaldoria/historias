@@ -1,52 +1,63 @@
-/* Noya, hada monarca viva de NovelaYa. Solo catálogo: se posa sobre
-   carteles y recomienda con la mano. Oculta al ver/leer. */
-#noya{--noya-acento:#f59e0b;position:fixed;z-index:65;left:0;top:0;
-  width:118px;height:137px;pointer-events:none;opacity:0;
-  transform:translate(calc(100vw - 132px),calc(100dvh - 250px));
-  transition:transform .95s cubic-bezier(.25,.9,.3,1.08),opacity .3s ease;
-  will-change:transform}
+/* Noya, hada monarca viva de NovelaYa. Pegada a un lado, arrastrable
+   en vertical y con aleteo real por capas. No tapa el catálogo:
+   solo vive en el borde y su bocadillo se cierra solo. */
+#noya{position:fixed;z-index:65;top:42%;width:92px;height:118px;
+  pointer-events:none;opacity:0;transition:opacity .3s ease,left .45s cubic-bezier(.25,.9,.3,1.05),right .45s cubic-bezier(.25,.9,.3,1.05);
+  will-change:top}
+#noya.lado-der{right:2px;left:auto}
+#noya.lado-izq{left:2px;right:auto}
 #noya.visible{opacity:1}
-#noya .noyaBtn{pointer-events:auto;position:relative;width:118px;height:137px;
-  border:0;padding:0;background:transparent;cursor:pointer;
-  animation:noyaFlota 3.4s ease-in-out infinite}
-#noya .noyaBtn img{width:100%;height:100%;object-fit:contain;display:block;
-  filter:drop-shadow(0 14px 16px rgba(0,0,0,.45))
-         drop-shadow(0 0 14px rgba(245,158,11,.35));
+#noya.arrastrando{transition:opacity .3s ease}
+#noya .noyaBtn{pointer-events:auto;position:relative;width:92px;height:118px;
+  border:0;padding:0;background:transparent;cursor:grab;touch-action:none;
+  perspective:420px;animation:noyaFlota 3.2s ease-in-out infinite}
+#noya.arrastrando .noyaBtn{cursor:grabbing;animation-duration:.7s}
+#noya .noyaBtn img{position:absolute;inset:0;width:100%;height:100%;
+  object-fit:contain;display:block;pointer-events:none;
   -webkit-user-drag:none;user-select:none}
+#noya .noyaAlaIzq{transform-origin:44% 30%;
+  animation:noyaAleteoIzq .62s ease-in-out infinite alternate;
+  filter:drop-shadow(0 6px 8px rgba(0,0,0,.35))}
+#noya .noyaAlaDer{transform-origin:62% 30%;
+  animation:noyaAleteoDer .62s ease-in-out infinite alternate;
+  filter:drop-shadow(0 6px 8px rgba(0,0,0,.35))}
+#noya .noyaCuerpo{filter:drop-shadow(0 12px 14px rgba(0,0,0,.45))
+  drop-shadow(0 0 12px rgba(245,158,11,.30))}
+#noya.lado-izq .noyaBtn{transform:scaleX(-1)}
 #noya .noyaBtn:focus-visible{outline:3px solid #ffd166;outline-offset:2px;border-radius:24px}
-#noya .noyaBocadillo{pointer-events:auto;position:absolute;right:86px;bottom:78px;
-  width:max-content;max-width:min(238px,calc(100vw - 150px));
+#noya .noyaBocadillo{pointer-events:none;position:absolute;bottom:82px;
+  width:max-content;max-width:min(226px,calc(100vw - 118px));
   background:rgba(22,20,24,.94);color:#fff;
-  border:1px solid rgba(245,158,11,.55);
-  border-radius:16px 16px 4px 16px;padding:10px 12px;font-size:13px;
-  font-weight:600;line-height:1.38;box-shadow:0 16px 36px rgba(0,0,0,.45);
-  opacity:0;transform:translateY(6px) scale(.96);transform-origin:bottom right;
+  border:1px solid rgba(245,158,11,.55);padding:10px 12px;
+  font-size:13px;font-weight:600;line-height:1.42;
+  box-shadow:0 16px 36px rgba(0,0,0,.45);opacity:0;
   transition:opacity .22s ease,transform .22s ease;backdrop-filter:blur(6px)}
+#noya.lado-der .noyaBocadillo{right:78px;border-radius:16px 16px 4px 16px;
+  transform:translateY(6px) scale(.96);transform-origin:bottom right}
+#noya.lado-izq .noyaBocadillo{left:78px;border-radius:16px 16px 16px 4px;
+  transform:translateY(6px) scale(.96);transform-origin:bottom left}
 body.claro #noya .noyaBocadillo{background:rgba(255,255,255,.96);color:#17171a}
 #noya .noyaBocadillo.visible{opacity:1;transform:none}
 #noya .noyaBocadillo b{color:#ffb02e}
-#noya .noyaVer{display:inline-block;margin-top:7px;border:0;cursor:pointer;
-  background:linear-gradient(135deg,#ff2e63,#f59e0b);color:#fff;
-  font:inherit;font-size:12.5px;font-weight:800;padding:6px 12px;border-radius:999px}
-#noya .noyaOcultar{pointer-events:auto;position:absolute;top:2px;right:0;
-  width:23px;height:23px;border-radius:50%;border:1px solid rgba(255,255,255,.25);
+#noya .noyaOcultar{pointer-events:auto;position:absolute;top:0;right:0;
+  width:22px;height:22px;border-radius:50%;border:1px solid rgba(255,255,255,.25);
   background:rgba(18,18,21,.85);color:#fff;font-size:13px;line-height:1;cursor:pointer}
-#noya.aletea .noyaBtn{animation:noyaAleteo .6s ease-in-out}
+#noya.lado-izq .noyaOcultar{right:auto;left:0}
 #noya.oculta{display:none}
-#noyaMostrar{position:fixed;z-index:65;right:14px;
+#noyaMostrar{position:fixed;z-index:65;right:10px;
   bottom:calc(94px + env(safe-area-inset-bottom));width:38px;height:38px;
   border-radius:50%;border:1px solid rgba(255,209,102,.45);cursor:pointer;
   background:rgba(24,24,28,.9);color:#ffd166;font-size:19px;
   box-shadow:0 10px 24px rgba(0,0,0,.35)}
-@keyframes noyaFlota{0%,100%{transform:translateY(0) rotate(-1.2deg)}
-  50%{transform:translateY(-7px) rotate(1.2deg)}}
-@keyframes noyaAleteo{0%,100%{transform:translateY(0) scale(1)}
-  35%{transform:translateY(-14px) rotate(-6deg) scale(1.05)}
-  68%{transform:translateY(-5px) rotate(5deg)}}
-@media (max-width:380px){#noya{width:102px;height:118px}
-  #noya .noyaBtn{width:102px;height:118px}
-  #noya .noyaBocadillo{right:74px;bottom:66px}}
+@keyframes noyaFlota{0%,100%{margin-top:0}50%{margin-top:-7px}}
+@keyframes noyaAleteoIzq{from{transform:rotateY(6deg) rotateZ(1deg)}
+  to{transform:rotateY(52deg) rotateZ(-4deg) scaleX(.94)}}
+@keyframes noyaAleteoDer{from{transform:rotateY(-6deg) rotateZ(-1deg)}
+  to{transform:rotateY(-52deg) rotateZ(4deg) scaleX(.94)}}
+@media (max-width:380px){#noya{width:82px;height:105px}
+  #noya .noyaBtn{width:82px;height:105px}
+  #noya.lado-der .noyaBocadillo{right:68px;bottom:72px}
+  #noya.lado-izq .noyaBocadillo{left:68px;bottom:72px}}
 @media (prefers-reduced-motion:reduce){
-  #noya{transition:opacity .2s ease}
-  #noya .noyaBtn{animation:none!important}
+  #noya .noyaBtn,#noya .noyaAlaIzq,#noya .noyaAlaDer{animation:none!important}
 }
