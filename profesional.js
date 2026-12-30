@@ -117,11 +117,11 @@ function pintarPortada(){
   }catch(e){}
   var html='<div id="nyPaquete">'
     +'<div class="nyMarca"><span class="nyLogo" aria-hidden="true">N</span>'
-    +'<span><b>Novela<i>Ya</i></b><small>Historias completas · gratis · sin monedas</small></span></div>'
+    +'<span><b>Novela<i>Ya</i></b><small>🎄 Historias completas para esta Navidad</small></span></div>'
     +chips
     +'<button class="nyHero" data-ny-ficha="'+esc(h.id)+'" aria-label="Destacada: '+esc(h.titulo)+'">'
     +portada(h,true)
-    +'<span class="nyHeroTexto"><span class="nyHeroEtiqueta">⭐ DESTACADA DE HOY</span>'
+    +'<span class="nyHeroTexto"><span class="nyHeroEtiqueta">✦ DESTACADA DE NAVIDAD</span>'
     +'<span class="nyHeroTitulo">'+esc(h.titulo)+'</span>'
     +'<span class="nyHeroMeta">'+esc([NOMBRES[h.tags[0]]||h.tags[0],duracion(h),vistas(h)]
       .filter(Boolean).join(' · '))+'</span><br>'
