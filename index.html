@@ -3490,7 +3490,7 @@ function pintarRejilla(){
     var pr=prog[l.id]||{};
     var estado=pr.fin?' · ✓ Terminada':(pr.p>0.03?' · Seguir leyendo':'');
     return '<button class="tarjetaLeer" data-leer="'+l.id+'" aria-label="Leer: '+escL(l.titulo)+'">'
-      +'<img loading="lazy" decoding="async" src="portadas-mini/'+l.id+'.jpg" alt="">'
+      +'<img loading="lazy" decoding="async" src="portadas-lecturas/'+l.id+'.jpg" onerror="this.onerror=null;this.src=\'portadas-mini/'+l.id+'.jpg\'" alt="">'
       +'<span class="tlTexto"><span class="tlCat">'+NOMBRE_CAT[l.categoria]+'</span>'
       +'<span class="tlTitulo">'+escL(l.titulo)+'</span>'
       +'<span class="tlMeta">✓ Completa · '+l.minutos+' min · gratis'+estado+'</span></span></button>';
@@ -3551,7 +3551,7 @@ function abrirLectura(id){
   actualLeer=l;pararVoz();
   var letra=leerLS('ny_lectura_letra',19);
   var cuerpo=document.querySelector('#lectorCuerpo');
-  cuerpo.innerHTML='<img class="portadaLeer" src="portadas-reel/'+l.id+'.jpg" alt="">'
+  cuerpo.innerHTML='<img class="portadaLeer" src="portadas-lecturas/'+l.id+'.jpg" onerror="this.onerror=null;this.src=\'portadas-reel/'+l.id+'.jpg\'" alt="">'
     +'<h2>'+escL(l.titulo)+'</h2>'
     +'<div class="lectorMeta">'+NOMBRE_CAT[l.categoria]+' · ✓ Completa · '+l.minutos+' min · gratis · sin monedas</div>'
     +l.parrafos.map(function(p,i){return '<p data-parrafo="'+i+'" style="font-size:'+letra+'px">'+escL(p)+'</p>'}).join('')
