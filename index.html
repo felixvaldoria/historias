@@ -1679,6 +1679,56 @@ body.claro .tarjetaLeer .tlMeta{color:rgba(0,0,0,.48)}
   #panelBuscar .hoja,#panelLeer .hoja{padding-left:16px;padding-right:16px}
   .chipsLeer{margin:0 -16px;padding-left:16px;padding-right:16px}
 }
+
+/* ===== Lector profesional 2026-12-29 (patrones Wattpad/Kindle/
+   Apple Books/Webnovel: barra de una línea con iconos, título
+   truncado, progreso, cabecera editorial, serif con aire) ===== */
+.lector{background:#0e0e10}
+.lectorBarra{gap:6px;padding:calc(8px + env(safe-area-inset-top)) 12px 8px;
+  background:rgba(14,14,16,.92);border-bottom:1px solid rgba(255,255,255,.07);
+  backdrop-filter:blur(16px) saturate(150%);-webkit-backdrop-filter:blur(16px) saturate(150%)}
+body.claro .lectorBarra{background:rgba(251,247,239,.92);border-bottom-color:rgba(0,0,0,.07)}
+.lectorBarra .marcaLeer{flex:1 1 auto;min-width:0;margin-right:4px;white-space:nowrap;
+  overflow:hidden;text-overflow:ellipsis;font-size:14.5px;font-weight:650;
+  letter-spacing:.01em;color:rgba(255,255,255,.85)}
+body.claro .lectorBarra .marcaLeer{color:rgba(0,0,0,.78)}
+.lectorBarra button{flex:0 0 auto;width:40px;height:40px;padding:0;border-radius:50%;
+  display:inline-flex;align-items:center;justify-content:center;
+  background:rgba(255,255,255,.07);color:rgba(255,255,255,.92);font-size:14.5px;font-weight:650}
+body.claro .lectorBarra button{background:rgba(0,0,0,.06);color:#1c1c1e}
+.lectorBarra button svg{width:19px;height:19px}
+#cerrarLector{font-size:17px}
+#btnEscuchar{width:auto;padding:0 15px;border-radius:999px;background:#ff2e63;color:#fff;
+  font-size:13.5px;font-weight:700;box-shadow:0 6px 18px rgba(255,46,99,.32)}
+.lectorProgreso{height:3px;background:rgba(255,255,255,.08);flex:0 0 auto}
+body.claro .lectorProgreso{background:rgba(0,0,0,.08)}
+.lectorProgreso i{display:block;height:100%;width:0;background:#ff2e63;
+  border-radius:0 3px 3px 0;transition:width .15s ease-out}
+.lectorCuerpo{max-width:640px;padding:30px 26px calc(72px + env(safe-area-inset-bottom))}
+.lectorCuerpo img.portadaLeer{width:min(168px,52vw);border-radius:14px;margin:0 auto 22px;
+  box-shadow:0 18px 44px rgba(0,0,0,.55),inset 0 0 0 1px rgba(255,255,255,.08)}
+.lectorCuerpo h2{font-size:24px;font-weight:800;line-height:1.32;letter-spacing:-.015em;
+  margin:0 auto 10px;max-width:26ch}
+.lectorMeta{color:rgba(255,255,255,.5);font-size:12.5px;font-weight:550;
+  letter-spacing:.02em;margin-bottom:30px}
+body.claro .lectorMeta{color:rgba(0,0,0,.5)}
+.lectorMeta .lmCat{color:#ff8fa5;font-weight:750;text-transform:uppercase;
+  letter-spacing:.09em;font-size:11.5px}
+.lectorCuerpo p{font-family:Georgia,'Iowan Old Style','Times New Roman',serif;
+  line-height:1.72;letter-spacing:.008em;margin:0 0 1.25em;color:rgba(255,255,255,.92)}
+body.claro .lectorCuerpo p{color:#26221c}
+.lectorCuerpo p.leyendo{background:rgba(255,46,99,.14);border-radius:10px;
+  padding:6px 12px;margin-left:-12px;margin-right:-12px}
+.finLeer{font-family:Georgia,serif;font-size:15px;letter-spacing:.14em;
+  color:rgba(255,255,255,.45);margin:36px 0 10px}
+body.claro .finLeer{color:rgba(0,0,0,.45)}
+.avisoVoz{color:rgba(255,255,255,.42);font-size:12.5px;max-width:44ch;margin:0 auto}
+body.claro .avisoVoz{color:rgba(0,0,0,.45)}
+@media (max-width:380px){
+  .lectorCuerpo{padding-left:22px;padding-right:22px}
+  .lectorCuerpo h2{font-size:22px}
+  #btnEscuchar{padding:0 12px}
+}
 </style>
 </head>
 <body>
@@ -1762,12 +1812,13 @@ body.claro .tarjetaLeer .tlMeta{color:rgba(0,0,0,.48)}
 <div class="lector" id="lector" role="dialog" aria-label="Lector de historia">
   <div class="lectorBarra">
     <button id="cerrarLector" aria-label="Volver a Para leer">←</button>
-    <span class="marcaLeer">NovelaYa · Para leer</span>
+    <span class="marcaLeer" id="tituloLectorBarra">Para leer</span>
     <button id="letraMenos" aria-label="Letra más pequeña">A−</button>
     <button id="letraMas" aria-label="Letra más grande">A+</button>
-    <button id="compartirLeer" aria-label="Compartir esta lectura">Compartir</button>
+    <button id="compartirLeer" aria-label="Compartir esta lectura"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V4"/><path d="m7 8 5-5 5 5"/><path d="M5 13v6a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-6"/></svg></button>
     <button id="btnEscuchar" aria-label="Escuchar la historia en voz alta">▶ Escuchar</button>
   </div>
+  <div class="lectorProgreso" aria-hidden="true"><i id="lectorProgresoFill"></i></div>
   <div class="lectorScroll" id="lectorScroll"><div class="lectorCuerpo" id="lectorCuerpo"></div></div>
 </div>
 
@@ -3622,17 +3673,19 @@ function abrirLectura(id){
     var m=document.querySelector('meta[name="robots"]');if(m)m.setAttribute('content','noindex,nofollow');
   }
   actualLeer=l;pararVoz();
-  var letra=leerLS('ny_lectura_letra',19);
+  document.querySelector('#tituloLectorBarra').textContent=l.titulo;
+  var letra=Math.min(24,Math.max(15,leerLS('ny_lectura_letra',18)));
   var cuerpo=document.querySelector('#lectorCuerpo');
   cuerpo.innerHTML='<img class="portadaLeer" src="portadas-lecturas/'+l.id+'.jpg" onerror="this.onerror=null;this.src=\'portadas-reel/'+l.id+'.jpg\'" alt="">'
     +'<h2>'+escL(l.titulo)+'</h2>'
-    +'<div class="lectorMeta">'+NOMBRE_CAT[l.categoria]+' · ✓ Completa · '+l.minutos+' min · gratis · sin monedas</div>'
+    +'<div class="lectorMeta"><span class="lmCat">'+NOMBRE_CAT[l.categoria]+'</span> · ✓ Completa · '+l.minutos+' min · gratis · sin monedas</div>'
     +l.parrafos.map(function(p,i){return '<p data-parrafo="'+i+'" style="font-size:'+letra+'px">'+escL(p)+'</p>'}).join('')
     +'<div class="finLeer">— Fin —</div>'
     +'<p class="avisoVoz">Historia original de NovelaYa. Toca ▶ Escuchar para oírla con la voz de tu teléfono, sin gastar datos.</p>';
   document.querySelector('#lector').classList.add('abierto');
   var sc=document.querySelector('#lectorScroll');
   var prog=progresoLeer()[l.id]||{};
+  document.querySelector('#lectorProgresoFill').style.width=((prog.fin?0:(prog.p||0))*100)+'%';
   requestAnimationFrame(function(){
     sc.scrollTop=prog.fin?0:(prog.p||0)*Math.max(1,sc.scrollHeight-sc.clientHeight);
   });
@@ -3671,7 +3724,7 @@ document.querySelector('#cerrarLector').addEventListener('click',function(){
 });
 document.querySelector('#btnEscuchar').addEventListener('click',alternarVoz);
 function cambiarLetra(d){
-  var letra=Math.min(26,Math.max(16,leerLS('ny_lectura_letra',19)+d));
+  var letra=Math.min(24,Math.max(15,leerLS('ny_lectura_letra',18)+d));
   try{localStorage.setItem('ny_lectura_letra',JSON.stringify(letra))}catch(e){}
   document.querySelectorAll('#lectorCuerpo p[data-parrafo]').forEach(function(p){p.style.fontSize=letra+'px'});
 }
@@ -3690,6 +3743,8 @@ var guardandoLeer=null;
 document.querySelector('#lectorScroll').addEventListener('scroll',function(){
   if(!actualLeer)return;
   var sc=this;
+  var maxP=Math.max(1,sc.scrollHeight-sc.clientHeight);
+  document.querySelector('#lectorProgresoFill').style.width=(Math.min(1,Math.max(0,sc.scrollTop/maxP))*100)+'%';
   clearTimeout(guardandoLeer);
   guardandoLeer=setTimeout(function(){
     var max=Math.max(1,sc.scrollHeight-sc.clientHeight);
