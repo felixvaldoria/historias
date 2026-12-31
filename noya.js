@@ -331,7 +331,7 @@ if(window.NY_CONFIG_LISTO){
     }
     if(!id){vozTelefono();return;}
     boton.textContent='⏳ Cargando voz…';
-    fetch('audios-lecturas/'+id+'.mp3?v=morada34')
+    fetch('audios-lecturas/'+id+'.mp3?v=morada35')
     .then(function(r){if(!r.ok)throw new Error('sin audio');return r.text();})
     .then(function(t){
       var bin=atob(t.trim()),bytes=new Uint8Array(bin.length);
