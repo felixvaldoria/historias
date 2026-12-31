@@ -20,7 +20,7 @@
    Si hay que vaciar copias viejas de página, sube su versión; la de
    portadas se conserva y migra desde las cachés de fotos anteriores. */
 const CACHE_PORTADAS = 'novelaya-portadas-v1';
-const CACHE_PAGINA = 'novelaya-pagina-v4';
+const CACHE_PAGINA = 'novelaya-pagina-v5';
 const MAX_PORTADAS = 500;
 
 self.addEventListener('install', () => {
@@ -85,7 +85,7 @@ async function portadaDesdeCache(event, request) {
    termina de actualizar la caché para la próxima entrada. */
 async function frescoConLimite(request, url, limiteMs) {
   const cache = await caches.open(CACHE_PAGINA);
-  const clave = url.pathname; // sin ?v= ni ?ver=: el respaldo sirve igual
+  const clave = url.pathname + url.search; // ?v= manda: versión nueva, copia nueva
   const guardada = await cache.match(clave);
   const red = fetch(request.url, { credentials: 'same-origin' })
     .then(respuesta => {
