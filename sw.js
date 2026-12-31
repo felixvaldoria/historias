@@ -2,8 +2,13 @@
    Felix (2026-12-30): en Cuba la página se quedaba a mitad de cargar.
 
    Reglas:
-   - Fotos ya vistas: salen de la caché al instante, sin gastar datos.
-     Solo se guardan las que el usuario ya vio.
+   - Portadas: caché propia y estable (novelaya-portadas-v1), que NO se
+     borra al subir la versión del código. Cache-first: si la portada
+     está guardada en el dispositivo se pinta al instante sin tocar la
+     red; si no, se descarga una vez y queda guardada. Tope de 500
+     entradas con poda de las menos recientes (cada acierto renueva su
+     posición). La página precarga en tiempo libre un máximo de 72
+     portadas mini probables (24 en 3G, ninguna con ahorro de datos).
    - Página y catálogo: se intenta la red, pero con límite de espera.
      Si la red tarda más que el límite y hay copia guardada, se pinta
      con la copia y la red sigue actualizando la caché en segundo
@@ -12,10 +17,11 @@
    - CSS/JS propios: copia inmediata + actualización en segundo plano.
    - YouTube, Supabase y el contador: no se tocan, pasan directos.
 
-   Si hay que vaciar copias viejas, sube el número de versión. */
-const CACHE_FOTOS = 'novelaya-fotos-v3';
+   Si hay que vaciar copias viejas de página, sube su versión; la de
+   portadas se conserva y migra desde las cachés de fotos anteriores. */
+const CACHE_PORTADAS = 'novelaya-portadas-v1';
 const CACHE_PAGINA = 'novelaya-pagina-v3';
-const MAX_FOTOS = 700;
+const MAX_PORTADAS = 500;
 
 self.addEventListener('install', () => {
   self.skipWaiting();
@@ -24,8 +30,23 @@ self.addEventListener('install', () => {
 self.addEventListener('activate', (e) => {
   e.waitUntil((async () => {
     const nombres = await caches.keys();
+    /* Migrar portadas ya guardadas en cachés de fotos anteriores para
+       no perderlas ni volver a bajarlas. */
+    const destino = await caches.open(CACHE_PORTADAS);
+    for (const nombre of nombres.filter(n => n.startsWith('novelaya-fotos-'))) {
+      try {
+        const vieja = await caches.open(nombre);
+        for (const clave of await vieja.keys()) {
+          if (!(await destino.match(clave))) {
+            const respuesta = await vieja.match(clave);
+            if (respuesta) await destino.put(clave, respuesta);
+          }
+        }
+      } catch (err) { /* si una caché vieja falla, se sigue */ }
+    }
+    await recortarPortadas(destino);
     await Promise.all(nombres
-      .filter(n => n.startsWith('novelaya-') && n !== CACHE_FOTOS && n !== CACHE_PAGINA)
+      .filter(n => n.startsWith('novelaya-') && n !== CACHE_PORTADAS && n !== CACHE_PAGINA)
       .map(n => caches.delete(n)));
     await self.clients.claim();
   })());
@@ -34,19 +55,28 @@ self.addEventListener('activate', (e) => {
 const ES_FOTO = /\/(portadas-mini|portadas-reel|portadas-lecturas)\/[^/]+\.(jpe?g|png|webp)$/i;
 const ES_ASSET_PROPIO = /\/(profesional|noya|config)\.(css|js)$|\/(noya-[^/]+|compartir)\.(webp|jpe?g|png)$/i;
 
-async function recortarFotos(cache) {
+/* Poda LRU: cache.keys() va de más vieja a más reciente porque cada
+   acierto re-inserta su entrada al final (ver portadaDesdeCache). */
+async function recortarPortadas(cache) {
   const claves = await cache.keys();
-  if (claves.length <= MAX_FOTOS) return;
-  await Promise.all(claves.slice(0, claves.length - MAX_FOTOS).map(k => cache.delete(k)));
+  if (claves.length <= MAX_PORTADAS) return;
+  await Promise.all(claves.slice(0, claves.length - MAX_PORTADAS).map(k => cache.delete(k)));
 }
 
-async function fotoDesdeCache(request) {
-  const cache = await caches.open(CACHE_FOTOS);
+/* Cache-first: guardada = pinta al instante, cero red. Nueva = se
+   baja una vez y queda guardada para la próxima visita. */
+async function portadaDesdeCache(event, request) {
+  const cache = await caches.open(CACHE_PORTADAS);
   const guardada = await cache.match(request);
-  if (guardada) return guardada;
+  if (guardada) {
+    /* Renovar recencia sin frenar el pintado. */
+    event.waitUntil(cache.put(request, guardada.clone()).catch(() => {}));
+    return guardada;
+  }
   const respuesta = await fetch(request);
   if (respuesta.ok) {
-    cache.put(request, respuesta.clone()).then(() => recortarFotos(cache)).catch(() => {});
+    event.waitUntil(cache.put(request, respuesta.clone())
+      .then(() => recortarPortadas(cache)).catch(() => {}));
   }
   return respuesta;
 }
@@ -93,7 +123,7 @@ self.addEventListener('fetch', (e) => {
   if (url.origin !== self.location.origin) return;
 
   if (ES_FOTO.test(url.pathname)) {
-    e.respondWith(fotoDesdeCache(request));
+    e.respondWith(portadaDesdeCache(e, request));
     return;
   }
   const esNavegacion = request.mode === 'navigate'

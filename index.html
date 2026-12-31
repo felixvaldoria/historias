@@ -3580,6 +3580,52 @@ function revisarPedidos(){
   }
 }
 
+/* Precarga prudente de portadas mini en tiempo libre: solo las que el
+   usuario probablemente verá pronto (primeras del feed + nuevas), con
+   tope fijo. Quedan en la caché del service worker y la próxima visita
+   pintan al instante sin gastar datos. Con ahorro de datos o red muy
+   lenta no se precarga nada: en Cuba los megas cuestan. */
+let precargaPortadasHecha=false;
+function precargarPortadas(){
+  if(precargaPortadasHecha||!historias.length)return;
+  precargaPortadasHecha=true;
+  const conexion=navigator.connection||{};
+  if(conexion.saveData)return;
+  const tipo=conexion.effectiveType||'';
+  if(tipo==='slow-2g'||tipo==='2g')return;
+  const tope=tipo==='3g'?24:72;
+  const vistos=new Set(),ids=[];
+  const agregar=h=>{
+    if(!h||!h.id||vistos.has(h.id)||h.adulto||(h.tags||[])[0]==='eroticas')return;
+    vistos.add(h.id);ids.push(h.id);
+  };
+  historias.filter(h=>h.nueva).slice(0,24).forEach(agregar);
+  listaRender.slice(0,72).forEach(agregar);
+  const urls=ids.slice(0,tope).map(id=>'portadas-mini/'+id+'.jpg');
+  const bajar=async()=>{
+    let cache=null;
+    try{cache=(typeof caches!=='undefined')?await caches.open('novelaya-portadas-v1'):null;}catch(e){}
+    let i=0;
+    const obrero=async()=>{
+      while(i<urls.length){
+        const url=urls[i++];
+        try{
+          if(cache&&await cache.match(url))continue; // ya guardada: cero red
+          await fetch(url,{priority:'low',credentials:'same-origin'});
+        }catch(e){/* sin red: se intentará al verla */}
+      }
+    };
+    await Promise.all([obrero(),obrero()]); // 2 a la vez, sin competir
+  };
+  const arrancar=()=>enTiempoLibre(()=>{bajar().catch(()=>{});},6000);
+  if('serviceWorker' in navigator){
+    /* Esperar a que el SW controle para que la precarga quede en su
+       caché; si tarda, se arranca igual y ayuda la caché HTTP. */
+    Promise.race([navigator.serviceWorker.ready,
+      new Promise(r=>setTimeout(r,8000))]).then(arrancar).catch(arrancar);
+  }else arrancar();
+}
+
 function cargarCatalogo(){
 fetchConTiempo('historias.json',{},20000).then(r=>{if(!r.ok)throw new Error('catalogo');return r.json();}).then(d=>{
   if(!d||!Array.isArray(d.historias)||!d.historias.length)throw new Error('catalogo');
@@ -3626,6 +3672,7 @@ fetchConTiempo('historias.json',{},20000).then(r=>{if(!r.ok)throw new Error('cat
      el feed arranca arriba, sin scrollIntoView que descuadre la página */
   $('#feed').scrollTop=0;
   try{document.dispatchEvent(new CustomEvent('ny-catalogo'));}catch(e){}
+  precargarPortadas();
 }).catch(()=>{
   const feed=$('#feed');
   if(!historias.length&&feed)feed.innerHTML='<div class="cargandoFeed" role="alert">'
@@ -3849,8 +3896,13 @@ document.addEventListener('keydown',e=>{
    final y en tiempo libre para no frenar la primera carga. */
 if('serviceWorker' in navigator){
   window.addEventListener('load',()=>{
-    const registrar=()=>navigator.serviceWorker.register('sw.js')
-      .then(r=>r.update()).catch(()=>{});
+    const registrar=()=>{
+      /* Almacenamiento persistente silencioso: que el navegador no
+         borre las portadas guardadas si puede evitarlo. */
+      try{if(navigator.storage&&navigator.storage.persist)navigator.storage.persist().catch(()=>{});}catch(e){}
+      navigator.serviceWorker.register('sw.js')
+        .then(r=>r.update()).catch(()=>{});
+    };
     if('requestIdleCallback' in window)requestIdleCallback(registrar,{timeout:4000});
     else setTimeout(registrar,1500);
   });
