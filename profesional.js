@@ -43,8 +43,8 @@ function miniatura(h){
 function portada(h,grande){
   /* Miniatura de YouTube para historias de video. La portada local solo
      queda como respaldo si YouTube no responde; nunca se genera otra. */
-  return '<img loading="lazy" decoding="async" src="'+esc(miniatura(h))+'" '
-    +'onerror="this.onerror=null;this.src=\'portadas-mini/'+esc(h.id)+'.jpg\'" '
+  return '<img loading="lazy" decoding="async" data-ny-src="'+esc(miniatura(h))+'" '
+    +'data-ny-respaldo="portadas-mini/'+esc(h.id)+'.jpg" '
     +'alt="'+(grande?'Portada de '+esc(h.titulo):'')+'">';
 }
 function duracion(h){
@@ -105,13 +105,13 @@ function pintarPortada(){
   var progreso=leer('ny_progreso',{});
   var seguir=Object.keys(progreso).map(function(id){
       return catalogo().find(function(x){return x.id===id;});
-    }).filter(Boolean).slice(0,12);
+    }).filter(Boolean).slice(0,8);
   var guardadas=leer('ny_lista',[]).map(function(id){
       return catalogo().find(function(x){return x.id===id;});
-    }).filter(Boolean).slice(0,12);
+    }).filter(Boolean).slice(0,8);
   var top=publicas().filter(function(x){return x.vistasYT;})
-    .sort(function(a,b){return b.vistasYT-a.vistasYT;}).slice(0,12);
-  var nuevas=publicas().filter(function(x){return x.nueva;}).slice(0,12);
+    .sort(function(a,b){return b.vistasYT-a.vistasYT;}).slice(0,8);
+  var nuevas=publicas().filter(function(x){return x.nueva;}).slice(0,8);
   /* Chips de categorías visibles enseguida, como en ReelShort/DramaBox:
      reutilizan el mismo toque que las tarjetas de categoría. */
   var chips='';
@@ -142,7 +142,7 @@ function pintarPortada(){
     +seccion('✨ Recién llegadas',nuevas,'nuevas');
   FILAS.forEach(function(fila){
     var lista=publicas().filter(function(x){return x.tags.includes(fila.tema);})
-      .sort(function(a,b){return (b.vistasYT||0)-(a.vistasYT||0);}).slice(0,12);
+      .sort(function(a,b){return (b.vistasYT||0)-(a.vistasYT||0);}).slice(0,8);
     resto+=seccion(fila.titulo,lista,fila.tema);
   });
   resto+='<section class="nyConfianza" aria-label="Quiénes somos">'
@@ -157,9 +157,31 @@ function pintarPortada(){
   /* Categorías pronto: marca y destacada arriba, tarjetas de categoría
      enseguida y las filas después, para no enterrar las categorías. */
   vista.insertAdjacentHTML('afterbegin',html);
+  observarImagenes(vista);
   var tarjetas=$('#tarjetasCat');
   if(tarjetas)tarjetas.insertAdjacentHTML('afterend',resto);
   else vista.insertAdjacentHTML('beforeend',resto);
+  observarImagenes(vista);
+}
+var observadorImagenes=null;
+function observarImagenes(raiz){
+  var imgs=raiz.querySelectorAll('img[data-ny-src]');
+  if(!('IntersectionObserver' in window)){
+    imgs.forEach(function(img){cargarImagen(img);});return;
+  }
+  if(!observadorImagenes){
+    observadorImagenes=new IntersectionObserver(function(entradas){
+      entradas.forEach(function(en){
+        if(en.isIntersecting){cargarImagen(en.target);observadorImagenes.unobserve(en.target);}
+      });
+    },{root:$('#vistaCategorias'),rootMargin:'600px 0px'});
+  }
+  imgs.forEach(function(img){observadorImagenes.observe(img);});
+}
+function cargarImagen(img){
+  if(!img||!img.dataset.nySrc)return;
+  img.onerror=function(){img.onerror=null;img.src=img.dataset.nyRespaldo||'compartir.jpg';};
+  img.src=img.dataset.nySrc;delete img.dataset.nySrc;
 }
 /* Ficha profesional antes de reproducir */
 function cerrarFicha(){
@@ -194,6 +216,7 @@ function abrirFicha(id){
     +'<button class="nyFichaGuardar'+(guardada?' marcado':'')+'" data-ny-guardar="'+esc(h.id)+'" '
     +'aria-label="'+(guardada?'Quitar de Mi lista':'Guardar en Mi lista')+'">🔖</button>'
     +'</div></div>';
+  fondo.querySelectorAll('img[data-ny-src]').forEach(cargarImagen);
   fondo.classList.add('visible');
   document.body.style.overflow='hidden';
 }
@@ -259,6 +282,7 @@ function pintarSugerencias(){
       +'<span class="nySugMeta">'+esc([NOMBRES[h.tags[0]]||h.tags[0],duracion(h)]
         .filter(Boolean).join(' · '))+'</span></span></button>';
   }).join('');
+  caja.querySelectorAll('img[data-ny-src]').forEach(cargarImagen);
   caja.classList.add('visible');
 }
 function conectarBuscador(){
@@ -280,10 +304,16 @@ if(window.NY_CONFIG_LISTO){
   window.NY_CONFIG_LISTO.then(function(){configLista=true;});
   setTimeout(function(){configLista=true;},2500);
 }
+function intentarPintar(){
+  conectarBuscador();
+  if(catalogo().length&&configLista){pintarPortada();clearInterval(reloj);return true;}
+  return false;
+}
+document.addEventListener('ny-catalogo',intentarPintar);
+document.addEventListener('ny-config',function(){configLista=true;intentarPintar();});
 var reloj=setInterval(function(){
   intentos++;
-  conectarBuscador();
-  if(catalogo().length&&configLista){pintarPortada();clearInterval(reloj);}
-  else if(intentos>80){pintarPortada();clearInterval(reloj);}
-},250);
+  if(intentarPintar())return;
+  if(intentos>20){pintarPortada();clearInterval(reloj);}
+},1000);
 })();

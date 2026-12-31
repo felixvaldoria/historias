@@ -135,9 +135,7 @@ addEventListener('resize',function(){
   var y=parseInt(wrap.style.top,10);
   if(y)wrap.style.top=limitarY(y)+'px';
 });
-new MutationObserver(actualizar).observe(document.body,
-  {attributes:true,subtree:true,attributeFilter:['class']});
-setInterval(actualizar,900);
+setInterval(actualizar,1200);
 restaurar();
 try{
   if(sessionStorage.getItem('noyaOculta')==='1'){

@@ -135,7 +135,14 @@ function pintarAviso(ef){
 }
 /* Aspecto actual enseguida; luego manda config.json fresco. */
 aplicar(efectiva(null));
-window.NY_CONFIG_LISTO=fetch('config.json',{cache:'no-cache'})
+window.NY_CONFIG_LISTO=(function(){
+  var opciones={};
+  if('AbortController' in window){
+    var c=new AbortController();opciones.signal=c.signal;
+    setTimeout(function(){c.abort();},8000);
+  }
+  return fetch('config.json',opciones);
+})()
   .then(function(r){if(!r.ok)throw new Error('config');return r.json();})
   .then(function(cruda){
     try{localStorage.setItem(RESPALDO,JSON.stringify(cruda));}catch(e){}

@@ -656,7 +656,6 @@
 }
 </script>
 <!-- SEO-DATOS-FIN -->
-<link rel="preconnect" href="https://www.youtube.com">
 <link rel="preconnect" href="https://i.ytimg.com">
 <link rel="dns-prefetch" href="https://librecounter.org">
 <style>
@@ -808,6 +807,12 @@ body.claro .barraInferior{background:rgba(246,246,248,.97);border-top-color:rgba
 #feed{height:100dvh;overflow-y:auto;scroll-snap-type:y mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none;touch-action:pan-y pinch-zoom}
 .reel .info,.lateral,.barra{-webkit-touch-callout:none;user-select:none;-webkit-user-select:none}
 #feed::-webkit-scrollbar{display:none}
+.cargandoFeed{min-height:100dvh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center;padding:96px 28px 40px;background:#0b0b0d;color:#fff}
+.cargandoFeed .cfMarca{font-size:34px;font-weight:850;letter-spacing:-.02em}.cargandoFeed .cfMarca i{color:#ff2e63;font-style:normal}
+.cargandoFeed p{margin:0;color:#bbb;font-size:15px;line-height:1.5;max-width:32ch}
+.cargandoFeed .cfGira{width:34px;height:34px;border-radius:50%;border:3px solid rgba(255,255,255,.18);border-top-color:#ff2e63;animation:cfGira .8s linear infinite}
+.cargandoFeed button{border:none;border-radius:999px;padding:14px 24px;background:#ff2e63;color:#fff;font-size:16px;font-weight:750;font-family:inherit;cursor:pointer}
+@keyframes cfGira{to{transform:rotate(360deg)}}
 .reel{position:relative;height:100dvh;scroll-snap-align:start;scroll-snap-stop:always;overflow:hidden;background:#111}
 /* Fiel al reel de Facebook de la captura de Felix: la imagen llena la
    pantalla COMPLETA, de borde a borde, sin bandas ni fondo difuminado.
@@ -1824,7 +1829,7 @@ body.claro .avisoVoz{color:rgba(0,0,0,.45)}
   <div class="lectorScroll" id="lectorScroll"><div class="lectorCuerpo" id="lectorCuerpo"></div></div>
 </div>
 
-<main id="feed" aria-label="Historias, desliza hacia abajo para ver otra"></main>
+<main id="feed" aria-label="Historias, desliza hacia abajo para ver otra"><div class="cargandoFeed" id="cargandoFeed" role="status"><div class="cfMarca">Novela<i>Ya</i></div><div class="cfGira" aria-hidden="true"></div><p>Cargando historias completas, gratis y sin monedas…</p></div></main>
 <div id="avisoPedido" style="display:none;position:fixed;top:64px;left:12px;right:12px;z-index:15;
   background:#ff4d6d;color:#fff;border-radius:16px;padding:13px 15px;font-size:14.5px;
   box-shadow:0 8px 28px rgba(0,0,0,.45)"></div>
@@ -1960,9 +1965,36 @@ body.claro .avisoVoz{color:rgba(0,0,0,.45)}
   <div id="siguienteAuto" role="dialog" aria-label="Siguiente historia recomendada"></div>
 </div>
 
-<script async src="https://www.youtube.com/iframe_api"></script>
 <script>
 const $=s=>document.querySelector(s);
+/* YouTube solo cuando hace falta ver video: su API y sus iframes no
+   compiten con la portada ni gastan megas al abrir NovelaYa. */
+let promesaAPIYouTube=null;
+function cargarAPIYouTube(){
+  if(window.YT&&YT.Player)return Promise.resolve();
+  if(promesaAPIYouTube)return promesaAPIYouTube;
+  promesaAPIYouTube=new Promise((resolve,reject)=>{
+    const antes=window.onYouTubeIframeAPIReady;
+    window.onYouTubeIframeAPIReady=()=>{if(antes)antes();resolve();};
+    const sc=document.createElement('script');
+    sc.src='https://www.youtube.com/iframe_api';sc.async=true;
+    sc.onerror=()=>{promesaAPIYouTube=null;reject(new Error('youtube'));};
+    document.head.appendChild(sc);
+    setTimeout(()=>{if(window.YT&&YT.Player)resolve();},15000);
+  });
+  return promesaAPIYouTube;
+}
+function fetchConTiempo(url,opciones,ms){
+  opciones=opciones||{};
+  if(!('AbortController' in window))return fetch(url,opciones);
+  const c=new AbortController();opciones.signal=c.signal;
+  const t=setTimeout(()=>c.abort(),ms||10000);
+  return fetch(url,opciones).finally(()=>clearTimeout(t));
+}
+function enTiempoLibre(fn,espera){
+  if('requestIdleCallback' in window)requestIdleCallback(fn,{timeout:espera||3000});
+  else setTimeout(fn,espera||1500);
+}
 let historias=[],filtro='todas',busqueda='',tema='',coleccion='';
 const leer=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))||d}catch(e){return d}};
 const guardar=(k,v)=>localStorage.setItem(k,JSON.stringify(v));
@@ -2249,7 +2281,7 @@ function listaActual(){
    sus fotos de golpe. Solo 10 reels en pantalla, se añaden al deslizar y
    cada foto se carga cuando su reel está a 2 pantallas de distancia. */
 let listaRender=[],renderizados=0,observadorPortadas=null;
-const LOTE=10;
+const LOTE=6;
 function cargarPortada(img){
   if(img&&img.dataset.src){img.src=img.dataset.src;delete img.dataset.src;}
 }
@@ -2257,7 +2289,7 @@ function observarPortadas(raiz){
   if(!observadorPortadas){
     observadorPortadas=new IntersectionObserver(es=>{
       es.forEach(en=>{if(en.isIntersecting){cargarPortada(en.target);observadorPortadas.unobserve(en.target);}});
-    },{root:$('#feed'),rootMargin:'200% 0px'});
+    },{root:$('#feed'),rootMargin:'100% 0px'});
   }
   raiz.querySelectorAll('img.portada[data-src]').forEach(img=>observadorPortadas.observe(img));
 }
@@ -2330,7 +2362,7 @@ function cuadritoHTML(h,puesto){
 }
 function anadirCuadritos(){
   const caja=$('#cuadricula');if(!caja||cuadritosMostrados>=listaCuadricula.length)return;
-  const hasta=Math.min(cuadritosMostrados+48,listaCuadricula.length);
+  const hasta=Math.min(cuadritosMostrados+24,listaCuadricula.length);
   caja.insertAdjacentHTML('beforeend',listaCuadricula.slice(cuadritosMostrados,hasta).map((h,i)=>cuadritoHTML(h,cuadritosMostrados+i)).join(''));
   cuadritosMostrados=hasta;
 }
@@ -2496,8 +2528,7 @@ function crearPlayerFeed(el,reproducir){
           else if(e.data===YT.PlayerState.PAUSED)el.dataset.estado='pausado';
         }}});
   };
-  if(window.YT&&YT.Player)crear();
-  else{const t=setInterval(()=>{if(window.YT&&YT.Player){clearInterval(t);crear();}},200);}
+  cargarAPIYouTube().then(crear).catch(()=>{el.dataset.estado='portada';});
   return entrada;
 }
 function pausarFeed(el){
@@ -2526,15 +2557,19 @@ function activarReel(el){
     if(e.el!==el&&e.el!==siguiente)destruirFeed(e.el);
     else if(e.el!==el)pausarFeed(e.el);
   });
-  const entrada=crearPlayerFeed(el,true);
-  if(entrada&&entrada.listo&&entrada.player&&!reproductorAbierto){
+  const entrada=feedPlayers.get(el.dataset.reel);
+  if(!entrada){
+    setTimeout(()=>{if(reelActivo===el&&!reproductorAbierto)crearPlayerFeed(el,true);},450);
+    return;
+  }
+  entrada.quierePlay=true;
+  if(entrada.listo&&entrada.player&&!reproductorAbierto){
     try{
       if(sonido){entrada.player.unMute();entrada.player.setVolume(100);}
       else entrada.player.mute();
       entrada.player.playVideo();
     }catch(_){}
   }
-  const conn=navigator.connection;if(siguiente&&!(conn&&(conn.saveData||/2g/.test(conn.effectiveType||''))))setTimeout(()=>{if(reelActivo===el)crearPlayerFeed(siguiente,false);},1200);
 }
 function observarReels(soloNuevos){
   if(!soloNuevos){
@@ -2996,8 +3031,7 @@ function abrir(id,i){
       events:{onReady:e=>{e.target.setPlaybackQuality(calidad);e.target.playVideo();$('#repMarco').classList.add('listo');},
         onStateChange:e=>{if(e.data===YT.PlayerState.PLAYING)$('#repMarco').classList.add('listo');if(e.data===YT.PlayerState.ENDED)mostrarSiguienteAuto();}}});}
   };
-  if(apiLista&&window.YT&&YT.Player)crear();
-  else{const t=setInterval(()=>{if(window.YT&&YT.Player){clearInterval(t);crear();}},200);}
+  cargarAPIYouTube().then(crear).catch(()=>{toast('No se pudo cargar el video. Revisa tu conexión y prueba de nuevo');});
 }
 $('#repGuardar').addEventListener('click',()=>{
   setTimeout(()=>{if(actual)$('#repTextoGuardar').textContent=
@@ -3058,12 +3092,12 @@ let bienvenidaNueva=null;
 async function supabaseAuth(ruta,cuerpo,token){
   let r;
   try{
-    r=await fetch(SUPABASE_URL+'/auth/v1/'+ruta,{
+    r=await fetchConTiempo(SUPABASE_URL+'/auth/v1/'+ruta,{
       method:cuerpo===undefined?'GET':'POST',
       headers:{'apikey':SUPABASE_KEY,
         'Authorization':'Bearer '+(token||SUPABASE_KEY),
         'Content-Type':'application/json'},
-      body:cuerpo===undefined?undefined:JSON.stringify(cuerpo)});
+      body:cuerpo===undefined?undefined:JSON.stringify(cuerpo)},10000);
   }catch(e){throw new Error('sin-conexion');}
   let d=null;try{d=await r.json();}catch(e){}
   if(!r.ok){
@@ -3161,8 +3195,8 @@ async function cargarVisitas(){
      honesto: entradas de hoy a NovelaYa según LibreCounter (days=1).
      Nada de número inventado ni de vistas de YouTube en la página. */
   let d=null,enVivo=false;
-  try{const r=await fetch('https://librecounter.org/felixvaldoria.github.io/siteStats?days=1');if(r.ok){d=await r.json();enVivo=true;}}catch(e){}
-  if(!d){try{const r=await fetch('visitas.json',{cache:'no-store'});if(r.ok)d=await r.json();}catch(e){}}
+  try{const r=await fetchConTiempo('https://librecounter.org/felixvaldoria.github.io/siteStats?days=1',{},6000);if(r.ok){d=await r.json();enVivo=true;}}catch(e){}
+  if(!d){try{const r=await fetchConTiempo('visitas.json',{},6000);if(r.ok)d=await r.json();}catch(e){}}
   if(!d){caja.innerHTML='<span class="vacia">Ahora mismo no se pudo cargar la actividad. Prueba de nuevo en un rato.</span>';return;}
   const entradas=(d.byPage&&d.byPage['/historias/'])||0;
   caja.innerHTML='<div class="activas"><span class="puntoActivo" aria-hidden="true"></span>'
@@ -3375,7 +3409,8 @@ $('#ajSonidosUI').addEventListener('change',e=>{
 $('#ajTema').addEventListener('change',e=>{ajustes.tema=e.target.value;guardarAjustes();});
 $('#ajIdioma').addEventListener('change',e=>{ajustes.idioma=e.target.value;guardarAjustes();});
 aplicarAjustes();
-iniciarAuth();
+if(location.hash&&location.hash.includes('access_token='))iniciarAuth();
+else enTiempoLibre(()=>iniciarAuth(),2500);
 
 /* Pide tu historia: el pedido se guarda en la página (en este teléfono)
    y se confirma ahí mismo. Compartir NO es el paso principal: solo una
@@ -3430,9 +3465,11 @@ function pintarPedidos(){
     $('#panelPide').classList.remove('abierto');abrir(b.dataset.verPedida,0);
   }));
 }
-fetch('pedidos-estados.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{
-  estadosPedidos=Array.isArray(d.pedidos)?d.pedidos:[];pintarPedidos();
-}).catch(()=>{});
+enTiempoLibre(()=>{
+  fetchConTiempo('pedidos-estados.json',{},8000).then(r=>r.json()).then(d=>{
+    estadosPedidos=Array.isArray(d.pedidos)?d.pedidos:[];pintarPedidos();
+  }).catch(()=>{});
+},3000);
 /* Tocar una parecida (en buscar, en la confirmación o en Mis pedidos)
    la abre en grande con todo el catálogo detrás */
 document.addEventListener('click',e=>{
@@ -3543,7 +3580,9 @@ function revisarPedidos(){
   }
 }
 
-fetch('historias.json?v=15',{cache:'no-cache'}).then(r=>r.json()).then(d=>{
+function cargarCatalogo(){
+fetchConTiempo('historias.json',{},20000).then(r=>{if(!r.ok)throw new Error('catalogo');return r.json();}).then(d=>{
+  if(!d||!Array.isArray(d.historias)||!d.historias.length)throw new Error('catalogo');
   historias=d.historias;
   /* Una historia de un solo video puede venir sin «partes»: se normaliza
      para que nunca rompa el feed entero */
@@ -3586,7 +3625,23 @@ fetch('historias.json?v=15',{cache:'no-cache'}).then(r=>r.json()).then(d=>{
   /* La historia compartida ya quedó primera con todo el catálogo detrás:
      el feed arranca arriba, sin scrollIntoView que descuadre la página */
   $('#feed').scrollTop=0;
+  try{document.dispatchEvent(new CustomEvent('ny-catalogo'));}catch(e){}
+}).catch(()=>{
+  const feed=$('#feed');
+  if(!historias.length&&feed)feed.innerHTML='<div class="cargandoFeed" role="alert">'
+    +'<div class="cfMarca">Novela<i>Ya</i></div>'
+    +'<p>La conexión está lenta y las historias no terminaron de cargar. '
+    +'No se perdió nada: prueba de nuevo.</p>'
+    +'<button type="button" id="reintentarCatalogo">Reintentar</button></div>';
+  const b=$('#reintentarCatalogo');
+  if(b)b.addEventListener('click',()=>{
+    feed.innerHTML='<div class="cargandoFeed" role="status"><div class="cfMarca">Novela<i>Ya</i></div>'
+      +'<div class="cfGira" aria-hidden="true"></div><p>Cargando historias completas…</p></div>';
+    cargarCatalogo();
+  });
 });
+}
+cargarCatalogo();
 </script>
 
 <script>
@@ -3622,7 +3677,18 @@ function pintarRejilla(){
       +'<span class="tlMeta">✓ Completa · '+l.minutos+' min · gratis'+estado+'</span></span></button>';
   }).join('')||'<p class="subLeer">Pronto habrá historias en esta categoría.</p>';
 }
+var lecturasPedidas=false;
+function cargarLecturas(){
+  if(lecturasPedidas)return;lecturasPedidas=true;
+  fetch('lecturas.json').then(function(r){return r.json()}).then(function(d){
+    lecturas=d.lecturas||[];
+    var id=new URLSearchParams(location.search).get('leer');
+    if(id){abrirSeccionLeer();abrirLectura(id);}
+    else if(document.querySelector('#panelLeer.abierto'))pintarRejilla();
+  }).catch(function(){lecturasPedidas=false;});
+}
 function abrirSeccionLeer(){
+  cargarLecturas();
   document.querySelectorAll('[data-pestana]').forEach(function(b){b.classList.toggle('activa',b.dataset.pestana==='paraleer')});
   document.querySelector('#panelBuscar').classList.remove('abierto');
   document.querySelector('#panelLeer').classList.add('abierto');
@@ -3756,11 +3822,9 @@ document.querySelector('#lectorScroll').addEventListener('scroll',function(){
     try{localStorage.setItem('ny_lecturas',JSON.stringify(prog))}catch(e){}
   },250);
 });
-fetch('lecturas.json?v=1',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(d){
-  lecturas=d.lecturas||[];
-  var id=new URLSearchParams(location.search).get('leer');
-  if(id){abrirSeccionLeer();abrirLectura(id);}
-}).catch(function(){});
+if(new URLSearchParams(location.search).get('leer'))cargarLecturas();
+else if('requestIdleCallback' in window)requestIdleCallback(cargarLecturas,{timeout:5000});
+else setTimeout(cargarLecturas,3000);
 })();
 </script>
 <script>

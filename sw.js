@@ -1,25 +1,21 @@
-/* NovelaYa — caché de fotos para que al volver a entrar sea fluido.
-   Felix (2026-12-26): la página demora en cargar; guardar las fotos
-   miniaturas para que la segunda entrada no las baje otra vez.
+/* NovelaYa — caché para que nunca se quede a medias con red lenta.
+   Felix (2026-12-30): en Cuba la página se quedaba a mitad de cargar.
 
    Reglas:
-   - Fotos (miniaturas de cuadritos y portadas del reel): se guardan en
-     el teléfono la primera vez que se ven y después salen de la caché,
-     sin gastar datos. Solo se guardan las que el usuario ya vio: nada
-     de bajar el catálogo entero de fotos por adelantado.
-   - HTML y catálogo (historias.json, pedidos-estados.json, visitas.json):
-     SIEMPRE frescos, revalidando contra el servidor en cada entrada,
-     para que las historias nuevas de las 4 actualizaciones diarias
-     aparezcan al momento. La copia guardada solo se usa si no hay
-     conexión.
-   - YouTube y el contador de visitas: no se tocan, pasan directos.
-   - Los gustos/vistas viven en localStorage: esto no los toca.
+   - Fotos ya vistas: salen de la caché al instante, sin gastar datos.
+     Solo se guardan las que el usuario ya vio.
+   - Página y catálogo: se intenta la red, pero con límite de espera.
+     Si la red tarda más que el límite y hay copia guardada, se pinta
+     con la copia y la red sigue actualizando la caché en segundo
+     plano: la próxima entrada ya trae lo nuevo. Sin copia, se espera
+     a la red (primera visita) y la página muestra su estado de carga.
+   - CSS/JS propios: copia inmediata + actualización en segundo plano.
+   - YouTube, Supabase y el contador: no se tocan, pasan directos.
 
-   Si un día hay que vaciar las fotos guardadas (p. ej. portadas
-   regeneradas con el mismo nombre), sube el número de versión. */
-const CACHE_FOTOS = 'novelaya-fotos-v2';
-const CACHE_PAGINA = 'novelaya-pagina-v2';
-const MAX_FOTOS = 700; // mini + reel de todo el catálogo caben de sobra
+   Si hay que vaciar copias viejas, sube el número de versión. */
+const CACHE_FOTOS = 'novelaya-fotos-v3';
+const CACHE_PAGINA = 'novelaya-pagina-v3';
+const MAX_FOTOS = 700;
 
 self.addEventListener('install', () => {
   self.skipWaiting();
@@ -35,19 +31,19 @@ self.addEventListener('activate', (e) => {
   })());
 });
 
-const ES_FOTO = /\/(portadas-mini|portadas-reel)\/[^/]+\.(jpe?g|png|webp)$/i;
+const ES_FOTO = /\/(portadas-mini|portadas-reel|portadas-lecturas)\/[^/]+\.(jpe?g|png|webp)$/i;
+const ES_ASSET_PROPIO = /\/(profesional|noya|config)\.(css|js)$|\/(noya-[^/]+|compartir)\.(webp|jpe?g|png)$/i;
 
 async function recortarFotos(cache) {
   const claves = await cache.keys();
   if (claves.length <= MAX_FOTOS) return;
-  // Las claves van en orden de guardado: fuera las más viejas.
   await Promise.all(claves.slice(0, claves.length - MAX_FOTOS).map(k => cache.delete(k)));
 }
 
 async function fotoDesdeCache(request) {
   const cache = await caches.open(CACHE_FOTOS);
   const guardada = await cache.match(request);
-  if (guardada) return guardada; // segunda vez: instantánea, sin datos
+  if (guardada) return guardada;
   const respuesta = await fetch(request);
   if (respuesta.ok) {
     cache.put(request, respuesta.clone()).then(() => recortarFotos(cache)).catch(() => {});
@@ -55,37 +51,64 @@ async function fotoDesdeCache(request) {
   return respuesta;
 }
 
-async function frescoRevalidando(request, url) {
+/* Red con límite: si tarda y hay copia, manda la copia y la red
+   termina de actualizar la caché para la próxima entrada. */
+async function frescoConLimite(request, url, limiteMs) {
   const cache = await caches.open(CACHE_PAGINA);
-  // Clave sin ?v= ni ?ver= para que el respaldo sin conexión sirva igual.
+  const clave = url.pathname; // sin ?v= ni ?ver=: el respaldo sirve igual
+  const guardada = await cache.match(clave);
+  const red = fetch(request.url, { credentials: 'same-origin' })
+    .then(respuesta => {
+      if (respuesta.ok) cache.put(clave, respuesta.clone()).catch(() => {});
+      return respuesta;
+    });
+  if (!guardada) return red; // primera visita: no hay copia que pintar
+  red.catch(() => {}); // la actualización en segundo plano no rompe nada
+  const limite = new Promise(resolve => setTimeout(() => resolve(null), limiteMs));
+  const respuesta = await Promise.race([red.catch(() => null), limite]);
+  return respuesta && respuesta.ok ? respuesta : guardada;
+}
+
+/* CSS/JS propios: copia inmediata si existe, red actualizando detrás. */
+async function copiaYActualiza(request, url) {
+  const cache = await caches.open(CACHE_PAGINA);
   const clave = url.pathname;
-  try {
-    const respuesta = await fetch(url.href, { cache: 'no-cache', credentials: 'same-origin' });
-    if (respuesta.ok) cache.put(clave, respuesta.clone()).catch(() => {});
-    return respuesta;
-  } catch (err) {
-    const guardada = await cache.match(clave);
-    if (guardada) return guardada; // sin conexión: última copia conocida
-    throw err;
+  const guardada = await cache.match(clave);
+  const red = fetch(request.url, { credentials: 'same-origin' })
+    .then(respuesta => {
+      if (respuesta.ok) cache.put(clave, respuesta.clone()).catch(() => {});
+      return respuesta;
+    });
+  if (guardada) {
+    red.catch(() => {});
+    return guardada;
   }
+  return red;
 }
 
 self.addEventListener('fetch', (e) => {
   const request = e.request;
   if (request.method !== 'GET') return;
   const url = new URL(request.url);
-  if (url.origin !== self.location.origin) return; // YouTube/contador: directos
+  if (url.origin !== self.location.origin) return;
 
   if (ES_FOTO.test(url.pathname)) {
     e.respondWith(fotoDesdeCache(request));
     return;
   }
-  const esPagina = request.mode === 'navigate'
+  const esNavegacion = request.mode === 'navigate'
     || url.pathname.endsWith('/')
-    || url.pathname.endsWith('.html')
-    || url.pathname.endsWith('.json');
-  if (esPagina) {
-    e.respondWith(frescoRevalidando(request, url));
+    || url.pathname.endsWith('.html');
+  if (esNavegacion) {
+    e.respondWith(frescoConLimite(request, url, 2500));
+    return;
+  }
+  if (url.pathname.endsWith('.json')) {
+    e.respondWith(frescoConLimite(request, url, 3000));
+    return;
+  }
+  if (ES_ASSET_PROPIO.test(url.pathname)) {
+    e.respondWith(copiaYActualiza(request, url));
   }
   // Lo demás (sw.js incluido) lo maneja el navegador como siempre.
 });
