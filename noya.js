@@ -34,6 +34,8 @@ document.body.appendChild(wrap);
    el personaje recortado, sin cuadrado, con fondo transparente. */
 var GESTOS=['noya-gesto-saluda.webp','noya-gesto-beso.webp',
   'noya-gesto-celebra.webp','noya-gesto-piensa.webp'];
+var MEDIAS=['noya-media-saluda.webp','noya-media-beso.webp',
+  'noya-media-celebra.webp','noya-media-piensa.webp'];
 var gestoImg=wrap.querySelector('.noyaGesto'),gestosCargados={};
 function cargarCapa(el,nombre){
   fetch(nombre).then(function(r){return r.text();}).then(function(t){
@@ -60,19 +62,28 @@ function gesticular(cual){
      un momento (hold) y vuelve sola al aleteo, como en animación. */
   gestoActual=(typeof cual==='number')?cual:(gestoActual+1)%4;
   wrap.dataset.gesto=String(gestoActual);
-  if(gestosCargados[gestoActual])gestoImg.src=gestosCargados[gestoActual];
-  else{
+  /* Fluido como los profesionales: pose intermedia, gesto sostenido
+     y regreso por la intermedia, con fundido entre láminas. */
+  var cualGesto=gestoActual;
+  function poner(nombre,clave){
+    if(gestosCargados[clave]){gestoImg.src=gestosCargados[clave];return;}
     var temporal=document.createElement('img');
-    cargarCapa(temporal,GESTOS[gestoActual]);
+    cargarCapa(temporal,nombre);
     var espera=setInterval(function(){
       if(temporal.src){clearInterval(espera);
-        gestosCargados[gestoActual]=temporal.src;gestoImg.src=temporal.src;}
-    },120);
+        gestosCargados[clave]=temporal.src;
+        if(wrap.classList.contains('gesticulando'))gestoImg.src=temporal.src;}
+    },100);
     setTimeout(function(){clearInterval(espera);},4000);
   }
+  poner(MEDIAS[cualGesto],'m'+cualGesto);
+  setTimeout(function(){if(wrap.classList.contains('gesticulando'))
+    poner(GESTOS[cualGesto],cualGesto);},420);
+  setTimeout(function(){if(wrap.classList.contains('gesticulando'))
+    poner(MEDIAS[cualGesto],'m'+cualGesto);},1500);
   wrap.classList.add('gesticulando');
   clearTimeout(gestoTimer);
-  gestoTimer=setTimeout(function(){wrap.classList.remove('gesticulando');},1900);
+  gestoTimer=setTimeout(function(){wrap.classList.remove('gesticulando');},2050);
 }
 function hablar(){
   indice=(indice+1)%FRASES.length;
