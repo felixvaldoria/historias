@@ -835,14 +835,10 @@ body.claro .barraInferior{background:rgba(246,246,248,.97);border-top-color:rgba
    La portada horizontal se recorta en vertical centrado en las caras y
    por encima del texto gigante (portadas-reel/, generar-portadas-reel.py). */
 .reel .escena{position:absolute;inset:0;overflow:hidden;background:#000}
-/* Como reel de Facebook: fondo difuminado de la misma portada llenando
-   la pantalla y el cartel expandido en el centro, sin cara gigante. */
-.reel .escena::before{content:'';position:absolute;inset:-40px;
-  background-image:var(--portada);background-size:cover;background-position:center;
-  filter:blur(28px) brightness(.55);transform:scale(1.15)}
+/* Como al principio y como reel de Facebook: la portada vertical
+   llena toda la pantalla, sin bandas negras. */
 .reel .escena img.portada{position:absolute;inset:0;width:100%;height:100%;
-  object-fit:contain;object-position:center 40%;display:block;
-  transform:scale(1.38)}
+  object-fit:cover;object-position:center 38%;display:block}
 /* Video autoplay a pantalla completa como en Facebook, sin controles,
    toque = sonido: el marco 16:9 crece hasta cubrir la pantalla y se
    centra, así la escena vertical del centro llena el teléfono. */
@@ -1758,7 +1754,7 @@ body.claro .avisoVoz{color:rgba(0,0,0,.45)}
 }
 </style>
 <link rel="stylesheet" href="profesional.css">
-<link rel="stylesheet" href="noya.css?v=morada19">
+<link rel="stylesheet" href="noya.css?v=morada21">
 </head>
 <body>
 <header class="barra">
@@ -2263,9 +2259,7 @@ function reel(h,idx,total){
      respaldo en la miniatura: las copias HD ya no se publican. */
   /* Cartel completo y centrado en Para ti: la miniatura original de
      YouTube, sin el recorte vertical que solo dejaba la cara gigante. */
-  const portadaReel=(h.partes&&h.partes[0]&&h.partes[0].yt)
-    ?'https://i.ytimg.com/vi/'+h.partes[0].yt+'/hqdefault.jpg'
-    :'portadas-mini/'+h.id+'.jpg';
+  const portadaReel='portadas-reel/'+h.id+'.jpg';
   const respaldoReel='this.onerror=null;this.src=\'portadas-mini/'+h.id+'.jpg\'';
   return '<article class="reel" data-reel="'+h.id+'" data-estado="portada" style="--portada:url(\''+portadaReel+'\')">'
     +'<div class="escena">'
@@ -4694,6 +4688,6 @@ o entra directo a una historia:</p>
 <noscript><img src="https://librecounter.org/hidden.svg" referrerpolicy="unsafe-url" alt="" width="1" height="1"></noscript>
 <script src="config.js" defer></script>
 <script src="profesional.js" defer></script>
-<script src="noya.js?v=morada19" defer></script>
+<script src="noya.js?v=morada21" defer></script>
 </body>
 </html>
