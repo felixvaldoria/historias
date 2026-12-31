@@ -1754,6 +1754,7 @@ body.claro .avisoVoz{color:rgba(0,0,0,.45)}
 }
 </style>
 <link rel="stylesheet" href="profesional.css">
+<link rel="stylesheet" href="rediseno.css?v=morada23">
 </head>
 <body>
 <header class="barra">
@@ -1799,6 +1800,11 @@ body.claro .avisoVoz{color:rgba(0,0,0,.45)}
           <button type="button" class="cCopiar" data-copiar-correo>Copiar correo</button>
         </div>
       </section>
+      <footer class="pieNY">
+        <details><summary>Quiénes somos</summary><p>NovelaYa es un proyecto familiar que ama las historias. Queremos que las disfrutes completas, gratis y sin monedas.</p></details>
+        <details><summary>Privacidad</summary><p>Tu lista, tu progreso y tus ajustes se guardan en tu teléfono. Contamos las visitas con LibreCounter y los videos pueden cargarse desde YouTube, que aplica sus propias normas.</p></details>
+        <details><summary>Retirar un contenido</summary><p>Si eres titular de un contenido y quieres que lo retiremos, escribe a <a href="mailto:megabayt1999@gmail.com?subject=Retirar%20contenido">megabayt1999@gmail.com</a> con el título y el enlace.</p></details>
+      </footer>
       <p class="promesa" style="text-align:center">✓ 100% completas · gratis · sin monedas</p>
     </div>
     <div id="vistaCuadritos">
@@ -1814,7 +1820,7 @@ body.claro .avisoVoz{color:rgba(0,0,0,.45)}
     </div>
     <nav class="barraInferior" aria-label="Navegación">
       <button data-nav="parati"><span class="biIcono">⌂</span>Inicio</button>
-      <button data-nav="categorias"><span class="biIcono">◎</span>Explorar</button>
+      <button data-nav="categorias"><span class="biIcono">◎</span>Categorías</button>
       <button data-nav="milista"><span class="biIcono">▦</span>Mi lista</button>
       <button data-nav="perfil"><span class="biIcono">●</span>Perfil</button>
     </nav>
@@ -4687,12 +4693,12 @@ o entra directo a una historia:</p>
 <noscript><img src="https://librecounter.org/hidden.svg" referrerpolicy="unsafe-url" alt="" width="1" height="1"></noscript>
 <script src="config.js" defer></script>
 <script src="profesional.js" defer></script>
-<script src="noya/noya.js?v=morada22" defer></script>
+<script src="noya/noya.js?v=morada23" defer></script>
 <script defer>
 addEventListener('load',function(){
   function arrancar(ef){
     if(ef&&ef.mascota&&ef.mascota.visible===false)return;
-    var noya=Noya.crear({ruta:'noya/'});
+    var noya=Noya.crear({ruta:'noya/',auto:false});
     setInterval(function(){
       var catalogo=!!document.querySelector('#panelBuscar.abierto,#panelLeer.abierto');
       var viendo=!!document.querySelector('#reproductor.abierto,#lector.abierto,#nyFichaFondo.visible');
