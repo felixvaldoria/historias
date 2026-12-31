@@ -836,7 +836,8 @@ body.claro .barraInferior{background:rgba(246,246,248,.97);border-top-color:rgba
    por encima del texto gigante (portadas-reel/, generar-portadas-reel.py). */
 .reel .escena{position:absolute;inset:0;overflow:hidden;background:#000}
 .reel .escena img.portada{position:absolute;inset:0;width:100%;height:100%;
-  object-fit:cover;object-position:center 38%;display:block}
+  object-fit:contain;object-position:center 42%;display:block;
+  transform:scale(.94)}
 /* Video autoplay a pantalla completa como en Facebook, sin controles,
    toque = sonido: el marco 16:9 crece hasta cubrir la pantalla y se
    centra, así la escena vertical del centro llena el teléfono. */
@@ -1752,7 +1753,7 @@ body.claro .avisoVoz{color:rgba(0,0,0,.45)}
 }
 </style>
 <link rel="stylesheet" href="profesional.css">
-<link rel="stylesheet" href="noya.css?v=morada15">
+<link rel="stylesheet" href="noya.css?v=morada16">
 </head>
 <body>
 <header class="barra">
@@ -4684,6 +4685,6 @@ o entra directo a una historia:</p>
 <noscript><img src="https://librecounter.org/hidden.svg" referrerpolicy="unsafe-url" alt="" width="1" height="1"></noscript>
 <script src="config.js" defer></script>
 <script src="profesional.js" defer></script>
-<script src="noya.js?v=morada15" defer></script>
+<script src="noya.js?v=morada16" defer></script>
 </body>
 </html>
