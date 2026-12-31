@@ -20,7 +20,7 @@
    Si hay que vaciar copias viejas de página, sube su versión; la de
    portadas se conserva y migra desde las cachés de fotos anteriores. */
 const CACHE_PORTADAS = 'novelaya-portadas-v1';
-const CACHE_PAGINA = 'novelaya-pagina-v3';
+const CACHE_PAGINA = 'novelaya-pagina-v4';
 const MAX_PORTADAS = 500;
 
 self.addEventListener('install', () => {
@@ -102,7 +102,9 @@ async function frescoConLimite(request, url, limiteMs) {
 /* CSS/JS propios: copia inmediata si existe, red actualizando detrás. */
 async function copiaYActualiza(request, url) {
   const cache = await caches.open(CACHE_PAGINA);
-  const clave = url.pathname;
+  /* Con ?v= en la clave: una versión nueva no hereda la copia vieja
+     (así Noya morada no queda tapada por la Noya anterior). */
+  const clave = url.pathname + url.search;
   const guardada = await cache.match(clave);
   const red = fetch(request.url, { credentials: 'same-origin' })
     .then(respuesta => {
@@ -135,6 +137,12 @@ self.addEventListener('fetch', (e) => {
   }
   if (url.pathname.endsWith('.json')) {
     e.respondWith(frescoConLimite(request, url, 3000));
+    return;
+  }
+  if (/\/noya\.(css|js)$/i.test(url.pathname)) {
+    /* Noya: red primero con límite corto, para que un rediseño se
+       vea en la misma entrada y no dos visitas después. */
+    e.respondWith(frescoConLimite(request, url, 1800));
     return;
   }
   if (ES_ASSET_PROPIO.test(url.pathname)) {
