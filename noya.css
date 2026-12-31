@@ -72,17 +72,12 @@ body.claro #noya .noyaBocadillo{background:rgba(255,255,255,.96);color:#17171a}
   #noya.lado-der .noyaBocadillo{right:68px;bottom:72px}
   #noya.lado-izq .noyaBocadillo{left:68px;bottom:72px}}
 @media (prefers-reduced-motion:reduce){
-  #noya .noyaBtn,#noya .noyaAlaIzq,#noya .noyaAlaDer,#noya .noyaCuerpo,#noya .noyaGesto{animation:none!important}
+  #noya .noyaBtn,#noya .noyaAlaIzq,#noya .noyaAlaDer,#noya .noyaCuerpo,#noya .noyaGesto{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;display:none;pointer-events:none;filter:drop-shadow(0 12px 14px rgba(0,0,0,.45))}
 }
 
 /* Lámina de gestos: 4 cuadros del personaje recortado, sin cuadrado.
    Al gesticular se ocultan las capas y se ve solo el cuadro del gesto. */
-#noya .noyaGesto{position:absolute;inset:0;display:none;pointer-events:none;
-  background-repeat:no-repeat;background-size:contain;background-position:center bottom;filter:drop-shadow(0 12px 14px rgba(0,0,0,.45))}
+#noya .noyaGesto{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;display:none;pointer-events:none;filter:drop-shadow(0 12px 14px rgba(0,0,0,.45))}
 #noya.gesticulando .noyaGesto{display:block;animation:noyaGestoEntra .28s cubic-bezier(.34,1.4,.64,1)}
-#noya.gesticulando .noyaBtn img{visibility:hidden}
-#noya[data-gesto="0"] .noyaGesto{background-image:url('noya-gesto-saluda.webp')}
-#noya[data-gesto="1"] .noyaGesto{background-image:url('noya-gesto-beso.webp')}
-#noya[data-gesto="2"] .noyaGesto{background-image:url('noya-gesto-celebra.webp')}
-#noya[data-gesto="3"] .noyaGesto{background-image:url('noya-gesto-piensa.webp')}
+#noya.gesticulando .noyaBtn img:not(.noyaGesto){visibility:hidden}
 @keyframes noyaGestoEntra{from{transform:scale(.94) translateY(4px)}to{transform:scale(1) translateY(0)}}

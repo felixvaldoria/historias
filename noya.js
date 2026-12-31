@@ -22,13 +22,29 @@ var wrap=document.createElement('div');
 wrap.id='noya';wrap.className='lado-der';
 wrap.innerHTML='<div class="noyaBocadillo" id="noyaBocadillo" role="status" aria-live="polite"></div>'
 +'<button type="button" class="noyaBtn" id="noyaBtn" aria-label="Noya, hada de NovelaYa. Tócala para escucharla o arrástrala a un lado">'
-+'<img class="noyaAlaIzq" src="noya-ala-izq.webp" alt="" aria-hidden="true">'
-+'<img class="noyaAlaDer" src="noya-ala-der.webp" alt="" aria-hidden="true">'
-+'<img class="noyaCuerpo" src="noya-cuerpo.webp" alt="Noya, hada monarca de NovelaYa" '
++'<img class="noyaAlaIzq" data-capa="noya-ala-izq.webp" alt="" aria-hidden="true">'
++'<img class="noyaAlaDer" data-capa="noya-ala-der.webp" alt="" aria-hidden="true">'
++'<img class="noyaCuerpo" data-capa="noya-cuerpo.webp" alt="Noya, hada monarca de NovelaYa" '
 +'onerror="this.onerror=null;this.src=\'noya-hada.webp\'">'
-+'<span class="noyaGesto" aria-hidden="true"></span></button>'
++'<img class="noyaGesto" alt="" aria-hidden="true"></button>'
 +'<button type="button" class="noyaOcultar" id="noyaOcultar" aria-label="Ocultar a Noya">×</button>';
 document.body.appendChild(wrap);
+
+/* Las capas viajan como texto y aquí se convierten en imagen:
+   el personaje recortado, sin cuadrado, con fondo transparente. */
+var GESTOS=['noya-gesto-saluda.webp','noya-gesto-beso.webp',
+  'noya-gesto-celebra.webp','noya-gesto-piensa.webp'];
+var gestoImg=wrap.querySelector('.noyaGesto'),gestosCargados={};
+function cargarCapa(el,nombre){
+  fetch(nombre).then(function(r){return r.text();}).then(function(t){
+    var bin=atob(t.trim()),bytes=new Uint8Array(bin.length);
+    for(var i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);
+    el.src=URL.createObjectURL(new Blob([bytes],{type:'image/webp'}));
+  }).catch(function(){});
+}
+wrap.querySelectorAll('[data-capa]').forEach(function(el){
+  cargarCapa(el,el.dataset.capa);
+});
 var bocadillo=document.getElementById('noyaBocadillo');
 var btn=document.getElementById('noyaBtn');
 var indice=-1,temporizador=null,saludoHecho=false;
@@ -44,6 +60,16 @@ function gesticular(cual){
      un momento (hold) y vuelve sola al aleteo, como en animación. */
   gestoActual=(typeof cual==='number')?cual:(gestoActual+1)%4;
   wrap.dataset.gesto=String(gestoActual);
+  if(gestosCargados[gestoActual])gestoImg.src=gestosCargados[gestoActual];
+  else{
+    var temporal=document.createElement('img');
+    cargarCapa(temporal,GESTOS[gestoActual]);
+    var espera=setInterval(function(){
+      if(temporal.src){clearInterval(espera);
+        gestosCargados[gestoActual]=temporal.src;gestoImg.src=temporal.src;}
+    },120);
+    setTimeout(function(){clearInterval(espera);},4000);
+  }
   wrap.classList.add('gesticulando');
   clearTimeout(gestoTimer);
   gestoTimer=setTimeout(function(){wrap.classList.remove('gesticulando');},1900);
