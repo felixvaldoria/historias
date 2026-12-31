@@ -1753,8 +1753,8 @@ body.claro .avisoVoz{color:rgba(0,0,0,.45)}
 }
 </style>
 <link rel="stylesheet" href="profesional.css">
-<link rel="stylesheet" href="noya.css?v=morada31">
-<link rel="stylesheet" href="rediseno.css?v=morada31">
+<link rel="stylesheet" href="noya.css?v=morada33">
+<link rel="stylesheet" href="rediseno.css?v=morada33">
 </head>
 <body>
 <header class="barra">
@@ -3986,7 +3986,7 @@ if('serviceWorker' in navigator){
       var recargada=false;
       navigator.serviceWorker.addEventListener('controllerchange',()=>{
         if(recargada)return;recargada=true;location.reload();});
-      navigator.serviceWorker.register('sw.js?v=morada31')
+      navigator.serviceWorker.register('sw.js?v=morada33')
         .then(r=>r.update()).catch(()=>{});
     };
     if('requestIdleCallback' in window)requestIdleCallback(registrar,{timeout:4000});
@@ -4696,6 +4696,6 @@ o entra directo a una historia:</p>
 <noscript><img src="https://librecounter.org/hidden.svg" referrerpolicy="unsafe-url" alt="" width="1" height="1"></noscript>
 <script src="config.js" defer></script>
 <script src="profesional.js" defer></script>
-<script src="noya.js?v=morada31" defer></script>
+<script src="noya.js?v=morada33" defer></script>
 </body>
 </html>

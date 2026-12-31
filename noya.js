@@ -263,3 +263,79 @@ if(window.NY_CONFIG_LISTO){
   _arrancar(window.NY_CONFIG);
 }
 })();
+
+/* Corazoncitos morados y estrellitas al tocarla; se aparta al
+   deslizar y vuelve al parar; en lectura se vuelve ayudita de voz. */
+(function(){
+  var estilo=document.createElement('style');
+  estilo.textContent=
+   '.noyaCorazon{position:fixed;z-index:9999;pointer-events:none;font-size:18px;'
+  +'animation:noyaSube 1.4s ease-out forwards}'
+  +'@keyframes noyaSube{to{transform:translate(var(--dx),-90px) scale(1.3) rotate(var(--giro));opacity:0}}'
+  +'#noya.deslizando{opacity:0;pointer-events:none;transition:opacity .25s}'
+  +'#noya{transition:opacity .35s}'
+  +'#noyaVoz{position:fixed;right:10px;bottom:96px;z-index:9998;display:none;gap:6px}'
+  +'#noyaVoz button{border:1px solid rgba(196,181,253,.6);background:rgba(76,29,149,.92);'
+  +'color:#fff;border-radius:999px;padding:9px 13px;font:600 13px system-ui;cursor:pointer}';
+  document.head.appendChild(estilo);
+  function corazones(x,y){
+    var simbolos=['💜','✨','💜','⭐','💜','✨'];
+    simbolos.forEach(function(s,i){
+      var c=document.createElement('span');
+      c.className='noyaCorazon';c.textContent=s;
+      c.style.left=(x-10+i*7)+'px';c.style.top=(y-14)+'px';
+      c.style.setProperty('--dx',((i-2.5)*22)+'px');
+      c.style.setProperty('--giro',((i-2.5)*18)+'deg');
+      document.body.appendChild(c);
+      setTimeout(function(){c.remove();},1450);
+    });
+  }
+  document.addEventListener('pointerup',function(e){
+    var btn=document.getElementById('noyaBtn');
+    if(btn&&btn.contains(e.target))corazones(e.clientX,e.clientY);
+  },true);
+  var temporizador=null;
+  function deslizando(){
+    var wrap=document.getElementById('noya');
+    if(!wrap)return;
+    wrap.classList.add('deslizando');
+    clearTimeout(temporizador);
+    temporizador=setTimeout(function(){wrap.classList.remove('deslizando');},650);
+  }
+  addEventListener('scroll',deslizando,{passive:true,capture:true});
+  addEventListener('touchmove',deslizando,{passive:true});
+  /* Modo lectura: Noya se vuelve dos botoncitos que no estorban,
+     escuchar por voz y marcar dónde vas. */
+  var voz=document.createElement('div');voz.id='noyaVoz';
+  voz.innerHTML='<button type="button" id="noyaEscuchar">🦋 Escuchar</button>'
+    +'<button type="button" id="noyaMarcar">🔖 Marcar</button>';
+  document.body.appendChild(voz);
+  var hablando=false;
+  voz.querySelector('#noyaEscuchar').addEventListener('click',function(){
+    if(hablando){speechSynthesis.cancel();hablando=false;this.textContent='🦋 Escuchar';return;}
+    var cuerpo=document.getElementById('lectorCuerpo');
+    if(!cuerpo||!('speechSynthesis' in window))return;
+    var texto=cuerpo.innerText.slice(0,6000);
+    var frase=new SpeechSynthesisUtterance(texto);
+    frase.lang='es-ES';frase.rate=.95;
+    frase.onend=function(){hablando=false;
+      voz.querySelector('#noyaEscuchar').textContent='🦋 Escuchar';};
+    speechSynthesis.cancel();speechSynthesis.speak(frase);
+    hablando=true;this.textContent='⏸ Detener';
+  });
+  voz.querySelector('#noyaMarcar').addEventListener('click',function(){
+    var scroll=document.getElementById('lectorScroll');
+    var titulo=document.querySelector('#lectorCuerpo h1,#lectorCuerpo h2');
+    try{localStorage.setItem('noyaMarcaLectura',JSON.stringify({
+      titulo:titulo?titulo.textContent:'',posicion:scroll?scroll.scrollTop:0,
+      cuando:Date.now()}));}catch(e){}
+    this.textContent='💜 Marcado';
+    var boton=this;setTimeout(function(){boton.textContent='🔖 Marcar';},1800);
+  });
+  setInterval(function(){
+    var lector=document.getElementById('lector');
+    var abierto=lector&&lector.classList.contains('abierto');
+    voz.style.display=abierto?'flex':'none';
+    if(!abierto&&hablando){speechSynthesis.cancel();hablando=false;}
+  },800);
+})();
