@@ -310,18 +310,39 @@ if(window.NY_CONFIG_LISTO){
   voz.innerHTML='<button type="button" id="noyaEscuchar">🦋 Escuchar</button>'
     +'<button type="button" id="noyaMarcar">🔖 Marcar</button>';
   document.body.appendChild(voz);
-  var hablando=false;
+  var hablando=false,audioIA=null;
+  function pararAudio(boton){
+    if(audioIA){audioIA.pause();audioIA=null;}
+    if('speechSynthesis' in window)speechSynthesis.cancel();
+    hablando=false;if(boton)boton.textContent='🦋 Escuchar';
+  }
   voz.querySelector('#noyaEscuchar').addEventListener('click',function(){
-    if(hablando){speechSynthesis.cancel();hablando=false;this.textContent='🦋 Escuchar';return;}
-    var cuerpo=document.getElementById('lectorCuerpo');
-    if(!cuerpo||!('speechSynthesis' in window))return;
-    var texto=cuerpo.innerText.slice(0,6000);
-    var frase=new SpeechSynthesisUtterance(texto);
-    frase.lang='es-ES';frase.rate=.95;
-    frase.onend=function(){hablando=false;
-      voz.querySelector('#noyaEscuchar').textContent='🦋 Escuchar';};
-    speechSynthesis.cancel();speechSynthesis.speak(frase);
-    hablando=true;this.textContent='⏸ Detener';
+    var boton=this;
+    if(hablando){pararAudio(boton);return;}
+    var id=window.NY_LECTURA_ACTUAL;
+    function vozTelefono(){
+      var cuerpo=document.getElementById('lectorCuerpo');
+      if(!cuerpo||!('speechSynthesis' in window))return;
+      var frase=new SpeechSynthesisUtterance(cuerpo.innerText.slice(0,6000));
+      frase.lang='es-ES';frase.rate=.95;
+      frase.onend=function(){pararAudio(boton);};
+      speechSynthesis.cancel();speechSynthesis.speak(frase);
+      hablando=true;boton.textContent='⏸ Detener';
+    }
+    if(!id){vozTelefono();return;}
+    boton.textContent='⏳ Cargando voz…';
+    fetch('audios-lecturas/'+id+'.mp3?v=morada34')
+    .then(function(r){if(!r.ok)throw new Error('sin audio');return r.text();})
+    .then(function(t){
+      var bin=atob(t.trim()),bytes=new Uint8Array(bin.length);
+      for(var i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);
+      audioIA=new Audio(URL.createObjectURL(new Blob([bytes],{type:'audio/mpeg'})));
+      audioIA.onended=function(){pararAudio(boton);};
+      audioIA.onerror=function(){pararAudio(boton);vozTelefono();};
+      return audioIA.play();
+    }).then(function(){
+      hablando=true;boton.textContent='⏸ Detener';
+    }).catch(function(){pararAudio(boton);vozTelefono();});
   });
   voz.querySelector('#noyaMarcar').addEventListener('click',function(){
     var scroll=document.getElementById('lectorScroll');
@@ -336,6 +357,6 @@ if(window.NY_CONFIG_LISTO){
     var lector=document.getElementById('lector');
     var abierto=lector&&lector.classList.contains('abierto');
     voz.style.display=abierto?'flex':'none';
-    if(!abierto&&hablando){speechSynthesis.cancel();hablando=false;}
+    if(!abierto&&hablando){if(audioIA)audioIA.pause();speechSynthesis.cancel();hablando=false;}
   },800);
 })();

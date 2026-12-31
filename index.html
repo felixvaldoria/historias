@@ -1753,8 +1753,8 @@ body.claro .avisoVoz{color:rgba(0,0,0,.45)}
 }
 </style>
 <link rel="stylesheet" href="profesional.css">
-<link rel="stylesheet" href="noya.css?v=morada33">
-<link rel="stylesheet" href="rediseno.css?v=morada33">
+<link rel="stylesheet" href="noya.css?v=morada34">
+<link rel="stylesheet" href="rediseno.css?v=morada34">
 </head>
 <body>
 <header class="barra">
@@ -3868,7 +3868,7 @@ function abrirLectura(id){
     if(!ok)return;
     var m=document.querySelector('meta[name="robots"]');if(m)m.setAttribute('content','noindex,nofollow');
   }
-  actualLeer=l;pararVoz();
+  actualLeer=l;window.NY_LECTURA_ACTUAL=l.id;pararVoz();
   document.querySelector('#tituloLectorBarra').textContent=l.titulo;
   var letra=Math.min(24,Math.max(15,leerLS('ny_lectura_letra',18)));
   var cuerpo=document.querySelector('#lectorCuerpo');
@@ -3877,7 +3877,7 @@ function abrirLectura(id){
     +'<div class="lectorMeta"><span class="lmCat">'+NOMBRE_CAT[l.categoria]+'</span> · ✓ Completa · '+l.minutos+' min · gratis · sin monedas</div>'
     +l.parrafos.map(function(p,i){return '<p data-parrafo="'+i+'" style="font-size:'+letra+'px">'+escL(p)+'</p>'}).join('')
     +'<div class="finLeer">— Fin —</div>'
-    +'<p class="avisoVoz">Historia original de NovelaYa. Toca ▶ Escuchar para oírla con la voz de tu teléfono, sin gastar datos.</p>';
+    +'<p class="avisoVoz">Historia original de NovelaYa. Toca 🦋 Escuchar para oírla con la voz de NovelaYa.</p>';
   document.querySelector('#lector').classList.add('abierto');
   var sc=document.querySelector('#lectorScroll');
   var prog=progresoLeer()[l.id]||{};
@@ -3986,7 +3986,7 @@ if('serviceWorker' in navigator){
       var recargada=false;
       navigator.serviceWorker.addEventListener('controllerchange',()=>{
         if(recargada)return;recargada=true;location.reload();});
-      navigator.serviceWorker.register('sw.js?v=morada33')
+      navigator.serviceWorker.register('sw.js?v=morada34')
         .then(r=>r.update()).catch(()=>{});
     };
     if('requestIdleCallback' in window)requestIdleCallback(registrar,{timeout:4000});
@@ -4696,6 +4696,6 @@ o entra directo a una historia:</p>
 <noscript><img src="https://librecounter.org/hidden.svg" referrerpolicy="unsafe-url" alt="" width="1" height="1"></noscript>
 <script src="config.js" defer></script>
 <script src="profesional.js" defer></script>
-<script src="noya.js?v=morada33" defer></script>
+<script src="noya.js?v=morada34" defer></script>
 </body>
 </html>
