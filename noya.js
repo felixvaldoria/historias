@@ -38,7 +38,7 @@ var MEDIAS=['noya-media-saluda.webp','noya-media-beso.webp',
   'noya-media-celebra.webp','noya-media-piensa.webp'];
 var gestoImg=wrap.querySelector('.noyaGesto'),gestosCargados={};
 function cargarCapa(el,nombre){
-  fetch(nombre+'?v=morada13').then(function(r){return r.text();}).then(function(t){
+  fetch(nombre+'?v=morada14').then(function(r){return r.text();}).then(function(t){
     var bin=atob(t.trim()),bytes=new Uint8Array(bin.length);
     for(var i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);
     el.src=URL.createObjectURL(new Blob([bytes],{type:'image/webp'}));
@@ -49,6 +49,52 @@ wrap.querySelectorAll('[data-capa]').forEach(function(el){
 });
 var bocadillo=document.getElementById('noyaBocadillo');
 var btn=document.getElementById('noyaBtn');
+/* Aleteo vivo por fase, como los profesionales: una sola fase manda
+   en alas, estela y subida del cuerpo. Bajada rápida, subida suave.
+   No depende de animaciones que el teléfono pueda apagar. */
+(function aleteoVivo(){
+  var alaI=btn.querySelector('.noyaAlaIzq'),alaD=btn.querySelector('.noyaAlaDer');
+  if(!alaI||!alaD)return;
+  /* estela: copia tenue de cada ala, atrasada como el smear del cine */
+  [alaI,alaD].forEach(function(original){
+    var fantasma=document.createElement('img');
+    fantasma.className=original.className+' noyaFantasma';
+    fantasma.alt='';fantasma.setAttribute('aria-hidden','true');
+    btn.insertBefore(fantasma,original);
+    var vigia=setInterval(function(){
+      if(original.src){fantasma.src=original.src;clearInterval(vigia);}
+    },150);
+    setTimeout(function(){clearInterval(vigia);},8000);
+  });
+  function curva(f){
+    var puntos=[[0,16],[.18,6],[.36,-10],[.5,-20],[.64,-15],[.82,-2],[.93,9],[1,16]];
+    for(var i=1;i<puntos.length;i++){
+      if(f<=puntos[i][0]){
+        var a=puntos[i-1],b=puntos[i],t=(f-a[0])/(b[0]-a[0]);
+        t=t*t*(3-2*t);return a[1]+(b[1]-a[1])*t;
+      }
+    }
+    return 16;
+  }
+  function poner(el,izquierda,giro){
+    var cierre=Math.max(0,-giro)/20;
+    el.style.transform=izquierda
+      ?'rotateY('+(2+cierre*72)+'deg) rotateZ('+giro+'deg) scaleX('+(1-cierre*.12)+')'
+      :'rotateY('+(-2-cierre*72)+'deg) rotateZ('+(-giro)+'deg) scaleX('+(1-cierre*.12)+')';
+  }
+  function cuadro(ahora){
+    var giro=curva((ahora%520)/520);
+    poner(alaI,true,giro);poner(alaD,false,giro);
+    var giroEstela=curva(((ahora-70)%520+520)%520/520);
+    btn.querySelectorAll('.noyaFantasma').forEach(function(g){
+      poner(g,g.classList.contains('noyaAlaIzq'),giroEstela);
+    });
+    var fb=((ahora-60)%1040)/1040;
+    btn.style.marginTop=(-Math.sin(fb*Math.PI*2)*5-3)+'px';
+    requestAnimationFrame(cuadro);
+  }
+  requestAnimationFrame(cuadro);
+})();
 var indice=-1,temporizador=null,saludoHecho=false;
 
 function decir(html,ms){
