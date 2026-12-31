@@ -9,16 +9,16 @@
 #noya .noyaBtn{pointer-events:auto;position:relative;width:118px;height:154px;
   border:0!important;padding:0;background:transparent!important;box-shadow:none!important;
   cursor:grab;touch-action:none;perspective:420px;
-  animation:noyaFlota 2.6s cubic-bezier(.37,0,.63,1) infinite}
+  animation:noyaFlota 1.24s cubic-bezier(.37,0,.63,1) infinite}
 #noya.arrastrando .noyaBtn{cursor:grabbing;animation-duration:.7s}
 #noya .noyaBtn img{position:absolute;inset:0;width:100%;height:100%;
   object-fit:contain;display:block;pointer-events:none;
   -webkit-user-drag:none;user-select:none}
 #noya .noyaAlaIzq{transform-origin:50% 26%;
-  animation:noyaAleteoIzq .9s cubic-bezier(.45,0,.55,1) infinite;
+  animation:noyaAleteoIzq .62s cubic-bezier(.45,0,.55,1) infinite;
   filter:drop-shadow(0 6px 8px rgba(0,0,0,.35))}
 #noya .noyaAlaDer{transform-origin:50% 26%;
-  animation:noyaAleteoDer .9s cubic-bezier(.45,0,.55,1) infinite;
+  animation:noyaAleteoDer .62s cubic-bezier(.45,0,.55,1) infinite;
   filter:drop-shadow(0 6px 8px rgba(0,0,0,.35))}
 #noya .noyaCuerpo{filter:drop-shadow(0 12px 14px rgba(0,0,0,.45))
   drop-shadow(0 0 12px rgba(168,85,247,.45));
@@ -28,7 +28,7 @@
 #noya .noyaGesto{display:none;filter:drop-shadow(0 12px 14px rgba(0,0,0,.45))}
 #noya.gesticulando .noyaGesto{display:block;
   animation:noyaGestoEntra .6s cubic-bezier(.34,1.2,.64,1)}
-#noya.gesticulando .noyaBtn img:not(.noyaGesto){visibility:hidden}
+#noya.gesticulando .noyaCuerpo{visibility:hidden}
 #noya .noyaBocadillo{pointer-events:none;position:absolute;bottom:82px;
   width:max-content;max-width:min(226px,calc(100vw - 118px));
   background:rgba(22,20,24,.94);color:#fff;

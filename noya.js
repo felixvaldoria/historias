@@ -38,7 +38,7 @@ var MEDIAS=['noya-media-saluda.webp','noya-media-beso.webp',
   'noya-media-celebra.webp','noya-media-piensa.webp'];
 var gestoImg=wrap.querySelector('.noyaGesto'),gestosCargados={};
 function cargarCapa(el,nombre){
-  fetch(nombre+'?v=morada9').then(function(r){return r.text();}).then(function(t){
+  fetch(nombre+'?v=morada10').then(function(r){return r.text();}).then(function(t){
     var bin=atob(t.trim()),bytes=new Uint8Array(bin.length);
     for(var i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);
     el.src=URL.createObjectURL(new Blob([bytes],{type:'image/webp'}));
