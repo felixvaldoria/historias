@@ -1753,7 +1753,7 @@ body.claro .avisoVoz{color:rgba(0,0,0,.45)}
 }
 </style>
 <link rel="stylesheet" href="profesional.css">
-<link rel="stylesheet" href="rediseno.css?v=morada28">
+<link rel="stylesheet" href="rediseno.css?v=morada29">
 </head>
 <body>
 <header class="barra">
@@ -3985,7 +3985,7 @@ if('serviceWorker' in navigator){
       var recargada=false;
       navigator.serviceWorker.addEventListener('controllerchange',()=>{
         if(recargada)return;recargada=true;location.reload();});
-      navigator.serviceWorker.register('sw.js?v=morada28')
+      navigator.serviceWorker.register('sw.js?v=morada29')
         .then(r=>r.update()).catch(()=>{});
     };
     if('requestIdleCallback' in window)requestIdleCallback(registrar,{timeout:4000});
@@ -4695,24 +4695,6 @@ o entra directo a una historia:</p>
 <noscript><img src="https://librecounter.org/hidden.svg" referrerpolicy="unsafe-url" alt="" width="1" height="1"></noscript>
 <script src="config.js" defer></script>
 <script src="profesional.js" defer></script>
-<script src="noya/noya.js?v=morada28" defer></script>
-<script defer>
-addEventListener('load',function(){
-  var arrancada=false;
-  function arrancar(ef){
-    if(arrancada)return;arrancada=true;
-    if(ef&&ef.mascota&&ef.mascota.visible===false)return;
-    var noya=Noya.crear({ruta:'noya/'});
-    setInterval(function(){
-      var catalogo=!!document.querySelector('#panelBuscar.abierto,#panelLeer.abierto');
-      var viendo=!!document.querySelector('#reproductor.abierto,#lector.abierto,#nyFichaFondo.visible');
-      noya.catalogo(catalogo&&!viendo);
-    },900);
-  }
-  if(window.NY_CONFIG_LISTO){window.NY_CONFIG_LISTO.then(arrancar);
-    setTimeout(function(){arrancar(window.NY_CONFIG);},2500);}
-  else arrancar(window.NY_CONFIG);
-});
-</script>
+<script src="noya-primera.js?v=morada29" defer></script>
 </body>
 </html>

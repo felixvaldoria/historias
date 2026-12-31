@@ -104,7 +104,7 @@ addEventListener('load',function(){
   caja.style.cssText='position:fixed;right:0;bottom:90px;width:118px;height:154px;z-index:9000;display:none';
   document.body.appendChild(caja);
   function urlTexto(nombre){
-    return fetch(nombre+'?v=morada27').then(function(r){return r.text();})
+    return fetch(nombre+'?v=morada29').then(function(r){return r.text();})
     .then(function(t){var bin=atob(t.trim()),bytes=new Uint8Array(bin.length);
       for(var i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);
       return URL.createObjectURL(new Blob([bytes],{type:'image/webp'}));});
