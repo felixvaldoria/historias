@@ -20,7 +20,7 @@
    Si hay que vaciar copias viejas de página, sube su versión; la de
    portadas se conserva y migra desde las cachés de fotos anteriores. */
 const CACHE_PORTADAS = 'novelaya-portadas-v1';
-const CACHE_PAGINA = 'novelaya-pagina-v5';
+const CACHE_PAGINA = 'novelaya-pagina-v6';
 const MAX_PORTADAS = 500;
 
 self.addEventListener('install', () => {

@@ -1754,7 +1754,7 @@ body.claro .avisoVoz{color:rgba(0,0,0,.45)}
 }
 </style>
 <link rel="stylesheet" href="profesional.css">
-<link rel="stylesheet" href="rediseno.css?v=morada24">
+<link rel="stylesheet" href="rediseno.css?v=morada25">
 </head>
 <body>
 <header class="barra">
@@ -3983,7 +3983,12 @@ if('serviceWorker' in navigator){
       /* Almacenamiento persistente silencioso: que el navegador no
          borre las portadas guardadas si puede evitarlo. */
       try{if(navigator.storage&&navigator.storage.persist)navigator.storage.persist().catch(()=>{});}catch(e){}
-      navigator.serviceWorker.register('sw.js')
+      /* Actualización obligatoria pedida por Felix: si entra una
+         versión nueva, la página se recarga sola una vez. */
+      var recargada=false;
+      navigator.serviceWorker.addEventListener('controllerchange',()=>{
+        if(recargada)return;recargada=true;location.reload();});
+      navigator.serviceWorker.register('sw.js?v=morada25')
         .then(r=>r.update()).catch(()=>{});
     };
     if('requestIdleCallback' in window)requestIdleCallback(registrar,{timeout:4000});
@@ -4693,7 +4698,7 @@ o entra directo a una historia:</p>
 <noscript><img src="https://librecounter.org/hidden.svg" referrerpolicy="unsafe-url" alt="" width="1" height="1"></noscript>
 <script src="config.js" defer></script>
 <script src="profesional.js" defer></script>
-<script src="noya/noya.js?v=morada24" defer></script>
+<script src="noya/noya.js?v=morada25" defer></script>
 <script defer>
 addEventListener('load',function(){
   function arrancar(ef){
