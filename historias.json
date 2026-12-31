@@ -7615,7 +7615,6 @@
   {
    "id": "original-vampiro-espero-200-anos",
    "titulo": "El vampiro que la esperó 200 años la encontró casándose con otro",
-   "original": true,
    "resumen": "Lucía está a punto de casarse cuando un desconocido de pelo gris y ojos azules interrumpe la boda y la llama por un nombre que nadie conoce. Adrián lleva 200 años esperándola, pero el hombre que ella va a desposar esconde el secreto que los separó en otra vida.",
    "tags": [
     "fantasia",
@@ -7639,12 +7638,11 @@
   {
    "id": "original-echaron-nochebuena-escritura-nombre",
    "titulo": "La echaron de la casa en Nochebuena sin saber que la escritura estaba a su nombre",
-   "original": true,
    "resumen": "Carmen echa a su nuera en Nochebuena para meter a otra mujer en la casa, sin saber que la escritura está a nombre de Mariela y que el sobre de la notaría guarda una firma falsa.",
    "tags": [
-    "suegra",
-    "venganza",
     "herencia",
+    "venganza",
+    "familia",
     "secreto",
     "justicia",
     "navidad"

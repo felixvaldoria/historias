@@ -2810,18 +2810,15 @@ $('#buscador').addEventListener('keydown',e=>{
 /* Destacada del día: rota cada mañana entre las más vistas de verdad,
    para crear el hábito de volver. Solo en Categorías, nunca sobre el reel. */
 function pintarOriginales(){
-  const caja=$('#originalesNovelaYa');if(!caja||!historias.length)return;
-  const propias=historias.filter(h=>h.original||h.tipo==='texto');
-  if(!propias.length){caja.innerHTML='';return;}
-  const h=propias[0];
-  caja.innerHTML='<button class="originalesNovelaYa" data-originales="1" '
-    +'aria-label="Originales NovelaYa, historias escritas por nosotros">'
-    +'<img loading="lazy" decoding="async" src="portadas-mini/'+h.id+'.jpg" '
-    +'onerror="this.onerror=function(){this.onerror=null;this.src=\'https://i.ytimg.com/vi/'+(h.partes&&h.partes[0]?h.partes[0].yt:'')+'/hqdefault.jpg\'};this.src=\'portadas-reel/'+h.id+'.jpg\'" alt="">'
-    +'<span><span class="oEtiqueta">✍️ DE NOSOTROS</span>'
+  /* Originales NovelaYa son las historias para leer, escritas por
+     nosotros. Las de video viven en su categoría como las demás. */
+  const caja=$('#originalesNovelaYa');if(!caja)return;
+  caja.innerHTML='<button class="originalesNovelaYa" data-originales-leer="1" '
+    +'aria-label="Originales NovelaYa, historias para leer escritas por nosotros">'
+    +'<span><span class="oEtiqueta">✍️ DE NOSOTROS · PARA LEER</span>'
     +'<span class="oNombre">Originales NovelaYa</span>'
-    +'<span class="oSub">Historias escritas por nosotros, completas y gratis · '
-    +propias.length+(propias.length===1?' historia':' historias')+'</span></span>'
+    +'<span class="oSub">Historias escritas por nosotros para leer o escuchar, '
+    +'completas y gratis, sin gastar datos en video</span></span>'
     +'<span class="oFlecha">›</span></button>';
 }
 function pintarDestacada(){
@@ -2954,7 +2951,8 @@ function pintarTarjetasCat(){
   }).join('');
 }
 document.addEventListener('click',e=>{
-  if(e.target.closest('[data-originales]')){
+  if(e.target.closest('[data-originales-leer]')){sonidoUI('toque');document.querySelector('[data-pestana="paraleer"]').click();return;}
+    if(e.target.closest('[data-originales]')){
     sonidoUI('toque');filtro='todas';tema='';coleccion='originales';
     busqueda='';$('#buscador').value='';
     mostrarCuadritos('categorias');pintarCuadricula();return;
