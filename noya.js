@@ -38,7 +38,7 @@ var MEDIAS=['noya-media-saluda.webp','noya-media-beso.webp',
   'noya-media-celebra.webp','noya-media-piensa.webp'];
 var gestoImg=wrap.querySelector('.noyaGesto'),gestosCargados={};
 function cargarCapa(el,nombre){
-  fetch(nombre+'?v=morada14').then(function(r){return r.text();}).then(function(t){
+  fetch(nombre+'?v=morada15').then(function(r){return r.text();}).then(function(t){
     var bin=atob(t.trim()),bytes=new Uint8Array(bin.length);
     for(var i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);
     el.src=URL.createObjectURL(new Blob([bytes],{type:'image/webp'}));
@@ -79,8 +79,8 @@ var btn=document.getElementById('noyaBtn');
   function poner(el,izquierda,giro){
     var cierre=Math.max(0,-giro)/20;
     el.style.transform=izquierda
-      ?'rotateY('+(2+cierre*72)+'deg) rotateZ('+giro+'deg) scaleX('+(1-cierre*.12)+')'
-      :'rotateY('+(-2-cierre*72)+'deg) rotateZ('+(-giro)+'deg) scaleX('+(1-cierre*.12)+')';
+      ?'translateY(-7px) rotateY('+(2+cierre*72)+'deg) rotateZ('+giro+'deg) scale('+(1.16-cierre*.14)+')'
+      :'translateY(-7px) rotateY('+(-2-cierre*72)+'deg) rotateZ('+(-giro)+'deg) scale('+(1.16-cierre*.14)+')';
   }
   function cuadro(ahora){
     var giro=curva((ahora%520)/520);
