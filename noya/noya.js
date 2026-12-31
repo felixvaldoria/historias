@@ -23,7 +23,7 @@ const Noya = { crear(o = {}) {
  volver.setAttribute('aria-label', 'Mostrar a Noya');
  caja.append(globo, cv, x); document.body.append(caja, volver);
  const g = cv.getContext('2d'), imgs = {};
- const cargar = n => fetch(ruta + n + '.webp?v=morada22').then(r => r.text()).then(t => {
+ const cargar = n => fetch(ruta + n + '.webp?v=morada28').then(r => r.text()).then(t => {
   const bin = atob(t.trim()), bytes = new Uint8Array(bin.length);
   for (let j = 0; j < bin.length; j++) bytes[j] = bin.charCodeAt(j);
   return new Promise(ok => { const i = new Image();
