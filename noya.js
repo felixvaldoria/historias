@@ -1,4 +1,5 @@
-/* Noya, hada monarca viva de NovelaYa.
+/* Noya morada viva de NovelaYa: capas con aleteo natural (anticipación,
+   easing y movimiento secundario) y lámina de gestos con las manos.
    Vive pegada a un lado del catálogo, aleteando; no tapa historias
    ni recomienda sobre carteles. El usuario puede arrastrarla y al
    soltarla se pega al lado más cercano. Al ver o leer se oculta. */
@@ -24,7 +25,8 @@ wrap.innerHTML='<div class="noyaBocadillo" id="noyaBocadillo" role="status" aria
 +'<img class="noyaAlaIzq" src="noya-ala-izq.webp" alt="" aria-hidden="true">'
 +'<img class="noyaAlaDer" src="noya-ala-der.webp" alt="" aria-hidden="true">'
 +'<img class="noyaCuerpo" src="noya-cuerpo.webp" alt="Noya, hada monarca de NovelaYa" '
-+'onerror="this.onerror=null;this.src=\'noya-hada.webp\'"></button>'
++'onerror="this.onerror=null;this.src=\'noya-hada.webp\'">'
++'<span class="noyaGesto" aria-hidden="true"></span></button>'
 +'<button type="button" class="noyaOcultar" id="noyaOcultar" aria-label="Ocultar a Noya">×</button>';
 document.body.appendChild(wrap);
 var bocadillo=document.getElementById('noyaBocadillo');
@@ -36,10 +38,24 @@ function decir(html,ms){
   clearTimeout(temporizador);
   temporizador=setTimeout(function(){bocadillo.classList.remove('visible');},ms||9000);
 }
+var gestoActual=-1,gestoTimer=null;
+function gesticular(cual){
+  /* Lámina de 4 gestos: saluda, beso, celebra, piensa. Se sostiene
+     un momento (hold) y vuelve sola al aleteo, como en animación. */
+  gestoActual=(typeof cual==='number')?cual:(gestoActual+1)%4;
+  wrap.dataset.gesto=String(gestoActual);
+  wrap.classList.add('gesticulando');
+  clearTimeout(gestoTimer);
+  gestoTimer=setTimeout(function(){wrap.classList.remove('gesticulando');},1900);
+}
 function hablar(){
   indice=(indice+1)%FRASES.length;
   decir(FRASES[indice]);
+  gesticular();
 }
+setInterval(function(){
+  if(wrap.classList.contains('visible')&&!document.hidden)gesticular();
+},11000);
 function enCatalogo(){
   var panel=document.querySelector('#panelBuscar.abierto,#panelLeer.abierto');
   var viendo=document.querySelector('#reproductor.abierto,#lector.abierto,'
