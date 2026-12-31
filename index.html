@@ -813,6 +813,22 @@ body.claro .barraInferior{background:rgba(246,246,248,.97);border-top-color:rgba
 .cargandoFeed .cfGira{width:34px;height:34px;border-radius:50%;border:3px solid rgba(255,255,255,.18);border-top-color:#ff2e63;animation:cfGira .8s linear infinite}
 .cargandoFeed button{border:none;border-radius:999px;padding:14px 24px;background:#ff2e63;color:#fff;font-size:16px;font-weight:750;font-family:inherit;cursor:pointer}
 @keyframes cfGira{to{transform:rotate(360deg)}}
+.entradaTexto{min-height:100dvh;padding:92px 20px 110px;background:#0b0b0d;color:#fff;overflow-y:auto}
+.entradaTexto .cfMarca{font-size:38px;font-weight:850;letter-spacing:-.02em}.entradaTexto .cfMarca i{color:#ff2e63;font-style:normal}
+.etLema{margin:6px 0 0;color:#fff;font-size:17px;font-weight:700}
+.etEstado{display:flex;align-items:center;gap:10px;margin:16px 0;color:#bbb;font-size:14.5px;line-height:1.45}
+.etGira{flex:0 0 auto;width:18px;height:18px;border-radius:50%;border:3px solid rgba(255,255,255,.18);border-top-color:#ff2e63;animation:cfGira .8s linear infinite}
+.etCats{display:flex;gap:8px;overflow-x:auto;padding:4px 0 14px;scrollbar-width:none}.etCats::-webkit-scrollbar{display:none}
+.etCats button{flex:0 0 auto;border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:11px 16px;background:#1c1c1e;color:#fff;font:inherit;font-size:14px;font-weight:700;cursor:pointer}
+.entradaTexto h2{margin:8px 0 12px;font-size:20px}
+.etLista{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.etLista button{width:100%;text-align:left;border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:15px 16px;background:#17171a;color:#fff;font:inherit;cursor:pointer}
+.etLista span{display:block;font-size:16px;font-weight:750;line-height:1.35}
+.etLista small{display:block;margin-top:5px;color:#ff8fab;font-size:12.5px;font-weight:700}
+.etNota{color:#999;font-size:13.5px;line-height:1.5;margin:16px 0 0}
+.etEstado button{border:none;border-radius:999px;padding:10px 18px;background:#ff2e63;color:#fff;font:inherit;font-weight:750;cursor:pointer}
+@media(min-width:760px){.entradaTexto{padding-left:max(20px,calc(50% - 380px));padding-right:max(20px,calc(50% - 380px))}}
+
 .reel{position:relative;height:100dvh;scroll-snap-align:start;scroll-snap-stop:always;overflow:hidden;background:#111}
 /* Fiel al reel de Facebook de la captura de Felix: la imagen llena la
    pantalla COMPLETA, de borde a borde, sin bandas ni fondo difuminado.
@@ -1829,7 +1845,49 @@ body.claro .avisoVoz{color:rgba(0,0,0,.45)}
   <div class="lectorScroll" id="lectorScroll"><div class="lectorCuerpo" id="lectorCuerpo"></div></div>
 </div>
 
-<main id="feed" aria-label="Historias, desliza hacia abajo para ver otra"><div class="cargandoFeed" id="cargandoFeed" role="status"><div class="cfMarca">Novela<i>Ya</i></div><div class="cfGira" aria-hidden="true"></div><p>Cargando historias completas, gratis y sin monedas…</p></div></main>
+<main id="feed" aria-label="Historias, desliza hacia abajo para ver otra">
+  <section class="entradaTexto" id="entradaTexto" aria-label="Entrada rápida de NovelaYa">
+    <div class="cfMarca">Novela<i>Ya</i></div>
+    <p class="etLema">Historias completas · gratis · sin monedas</p>
+    <p class="etEstado" id="entradaEstado" role="status"><span class="etGira" aria-hidden="true"></span> Ya puedes navegar. Las fotos van cargando poco a poco…</p>
+    <nav class="etCats" aria-label="Categorías">
+      <button type="button" data-entrada-cat="fantasia">Fantasía</button>
+      <button type="button" data-entrada-cat="terror">Terror</button>
+      <button type="button" data-entrada-cat="crimen">Crimen y mafia</button>
+      <button type="button" data-entrada-cat="comedia">Comedia</button>
+      <button type="button" data-entrada-cat="amor">Amor</button>
+      <button type="button" data-entrada-cat="venganza">Venganza</button>
+      <button type="button" data-entrada-cat="millonario">Millonario</button>
+      <button type="button" data-entrada-cat="anime">Anime</button>
+      <button type="button" data-entrada-cat="donghua">Donghua</button>
+      <button type="button" data-entrada-cat="familia">Familia</button>
+    </nav>
+    <h2>Empieza por una historia</h2>
+    <!-- ENTRADA-TEXTO-INICIO -->
+<ul class="etLista">
+      <li><button type="button" data-entrada-ver="familia-el-millonario-vio-por-las-camaras-a-su-prometida-hum"><span>El millonario vio por las cámaras a su prometida humillando a su madre y solo la empleada la ayudó</span><small>Historia completa · gratis</small></button></li>
+      <li><button type="button" data-entrada-ver="herencia-mi-suegra-me-hizo-firmar-un-prenupcial-y-ahora-se-ar"><span>Mi suegra me hizo firmar un prenupcial y ahora se arrepintió</span><small>Historia completa · gratis</small></button></li>
+      <li><button type="button" data-entrada-ver="ficcion-despertaron-en-una-prision-misteriosa-llena-de-tramp"><span>Despertaron en una prisión misteriosa llena de trampas mortales</span><small>Historia completa · gratis</small></button></li>
+      <li><button type="button" data-entrada-ver="terror-los-espiritus-no-perdonan-yokai"><span>Los espíritus no perdonan: Yokai</span><small>Historia completa · gratis</small></button></li>
+      <li><button type="button" data-entrada-ver="crimen-un-asesino-implacable-desata-una-ola-de-terror"><span>Un asesino implacable desata una ola de terror</span><small>Historia completa · gratis</small></button></li>
+      <li><button type="button" data-entrada-ver="comedia-una-navidad-en-familia-tres-hermanos-despiertan-en-c"><span>Una Navidad en familia: tres hermanos despiertan en cuerpos intercambiados</span><small>Historia completa · gratis</small></button></li>
+      <li><button type="button" data-entrada-ver="munequitos-sumanautas-la-pelicula"><span>Sumanautas: la película</span><small>Historia completa · gratis</small></button></li>
+      <li><button type="button" data-entrada-ver="venganza-codigo-de-venganza-familia-bajo-fuego"><span>Código de venganza: familia bajo fuego</span><small>Historia completa · gratis</small></button></li>
+      <li><button type="button" data-entrada-ver="donghua-cuanto-mas-golpean-a-esta-serpiente-demoniaca-mas-fu"><span>Cuanto más golpean a esta serpiente demoníaca, más fuerte se vuelve</span><small>Historia completa · gratis</small></button></li>
+      <li><button type="button" data-entrada-ver="amor-el-millonario-que-nunca-manejo-quiso-echar-a-su-chof"><span>El millonario que nunca manejó quiso echar a su chofer sin saber que solo ella podía salvarlo</span><small>Historia completa · gratis</small></button></li>
+      <li><button type="button" data-entrada-ver="secreto-la-esposa-contractual-de-un-millonario-oculto"><span>La esposa contractual de un millonario oculto</span><small>Historia completa · gratis</small></button></li>
+      <li><button type="button" data-entrada-ver="anime-dororo-resumen-completo-de-la-temporada"><span>Dororo: resumen completo de la temporada</span><small>Historia completa · gratis</small></button></li>
+      <li><button type="button" data-entrada-ver="millonario-cambio-a-su-novia-por-la-hija-de-un-millonario-sin-s"><span>Cambió a su novia por la hija de un millonario sin saber que alguien manipulaba su destino</span><small>Historia completa · gratis</small></button></li>
+      <li><button type="button" data-entrada-ver="anime-tenkuu-shinpan-la-historia-completa-explicada"><span>Tenkuu Shinpan: la historia completa explicada</span><small>Historia completa · gratis</small></button></li>
+      <li><button type="button" data-entrada-ver="familia-el-millonario-vio-por-las-camaras-a-su-prometida-hum"><span>El millonario vio por las cámaras a su prometida humillando a su madre y solo la empleada la ayudó</span><small>Historia completa · gratis</small></button></li>
+      <li><button type="button" data-entrada-ver="herencia-mi-suegra-me-hizo-firmar-un-prenupcial-y-ahora-se-ar"><span>Mi suegra me hizo firmar un prenupcial y ahora se arrepintió</span><small>Historia completa · gratis</small></button></li>
+      <li><button type="button" data-entrada-ver="ficcion-despertaron-en-una-prision-misteriosa-llena-de-tramp"><span>Despertaron en una prisión misteriosa llena de trampas mortales</span><small>Historia completa · gratis</small></button></li>
+      <li><button type="button" data-entrada-ver="terror-los-espiritus-no-perdonan-yokai"><span>Los espíritus no perdonan: Yokai</span><small>Historia completa · gratis</small></button></li>
+    </ul>
+<!-- ENTRADA-TEXTO-FIN -->
+    <p class="etNota">Toca un título y se abre en cuanto termine de cargar. Sin monedas y sin esperas de capítulos.</p>
+  </section>
+</main>
 <div id="avisoPedido" style="display:none;position:fixed;top:64px;left:12px;right:12px;z-index:15;
   background:#ff4d6d;color:#fff;border-radius:16px;padding:13px 15px;font-size:14.5px;
   box-shadow:0 8px 28px rgba(0,0,0,.45)"></div>
@@ -3626,6 +3684,22 @@ function precargarPortadas(){
   }else arrancar();
 }
 
+
+/* Entrada con letras: navegar en texto mientras llegan catálogo y fotos.
+   Si el catálogo aún no llegó, el título tocado queda como verDirecto y
+   se abre primero en cuanto cargue; las categorías abren su pestaña. */
+document.addEventListener('click',e=>{
+  const cat=e.target.closest('[data-entrada-cat]');
+  if(cat){tema=cat.dataset.entradaCat;irPestana('categorias');return;}
+  const ver=e.target.closest('[data-entrada-ver]');
+  if(ver){
+    verDirecto=ver.dataset.entradaVer;
+    if(historias.length)abrirDesdeCuadricula(verDirecto);
+    else toast('Cargando esa historia completa…');
+  }
+});
+
+let intentosCatalogo=0;
 function cargarCatalogo(){
 fetchConTiempo('historias.json',{},20000).then(r=>{if(!r.ok)throw new Error('catalogo');return r.json();}).then(d=>{
   if(!d||!Array.isArray(d.historias)||!d.historias.length)throw new Error('catalogo');
@@ -3674,18 +3748,20 @@ fetchConTiempo('historias.json',{},20000).then(r=>{if(!r.ok)throw new Error('cat
   try{document.dispatchEvent(new CustomEvent('ny-catalogo'));}catch(e){}
   precargarPortadas();
 }).catch(()=>{
-  const feed=$('#feed');
-  if(!historias.length&&feed)feed.innerHTML='<div class="cargandoFeed" role="alert">'
-    +'<div class="cfMarca">Novela<i>Ya</i></div>'
-    +'<p>La conexión está lenta y las historias no terminaron de cargar. '
-    +'No se perdió nada: prueba de nuevo.</p>'
-    +'<button type="button" id="reintentarCatalogo">Reintentar</button></div>';
-  const b=$('#reintentarCatalogo');
-  if(b)b.addEventListener('click',()=>{
-    feed.innerHTML='<div class="cargandoFeed" role="status"><div class="cfMarca">Novela<i>Ya</i></div>'
-      +'<div class="cfGira" aria-hidden="true"></div><p>Cargando historias completas…</p></div>';
-    cargarCatalogo();
-  });
+  /* Con conexión mala la entrada en texto sigue usable: no se borra,
+     solo avisa y reintenta sola en segundo plano sin martillar la red. */
+  const estado=$('#entradaEstado');
+  if(!historias.length&&estado){
+    estado.innerHTML='La conexión está lenta. Puedes seguir navegando en texto; '
+      +'las historias completas llegan solas en cuanto haya señal. '
+      +'<button type="button" id="reintentarCatalogo">Reintentar ahora</button>';
+    const b=$('#reintentarCatalogo');
+    if(b)b.addEventListener('click',()=>{intentosCatalogo=0;cargarCatalogo();});
+  }
+  if(!historias.length&&intentosCatalogo<6){
+    intentosCatalogo++;
+    setTimeout(cargarCatalogo,Math.min(60000,8000*intentosCatalogo));
+  }
 });
 }
 cargarCatalogo();

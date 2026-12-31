@@ -118,6 +118,27 @@ o entra directo a una historia:</p>
 </section>
 </noscript>"""
 
+
+# --- Entrada en texto (carga con conexión mala) -----------------------
+# Títulos iniciales dentro del HTML: se navega en letras mientras llegan
+# el catálogo y las fotos. Se refresca con cada ciclo vía este script.
+nuevas = [h for h in publicas if h.get("nueva")]
+elegidas, cats = [], set()
+for h in nuevas + publicas:
+    c = (h.get("tags") or [""])[0]
+    if c in cats and len(elegidas) < 12:
+        continue
+    cats.add(c)
+    elegidas.append(h)
+    if len(elegidas) >= 18:
+        break
+bloque_entrada = '<ul class="etLista">\n' + "\n".join(
+    '      <li><button type="button" data-entrada-ver="'
+    + html.escape(h["id"], quote=True) + '"><span>'
+    + html.escape(h["titulo"]) + "</span>"
+    + "<small>Historia completa · gratis</small></button></li>"
+    for h in elegidas) + "\n    </ul>"
+
 # --- Insertar/actualizar bloques en index.html ------------------------
 pagina = (RAIZ / "index.html").read_text(encoding="utf-8")
 
@@ -133,6 +154,7 @@ def reemplazar(texto, marca, bloque):
 
 pagina = reemplazar(pagina, "SEO-DATOS", bloque_datos)
 pagina = reemplazar(pagina, "SEO-CATALOGO", bloque_catalogo)
+pagina = reemplazar(pagina, "ENTRADA-TEXTO", bloque_entrada)
 (RAIZ / "index.html").write_text(pagina, encoding="utf-8")
 
 print(f"SEO generado: {len(publicas)} historias públicas en sitemap "
