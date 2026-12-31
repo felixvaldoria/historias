@@ -38,7 +38,7 @@ var MEDIAS=['noya-media-saluda.webp','noya-media-beso.webp',
   'noya-media-celebra.webp','noya-media-piensa.webp'];
 var gestoImg=wrap.querySelector('.noyaGesto'),gestosCargados={};
 function cargarCapa(el,nombre){
-  fetch(nombre+'?v=morada30').then(function(r){return r.text();}).then(function(t){
+  fetch(nombre+'?v=morada31').then(function(r){return r.text();}).then(function(t){
     var bin=atob(t.trim()),bytes=new Uint8Array(bin.length);
     for(var i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);
     el.src=URL.createObjectURL(new Blob([bytes],{type:'image/webp'}));
@@ -83,6 +83,8 @@ var btn=document.getElementById('noyaBtn');
       :'translateY(-7px) rotateY('+(-2-cierre*72)+'deg) rotateZ('+(-giro)+'deg) scale('+(1.16-cierre*.14)+')';
   }
   function cuadro(ahora){
+    if(document.hidden||!wrap.classList.contains('visible')){
+      requestAnimationFrame(cuadro);return;}
     var giro=curva((ahora%520)/520);
     poner(alaI,true,giro);poner(alaD,false,giro);
     var giroEstela=curva(((ahora-70)%520+520)%520/520);
