@@ -41,7 +41,6 @@
     "url": "https://felixvaldoria.github.io/historias/",
     "sameAs": [
      "https://www.youtube.com/@NovelaYaHistorias",
-     "https://www.instagram.com/yisyahmed/"
     ]
    }
   },
@@ -1754,7 +1753,7 @@ body.claro .avisoVoz{color:rgba(0,0,0,.45)}
 }
 </style>
 <link rel="stylesheet" href="profesional.css">
-<link rel="stylesheet" href="rediseno.css?v=morada26">
+<link rel="stylesheet" href="rediseno.css?v=morada27">
 </head>
 <body>
 <header class="barra">
@@ -1783,7 +1782,6 @@ body.claro .avisoVoz{color:rgba(0,0,0,.45)}
       <div id="destacadaDia"></div>
       <div class="enlacesSuaves">
         <button id="btnPide"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.5 7 8.5 6 8.5-6"/></svg></span>Pide tu historia</button>
-        <a id="btnInstagram" href="https://www.instagram.com/yisyahmed/" target="_blank" rel="noopener"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.15" fill="currentColor" stroke="none"/></svg></span>Instagram</a>
         <a id="btnFacebook" href="https://www.facebook.com/profile.php?id=61597836853559" target="_blank" rel="noopener"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14.5 21v-7h2.6l.4-3h-3V9.1c0-.9.3-1.5 1.6-1.5h1.5V4.9c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9V11H9v3h2.5v7h3Z"/></svg></span>Facebook</a>
       </div>
       <a class="btnYouTube" href="https://www.youtube.com/@NovelaYaHistorias" target="_blank" rel="noopener"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8.5 5.8v12.4c0 .8.9 1.3 1.6.9l9.7-6.2c.6-.4.6-1.4 0-1.8L10.1 4.9c-.7-.4-1.6.1-1.6.9Z"/></svg></span>Nuestro canal en YouTube · @NovelaYaHistorias</a>
@@ -1909,8 +1907,7 @@ body.claro .avisoVoz{color:rgba(0,0,0,.45)}
     <h3>▶️ Nuestro canal en YouTube</h3>
     <a class="btnYouTube" style="margin-top:0" href="https://www.youtube.com/@NovelaYaHistorias" target="_blank" rel="noopener"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8.5 5.8v12.4c0 .8.9 1.3 1.6.9l9.7-6.2c.6-.4.6-1.4 0-1.8L10.1 4.9c-.7-.4-1.6.1-1.6.9Z"/></svg></span>@NovelaYaHistorias en YouTube</a>
     <p class="youtubeNota">Nuestras historias originales en video, completas y gratis. Suscríbete y activa la campana.</p>
-    <h3>📣 Síguenos en Instagram y Facebook</h3>
-    <a class="btnRed btnInstagram" style="margin-top:0" href="https://www.instagram.com/yisyahmed/" target="_blank" rel="noopener"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.15" fill="currentColor" stroke="none"/></svg></span>Instagram · @yisyahmed</a>
+    <h3>📣 Síguenos en Facebook</h3>
     <a class="btnRed btnFacebook" href="https://www.facebook.com/profile.php?id=61597836853559" target="_blank" rel="noopener"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14.5 21v-7h2.6l.4-3h-3V9.1c0-.9.3-1.5 1.6-1.5h1.5V4.9c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9V11H9v3h2.5v7h3Z"/></svg></span>Facebook · Página NovelaYa</a>
     <p class="redesNota">Ahí avisamos de las historias nuevas y puedes pedir la tuya.</p>
     <h3>💬 Contacto directo</h3>
@@ -3988,7 +3985,7 @@ if('serviceWorker' in navigator){
       var recargada=false;
       navigator.serviceWorker.addEventListener('controllerchange',()=>{
         if(recargada)return;recargada=true;location.reload();});
-      navigator.serviceWorker.register('sw.js?v=morada26')
+      navigator.serviceWorker.register('sw.js?v=morada27')
         .then(r=>r.update()).catch(()=>{});
     };
     if('requestIdleCallback' in window)requestIdleCallback(registrar,{timeout:4000});
@@ -4698,24 +4695,6 @@ o entra directo a una historia:</p>
 <noscript><img src="https://librecounter.org/hidden.svg" referrerpolicy="unsafe-url" alt="" width="1" height="1"></noscript>
 <script src="config.js" defer></script>
 <script src="profesional.js" defer></script>
-<script src="noya/noya.js?v=morada26" defer></script>
-<script defer>
-addEventListener('load',function(){
-  var arrancada=false;
-  function arrancar(ef){
-    if(arrancada)return;arrancada=true;
-    if(ef&&ef.mascota&&ef.mascota.visible===false)return;
-    var noya=Noya.crear({ruta:'noya/'});
-    setInterval(function(){
-      var catalogo=!!document.querySelector('#panelBuscar.abierto,#panelLeer.abierto');
-      var viendo=!!document.querySelector('#reproductor.abierto,#lector.abierto,#nyFichaFondo.visible');
-      noya.catalogo(catalogo&&!viendo);
-    },900);
-  }
-  if(window.NY_CONFIG_LISTO){window.NY_CONFIG_LISTO.then(arrancar);
-    setTimeout(function(){arrancar(window.NY_CONFIG);},2500);}
-  else arrancar(window.NY_CONFIG);
-});
-</script>
+<script src="noya-primera.js?v=morada27" defer></script>
 </body>
 </html>
