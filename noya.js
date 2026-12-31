@@ -38,7 +38,7 @@ var MEDIAS=['noya-media-saluda.webp','noya-media-beso.webp',
   'noya-media-celebra.webp','noya-media-piensa.webp'];
 var gestoImg=wrap.querySelector('.noyaGesto'),gestosCargados={};
 function cargarCapa(el,nombre){
-  fetch(nombre+'?v=morada7').then(function(r){return r.text();}).then(function(t){
+  fetch(nombre+'?v=morada8').then(function(r){return r.text();}).then(function(t){
     var bin=atob(t.trim()),bytes=new Uint8Array(bin.length);
     for(var i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);
     el.src=URL.createObjectURL(new Blob([bytes],{type:'image/webp'}));
@@ -76,11 +76,7 @@ function gesticular(cual){
     },100);
     setTimeout(function(){clearInterval(espera);},4000);
   }
-  poner(MEDIAS[cualGesto],'m'+cualGesto);
-  setTimeout(function(){if(wrap.classList.contains('gesticulando'))
-    poner(GESTOS[cualGesto],cualGesto);},420);
-  setTimeout(function(){if(wrap.classList.contains('gesticulando'))
-    poner(MEDIAS[cualGesto],'m'+cualGesto);},1500);
+  poner(GESTOS[cualGesto],cualGesto);
   wrap.classList.add('gesticulando');
   clearTimeout(gestoTimer);
   gestoTimer=setTimeout(function(){wrap.classList.remove('gesticulando');},2050);

@@ -9,7 +9,7 @@
 #noya.visible{opacity:1}
 #noya.arrastrando{transition:opacity .3s ease}
 #noya .noyaBtn{pointer-events:auto;position:relative;width:118px;height:154px;
-  border:0;padding:0;background:transparent;cursor:grab;touch-action:none;
+  border:0!important;padding:0;background:transparent!important;box-shadow:none!important;cursor:grab;touch-action:none;
   perspective:420px;animation:noyaFlota 2.6s cubic-bezier(.37,0,.63,1) infinite}
 #noya.arrastrando .noyaBtn{cursor:grabbing;animation-duration:.7s}
 #noya .noyaBtn img{position:absolute;inset:0;width:100%;height:100%;
@@ -84,6 +84,6 @@ body.claro #noya .noyaBocadillo{background:rgba(255,255,255,.96);color:#17171a}
 /* Lámina de gestos: 4 cuadros del personaje recortado, sin cuadrado.
    Al gesticular se ocultan las capas y se ve solo el cuadro del gesto. */
 #noya .noyaGesto{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;display:none;pointer-events:none;filter:drop-shadow(0 12px 14px rgba(0,0,0,.45))}
-#noya.gesticulando .noyaGesto{display:block;animation:noyaGestoEntra .45s cubic-bezier(.34,1.2,.64,1);transition:opacity .22s ease}
+#noya.gesticulando .noyaGesto{display:block;animation:noyaGestoEntra .6s cubic-bezier(.34,1.2,.64,1);transition:opacity .25s ease}
 #noya.gesticulando .noyaBtn img:not(.noyaGesto){visibility:hidden}
-@keyframes noyaGestoEntra{from{transform:scale(.94) translateY(4px)}to{transform:scale(1) translateY(0)}}
+@keyframes noyaGestoEntra{0%{transform:scale(.93) translateY(7px) rotate(-2deg);opacity:.35}55%{transform:scale(1.02) translateY(-3px) rotate(1deg);opacity:1}100%{transform:scale(1) translateY(0) rotate(0);opacity:1}}
