@@ -59,8 +59,7 @@ function vistas(h){
 }
 function insignias(h,puesto){
   var out='';
-  if(puesto!=null&&puesto<3)out+='<span class="nyInsignia top">Top '+(puesto+1)+'</span>';
-  else if(h.nueva)out+='<span class="nyInsignia nueva">Nueva</span>';
+  if(puesto==null&&h.nueva)out+='<span class="nyInsignia nueva">Nueva</span>';
   if(esAdulta(h))out+='<span class="nyInsignia adulta">18+</span>';
   out+='<span class="nyInsignia">Completa</span>';
   return '<span class="nyInsignias">'+out+'</span>';
@@ -75,8 +74,9 @@ function tarjeta(h,puesto){
   var p=progresoDe(h);
   var meta=[NOMBRES[h.tags[0]]||h.tags[0],duracion(h),
     h.partes&&h.partes.length>1?h.partes.length+' partes':''].filter(Boolean).join(' · ');
-  return '<button class="nyTarjeta" data-ny-ficha="'+esc(h.id)+'" '
+  return '<button class="nyTarjeta'+(puesto!=null?' nyTarjetaTop':'')+'" data-ny-ficha="'+esc(h.id)+'" '
     +'aria-label="Ver ficha de '+esc(h.titulo)+'">'
+    +(puesto!=null?'<span class="nyRank" aria-hidden="true">'+(puesto+1)+'</span>':'')
     +'<span class="nyPoster">'+portada(h)+insignias(h,puesto)
     +(p?'<span class="nyProgreso"><i style="width:'+p.pct+'%"></i></span>':'')
     +'</span><span class="nyTarjetaTitulo">'+esc(h.titulo)+'</span>'
@@ -110,7 +110,7 @@ function pintarPortada(){
       return catalogo().find(function(x){return x.id===id;});
     }).filter(Boolean).slice(0,8);
   var top=publicas().filter(function(x){return x.vistasYT;})
-    .sort(function(a,b){return b.vistasYT-a.vistasYT;}).slice(0,8);
+    .sort(function(a,b){return b.vistasYT-a.vistasYT;}).slice(0,10);
   var nuevas=publicas().filter(function(x){return x.nueva;}).slice(0,8);
   /* Chips de categorías visibles enseguida, como en ReelShort/DramaBox:
      reutilizan el mismo toque que las tarjetas de categoría. */
@@ -132,14 +132,15 @@ function pintarPortada(){
     +portada(h,true)
     +'<span class="nyHeroTexto"><span class="nyHeroEtiqueta">'+esc(cfg().etiqueta)+'</span>'
     +'<span class="nyHeroTitulo">'+esc(h.titulo)+'</span>'
-    +'<span class="nyHeroMeta">'+esc([NOMBRES[h.tags[0]]||h.tags[0],duracion(h),vistas(h)]
-      .filter(Boolean).join(' · '))+'</span><br>'
-    +'<span class="nyHeroVer">▶ Ver completa</span></span></button></div>';
+    +'<span class="nyHeroMeta">'+esc([vistas(h),duracion(h),'Completa · Gratis']
+      .filter(Boolean).join(' · '))+'</span>'
+    +'<span class="nyHeroAcciones"><span class="nyHeroVer">▶ Ver ahora</span>'
+    +'<span class="nyHeroGuardar" data-ny-guardar="'+esc(h.id)+'">＋ Mi lista</span></span></span></button></div>';
   var resto='<div id="nyPaqueteFilas">'
     +seccion('▶ Seguir viendo',seguir,'')
     +seccion('🔖 Mi lista',guardadas,'')
-    +seccion('🏆 Las favoritas',top,'ranking')
-    +seccion('✨ Recién llegadas',nuevas,'nuevas');
+    +seccion('Top 10 de la semana',top,'ranking')
+    +seccion('Tendencias hoy',nuevas,'nuevas');
   FILAS.forEach(function(fila){
     var lista=publicas().filter(function(x){return x.tags.includes(fila.tema);})
       .sort(function(a,b){return (b.vistasYT||0)-(a.vistasYT||0);}).slice(0,8);
@@ -221,6 +222,18 @@ function abrirFicha(id){
   document.body.style.overflow='hidden';
 }
 document.addEventListener('click',function(e){
+  var guardarHero=e.target.closest('.nyHeroGuardar[data-ny-guardar]');
+  if(guardarHero){
+    e.preventDefault();e.stopPropagation();
+    var listaH=leer('ny_lista',[]),idH=guardarHero.dataset.nyGuardar;
+    if(!listaH.includes(idH)){
+      listaH=listaH.concat(idH);
+      try{localStorage.setItem('ny_lista',JSON.stringify(listaH));}catch(_){}
+      if(typeof miLista!=='undefined')miLista=listaH;
+    }
+    guardarHero.textContent='✓ En Mi lista';
+    return;
+  }
   var ficha=e.target.closest('[data-ny-ficha]');
   if(ficha){abrirFicha(ficha.dataset.nyFicha);return;}
   if(e.target.closest('[data-ny-cerrar]')){cerrarFicha();return;}

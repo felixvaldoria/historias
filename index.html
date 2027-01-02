@@ -1756,13 +1756,15 @@ body.claro .avisoVoz{color:rgba(0,0,0,.45)}
 <link rel="stylesheet" href="profesional.css">
 <link rel="stylesheet" href="noya.css?v=morada35">
 <link rel="stylesheet" href="rediseno.css?v=morada35">
+<link rel="stylesheet" href="premium.css?v=premium1">
 </head>
 <body>
 <header class="barra">
   <div class="fila1">
-    <nav class="pestanas" aria-label="NovelaYa: Para ti, Categorías, Para leer y Mi lista">
-      <button data-pestana="parati" class="activa">Para ti</button>
-      <button data-pestana="categorias">Categorías</button>
+    <div class="premiumMarca" aria-label="NovelaYa, historias completas gratis sin monedas"><span>NOVELA<b>YA</b></span><small>Completa · Gratis</small></div>
+    <nav class="pestanas" aria-label="NovelaYa: Inicio, Explorar, Para leer y Mi lista">
+      <button data-pestana="parati" class="activa">Inicio</button>
+      <button data-pestana="categorias">Explorar</button>
       <button data-pestana="paraleer">Para leer</button>
       <button data-pestana="milista">Mi lista</button>
     </nav>
@@ -1820,9 +1822,9 @@ body.claro .avisoVoz{color:rgba(0,0,0,.45)}
     </div>
     <nav class="barraInferior" aria-label="Navegación">
       <button data-nav="parati"><span class="biIcono">⌂</span>Inicio</button>
-      <button data-nav="categorias"><span class="biIcono">◎</span>Categorías</button>
+      <button data-nav="categorias"><span class="biIcono">◎</span>Explorar</button>
+      <button data-nav="paraleer"><span class="biIcono">▤</span>Para leer</button>
       <button data-nav="milista"><span class="biIcono">▦</span>Mi lista</button>
-      <button data-nav="perfil"><span class="biIcono">●</span>Perfil</button>
     </nav>
   </div>
 </div>
@@ -3987,7 +3989,7 @@ if('serviceWorker' in navigator){
       var recargada=false;
       navigator.serviceWorker.addEventListener('controllerchange',()=>{
         if(recargada)return;recargada=true;location.reload();});
-      navigator.serviceWorker.register('sw.js?v=morada35')
+      navigator.serviceWorker.register('sw.js?v=premium1')
         .then(r=>r.update()).catch(()=>{});
     };
     if('requestIdleCallback' in window)requestIdleCallback(registrar,{timeout:4000});
@@ -4747,6 +4749,7 @@ o entra directo a una historia:</p>
 <noscript><img src="https://librecounter.org/hidden.svg" referrerpolicy="unsafe-url" alt="" width="1" height="1"></noscript>
 <script src="config.js" defer></script>
 <script src="profesional.js" defer></script>
+<script src="premium.js?v=premium1" defer></script>
 <script src="noya.js?v=morada35" defer></script>
 </body>
 </html>
